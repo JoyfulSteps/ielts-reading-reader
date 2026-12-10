@@ -1,0 +1,7 @@
+# Local-only build containing copyrighted Cambridge passages (NEVER push to GitHub)
+local.html
+__pycache__/
+_tools/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

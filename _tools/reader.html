@@ -1,0 +1,1488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IELTS Reading</title>
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+  :root {
+    --fg:#222; --muted:#6b7280; --line:#e3e3e3;
+    --brand:#0f766e; --brandbg:#e6f4f1;
+    --hl:#1565c0; --hlbg:#e8f0fe;
+    --miss:#b45309; --missbg:#fef3c7; --missm:#d97706; --missr:#a8a29e;
+    --warn:#b91c1c; --warnbg:#fef2f2;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#fbfaf6; color:var(--fg); font:18px/1.78 Georgia, "Times New Roman", serif; }
+  header { position:sticky; top:0; z-index:4; background:#fff; border-bottom:1px solid var(--line);
+           display:flex; flex-wrap:wrap; gap:6px; align-items:center; padding:8px 12px;
+           font:13.5px system-ui, "Segoe UI", sans-serif; }
+  header .grow { flex:1; min-width:8px; }
+  select, button { font:inherit; padding:5px 9px; border:1px solid #ccc; border-radius:6px; background:#fff; color:var(--fg); cursor:pointer; }
+  button.on { background:var(--brand); color:#fff; border-color:var(--brand); }
+  button.accent { border-color:var(--brand); color:var(--brand); }
+  button.accent.on { background:var(--brand); color:#fff; }
+  .seg { display:inline-flex; }
+  .seg button { border-radius:0; padding:5px 8px; }
+  .seg button:first-child { border-radius:6px 0 0 6px; }
+  .seg button:last-child { border-radius:0 6px 6px 0; }
+  .seg button + button { margin-left:-1px; }
+  #pick { max-width:min(100%, 310px); display:flex; align-items:center; gap:6px; text-align:left; }
+  #pick .t { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  #pick .car { color:var(--muted); font-size:11px; }
+  .local-tag { font:700 11px system-ui, sans-serif; background:#fef3c7; color:#92400e; border:1px solid #f59e0b; border-radius:4px; padding:2px 6px; }
+  @media (max-width:680px) {
+    header { gap:5px; padding:6px 8px; }
+    header .grow { display:none; }
+    #pick { flex:1 1 calc(100% - 92px); min-width:0; max-width:none; }
+    header button { padding:5px 8px; font-size:13px; }
+    body:not(.listen) #voiceSel, body:not(.listen) #rate { display:none; }
+  }
+  main { max-width:740px; margin:0 auto; padding:20px 18px 120px; }
+  body.sheet-open main { padding-bottom:62vh; }
+  h1 { font-size:27px; line-height:1.28; margin:6px 0 6px; }
+  .meta { font:13px/1.55 system-ui, sans-serif; color:var(--muted); margin-bottom:10px; display:flex; flex-wrap:wrap; gap:4px 10px; align-items:center; }
+  .bar { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:0 0 18px; font:12.5px system-ui, sans-serif; }
+  .bar button { font-size:12.5px; padding:3px 9px; }
+  .pill { display:inline-block; font:600 11.5px system-ui, sans-serif; border-radius:99px; padding:1px 8px; border:1px solid var(--line); background:#fff; color:#444; }
+  .pill.vi { background:#e6f4f1; border-color:#99f6e4; color:#0f766e; }
+  .pill.warn { background:var(--warnbg); border-color:#fecaca; color:var(--warn); }
+  .legend { font:12px system-ui, sans-serif; color:var(--muted); display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center; margin-left:auto; }
+  .legend i { font-style:normal; }
+  p { margin:0 0 15px; }
+  blockquote { margin:0 0 15px; padding:2px 0 2px 16px; border-left:3px solid #d6c9a8; font-style:italic; }
+  blockquote p { margin:0; }
+
+  /* 3-tier word highlighting */
+  .w { cursor:pointer; border-radius:3px; }
+  .nw { color:var(--hl); font-weight:600; cursor:pointer; border-radius:3px; position:relative; }
+  .nw-r { font-weight:400; border-bottom:1px dashed #93c5fd; }
+  .nw:focus { outline:none; } .nw:focus-visible { outline:2px solid var(--hl); }
+  .mw { cursor:pointer; border-radius:3px; }
+  .mw-c { color:#92400e; background:#fef3c7; border-bottom:2px solid #d97706; padding:0 1px; }
+  .mw-m { color:#9a3412; border-bottom:1.5px dotted #d97706; }
+  .mw-r { color:inherit; border-bottom:1px dashed var(--missr); }
+  /* Hide rare highlights when user toggles "Ẩn tô Rare" */
+  body.hide-rare .nw-r { color:inherit; font-weight:inherit; border-bottom:none; }
+  body.hide-rare .mw-r { color:inherit; border-bottom:none; }
+  /* Clean reading mode: strip all highlights to read like a real exam */
+  body.clean .nw, body.clean .mw { color:inherit !important; font-weight:inherit !important; background:transparent !important; border-bottom:none !important; padding:0 !important; }
+  /* Review mode: mask new dictionary words */
+  body.review .nw { color:transparent; background:#eef1f6; border-bottom:2px solid var(--hl); }
+  body.review .nw::before { content:attr(data-first); color:var(--hl); position:absolute; left:2px; }
+  body.review .nw.shown { color:var(--hl); background:var(--hlbg); }
+  body.review .nw.shown::before { content:""; }
+
+  .w.picked, .nw.picked, .mw.picked { background:#ffe58a !important; color:var(--fg) !important; }
+  .w.flash, .nw.flash, .mw.flash { animation:flash 2.4s ease-out; }
+  @keyframes flash { 0%, 40% { background:#ffd54f; } 100% { background:transparent; } }
+  .s { border-radius:3px; }
+  .s.speaking { background:#ffec99; }
+  @media (hover:hover) {
+    body:not(.listen) .w:hover { background:#f0ede2; }
+    body.listen .s { cursor:pointer; }
+    body.listen .s:hover { background:#f3f0e4; } .s.speaking:hover { background:#ffec99; }
+  }
+  body.listen main p, body.listen main blockquote { -webkit-user-select:none; user-select:none; -webkit-touch-callout:none; }
+
+  .vib { font:600 11px system-ui, sans-serif; padding:1px 6px; margin-left:6px; color:var(--brand); border-color:#99f6e4; background:#f0fdfa; vertical-align:2px; }
+  .pvi { font:15px/1.62 system-ui, sans-serif; color:#444; background:#f3f1e9; border-left:3px solid var(--brand); border-radius:0 6px 6px 0; padding:8px 12px; margin:-7px 0 16px; white-space:pre-line; }
+
+  /* Mock test guard card (local.html Cam 19-20) */
+  .guard { font:15px/1.6 system-ui, sans-serif; background:var(--warnbg); border:1px solid #fecaca; border-radius:10px; padding:18px 20px; margin:16px 0; }
+  .guard h3 { margin:0 0 8px; color:var(--warn); font-size:17px; }
+  .guard .acts { display:flex; gap:10px; margin-top:14px; flex-wrap:wrap; }
+
+  /* Word section below passage */
+  .wsec { margin-top:34px; border-top:1px solid var(--line); padding-top:16px; font:14px/1.5 system-ui, sans-serif; }
+  .whead { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:10px; }
+  .whead .mtabs { display:inline-flex; gap:6px; }
+  .whead .mtabs button { border-radius:20px; padding:5px 12px; font-weight:600; }
+  .whead .mtabs button.on { background:var(--brand); color:#fff; border-color:var(--brand); }
+  .fbar { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-bottom:10px; }
+  .fbar button { font-size:12.5px; padding:3px 9px; border-radius:14px; }
+  .fbar button.on { background:#1e293b; color:#fff; border-color:#1e293b; }
+  .fbar .sp { flex:1; }
+  .keys { font:12.5px/1.5 system-ui, sans-serif; color:var(--muted); margin:0 0 8px; }
+  .keys kbd { font:11.5px ui-monospace, monospace; border:1px solid var(--line); border-radius:4px; padding:0 4px; background:#fff; }
+
+  table { border-collapse:collapse; width:100%; font:14.5px/1.5 system-ui, sans-serif; }
+  td { border-bottom:1px solid var(--line); padding:6px 6px; vertical-align:middle; }
+  td.ck { width:30px; text-align:center; }
+  td.ck input { width:17px; height:17px; accent-color:var(--brand); cursor:pointer; }
+  td.w { font-weight:600; color:var(--hl); white-space:nowrap; cursor:pointer; }
+  td.w.mw-lbl { color:#9a3412; }
+  td.p { color:var(--muted); width:54px; font-size:13px; }
+  td.z { white-space:nowrap; width:115px; }
+  td.cnt { color:var(--muted); font-size:12px; white-space:nowrap; width:52px; text-align:right; }
+  body.hidevi td.vi span { visibility:hidden; }
+  body.hidevi td.vi { background:#f3f3f3; cursor:pointer; }
+  td.vi.peek span { visibility:visible !important; }
+  tr.nwr:focus { outline:2px solid var(--brand); outline-offset:-2px; background:#f0fdfa; }
+
+  .fz { display:inline-block; font:600 11px/1.35 system-ui, sans-serif; border:1px solid var(--line); border-radius:4px; padding:1px 5px; color:var(--muted); }
+  .fz-c { background:#e8f0fe; border-color:#93c5fd; color:#1565c0; }
+  .fz-m { background:#fef3c7; border-color:#fcd34d; color:#92400e; }
+  .fz-r { background:#f5f5f4; border-color:#d6d3d1; color:#78716c; border-style:dashed; }
+
+  .wcards { display:grid; gap:8px; margin:6px 0 14px; }
+  .wcards .wcard { border:1px solid var(--line); border-radius:8px; padding:8px 12px; background:#fff; }
+  .wcards .wcard:focus { outline:2px solid var(--brand); outline-offset:-2px; background:#f0fdfa; }
+  .wcard .hw.w { text-decoration:underline dotted; text-underline-offset:3px; }
+  body.hidevi .wcard:not(.peek) .vi, body.hidevi .wcard:not(.peek) .mn { visibility:hidden; }
+  body.hidevi .wcard:not(.peek) { cursor:pointer; }
+
+  #backBtn { position:fixed; right:16px; top:112px; z-index:30; font:13.5px system-ui, sans-serif; padding:6px 12px; border:1px solid var(--brand);
+             border-radius:8px; background:#fff; color:var(--brand); cursor:pointer; box-shadow:0 2px 8px rgba(0,0,0,.15); }
+  .nav { display:flex; justify-content:space-between; margin-top:26px; font:14px system-ui, sans-serif; }
+  .help { font:12.5px/1.6 system-ui, sans-serif; color:var(--muted); margin-top:20px; }
+
+  /* Paste & Read box */
+  .paste-wrap { font:15px/1.55 system-ui, sans-serif; }
+  .paste-wrap textarea { width:100%; min-height:220px; padding:12px; border:1px solid #ccc; border-radius:8px; font:15px/1.6 Georgia, serif; resize:vertical; background:#fff; }
+  .paste-wrap .acts { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 18px; align-items:center; }
+
+  /* Bottom lookup sheet */
+  #sheet { position:fixed; left:0; right:0; bottom:0; z-index:6; max-height:62vh; overflow:auto; background:#fff;
+           border-top:1px solid #ccc; box-shadow:0 -6px 24px rgba(0,0,0,.14); border-radius:14px 14px 0 0;
+           font:15px/1.5 system-ui, "Segoe UI", sans-serif; }
+  #sheet[hidden] { display:none; }
+  #sheet .in { max-width:740px; margin:0 auto; padding:12px 18px 18px; position:relative; }
+  #sheet .x { position:absolute; right:10px; top:8px; border:none; font-size:22px; line-height:1; padding:4px 10px; background:none; color:#888; }
+  .ent { padding:4px 0 10px; }
+  .ent + .ent { border-top:1px solid var(--line); padding-top:10px; }
+  .ent .hd { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 9px; padding-right:36px; }
+  .ent .hw { font-size:21px; font-weight:700; color:var(--hl); }
+  .ent .hw.miss-hw { color:#9a3412; }
+  .ent .ipa { color:#555; }
+  .ent .pos { color:var(--muted); font-size:13px; }
+  .ent .from { color:var(--muted); font-size:13px; }
+  .ent .play { font-size:14px; padding:2px 9px; }
+  .ent .play.playing { background:var(--hlbg); }
+  .ent .vi { font-size:17px; font-weight:600; margin:3px 0; }
+  .ent .def { color:#333; }
+  .ent .ex { color:#555; font-style:italic; }
+  .ent .mp, .ent .mn { font-size:14px; margin:2px 0; }
+  .ent .mp i, .ent .mn i { font-style:normal; color:var(--muted); }
+  .ent .mn b { letter-spacing:.03em; }
+  .ent .fam { font-size:13px; color:var(--muted); margin-top:2px; }
+  .ent .more, .sen .more { display:flex; flex-wrap:wrap; gap:6px 12px; font-size:13px; margin-top:6px; color:var(--muted); align-items:center; }
+  #sheet a { color:var(--hl); }
+  .poly-box { margin-top:8px; padding:8px 10px; background:#f8fafc; border:1px solid var(--line); border-radius:8px; display:flex; gap:6px; flex-wrap:wrap; }
+  .poly-box input { flex:1; min-width:180px; padding:5px 9px; border:1px solid #ccc; border-radius:6px; font:14px system-ui, sans-serif; }
+  .seen { font-size:13px; color:var(--muted); margin-top:6px; }
+  .seen button { font-size:12px; padding:2px 7px; margin:2px 3px 0 0; }
+  .sen { border-top:1px solid var(--line); margin-top:8px; padding-top:8px; }
+  .sen q { display:block; color:#444; font-family:Georgia, serif; font-size:15px; }
+  .sen .vi-para { margin-top:6px; background:#f3f1e9; border-radius:6px; padding:6px 10px; white-space:pre-line; font-size:14.5px; }
+  .none { padding:6px 36px 4px 0; }
+
+  /* Full-screen / centered modal (Library & W61+ Collection) */
+  .modal { position:fixed; inset:0; z-index:8; background:rgba(0,0,0,.38); display:flex; justify-content:center; align-items:flex-start;
+           font:15px/1.45 system-ui, "Segoe UI", sans-serif; }
+  .modal[hidden] { display:none; }
+  body.modal-open { overflow:hidden; }
+  .modal .box { background:#fff; width:100%; max-width:600px; height:100%; display:flex; flex-direction:column; }
+  @media (min-width:601px) { .modal .box { margin-top:4vh; height:90vh; border-radius:14px; box-shadow:0 12px 42px rgba(0,0,0,.25); overflow:hidden; } }
+  .modal .top { display:flex; align-items:center; gap:8px; padding:10px 10px 8px 16px; padding-top:max(10px, env(safe-area-inset-top)); }
+  .modal .top b { flex:1; font-size:18px; }
+  .modal .top .x { border:none; background:none; font-size:26px; line-height:1; padding:2px 10px; color:#666; }
+  .modal .tabs { display:flex; gap:6px; padding:0 12px 10px; flex-wrap:wrap; }
+  .modal .tabs button { flex:1; min-width:110px; border-radius:20px; padding:6px 10px; font-size:13.5px; }
+  .modal .tabs button.on { background:var(--brand); color:#fff; border-color:var(--brand); }
+  .modal input[type=search] { margin:0 12px 6px; padding:9px 12px; border:1px solid #ccc; border-radius:10px; font:15.5px system-ui, sans-serif; background:#f7f7f7; }
+  .modal .info { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:2px 16px 8px; color:var(--muted); font-size:13px; flex-wrap:wrap; }
+  .modal .info button { font-size:12.5px; padding:2px 9px; }
+  .modal .list { flex:1; overflow:auto; -webkit-overflow-scrolling:touch; border-top:1px solid var(--line); padding-bottom:env(safe-area-inset-bottom); }
+  .modal .gh { position:sticky; top:0; z-index:1; background:#f6f5f0; color:#555; font-size:12px; font-weight:700; letter-spacing:.03em;
+               padding:5px 16px; border-bottom:1px solid var(--line); }
+  .modal .it { display:flex; gap:10px; align-items:center; width:100%; text-align:left; border:0; border-bottom:1px solid #f0f0f0;
+               border-radius:0; padding:10px 16px; background:#fff; color:inherit; }
+  .modal .it .n { width:2.2em; text-align:right; color:#999; font-variant-numeric:tabular-nums; flex:none; font-size:13px; }
+  .modal .it .tt { flex:1; min-width:0; }
+  .modal .it .tt b { display:block; font-weight:600; font-size:14.5px; }
+  .modal .it .tt small { color:var(--muted); font-size:12px; }
+  .modal .it .ck { flex:none; width:1.3em; text-align:center; color:#2e7d32; }
+  .modal .it.cur { background:var(--brandbg); box-shadow:inset 4px 0 var(--brand); }
+  .modal .it.cur .n, .modal .it.cur .tt small { color:var(--brand); }
+  .modal .empty { padding:24px 16px; color:var(--muted); }
+  .col-row { display:flex; gap:10px; align-items:flex-start; padding:10px 16px; border-bottom:1px solid #f0f0f0; }
+  .col-row .cbody { flex:1; min-width:0; }
+  .col-row .cbody b { color:#9a3412; font-size:15px; }
+  .col-row .cbody b.poly { color:var(--hl); }
+  .col-row .cbody .sub { font-size:13px; color:#555; margin-top:2px; }
+  .col-row .cbody .ctx { font-size:12.5px; color:var(--muted); font-style:italic; margin-top:3px; }
+  .col-row .del { border:none; background:none; color:#999; font-size:18px; padding:0 6px; }
+  .col-foot { display:flex; gap:8px; padding:10px 16px; border-top:1px solid var(--line); background:#fafafa; flex-wrap:wrap; }
+  @media (hover:hover) { .modal .it:hover { background:#f6f6f3; } .modal .it.cur:hover { background:var(--brandbg); } }
+</style>
+</head>
+<body>
+<header>
+  <button id="prev" title="Bài trước">◀</button>
+  <button id="pick" title="Chọn bài đọc" aria-haspopup="dialog"><span class="t"></span><span class="car">▼</span></button>
+  <button id="next" title="Bài tiếp">▶</button>
+  <span id="localBadge" class="local-tag" hidden title="Bản chạy trên máy có kèm Cambridge 16–20">LOCAL</span>
+  <span class="grow"></span>
+  <span class="seg" role="group" aria-label="Chế độ đọc">
+    <button id="modeRead" class="on" title="Đọc có tô màu từ mới & từ chưa có">Read</button>
+    <button id="modeClean" title="Ẩn toàn bộ màu tô để đọc trơn như đi thi">Clean</button>
+    <button id="modeReview" title="Che từ new để tự nhớ lại">Review</button>
+  </span>
+  <button id="tapMode" title="Chạm vào chữ để tra hay nghe">Tap: look up</button>
+  <button id="listen" title="Nghe đọc cả bài">▶ Listen</button>
+  <select id="voiceSel" title="Giọng đọc" style="max-width:190px"></select>
+  <select id="rate" title="Tốc độ"><option value="0.75">0.75×</option><option value="0.9" selected>0.9×</option><option value="1">1×</option></select>
+  <button id="pasteBtn" class="accent" title="Dán bài đọc tự do để phân tích từ vựng">📋 Dán bài</button>
+  <button id="colBtn" class="accent" title="Bộ sưu tập từ W61+ & nghĩa học thuật khác">⭐ W61+ (0)</button>
+</header>
+
+<main id="main"></main>
+
+<!-- Library modal -->
+<div id="lib" class="modal" hidden role="dialog" aria-label="Chọn bài đọc"><div class="box">
+  <div class="top"><b>Thư viện Reading</b><button class="x" id="libX" title="Đóng (Esc)">×</button></div>
+  <div class="tabs" id="libTabs"></div>
+  <input id="libQ" type="search" placeholder="Tìm theo tiêu đề, mã bài (R01, C16T1), hoặc một từ…" autocomplete="off">
+  <div class="info">
+    <span id="libInfo"></span>
+    <span>
+      <button id="libViOnly" title="Chỉ hiện bài đã có dịch tiếng Việt">Chỉ bài có VI</button>
+      <button id="libCur">Đang đọc</button>
+    </span>
+  </div>
+  <div class="list" id="libList"></div>
+</div></div>
+
+<!-- W61+ Collection & Polysemy modal -->
+<div id="colModal" class="modal" hidden role="dialog" aria-label="Bộ sưu tập từ vựng"><div class="box">
+  <div class="top"><b>Bộ sưu tập từ vựng</b><button class="x" id="colX" title="Đóng (Esc)">×</button></div>
+  <div class="tabs" id="colTabs">
+    <button data-ct="w61" class="on">Chưa có trong từ điển (W61+)</button>
+    <button data-ct="poly">Nghĩa học thuật khác</button>
+  </div>
+  <div class="info"><span id="colInfo"></span></div>
+  <div class="list" id="colList"></div>
+  <div class="col-foot">
+    <button id="colCopyTsv" class="on">Copy TSV</button>
+    <button id="colCopyJson">Copy JSON</button>
+    <button id="colClear" style="margin-left:auto;color:#b91c1c;border-color:#fecaca">Xóa danh sách</button>
+  </div>
+</div></div>
+
+<button id="backBtn" hidden title="Quay lại bảng từ (Backspace)">↩ Về bảng từ</button>
+<div id="sheet" hidden><div class="in"><button class="x" id="sheetX" title="Đóng (Esc)">×</button><div id="sheetBody"></div></div></div>
+
+<script>
+const PASSAGES = /*DATA*/null;
+const WORDS = /*WORDS*/null;
+const SERIES = /*SERIES*/null;
+const META = /*META*/null;
+
+(function () {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const main = $("main");
+  const LEX = WORDS.lex || {};
+  const UNK_FORMS = WORDS.unk || {};
+  const MISS_FORMS = WORDS.miss || {};
+  const SEEN = WORDS.seen || {};
+  const UNK_HEADS = new Set(WORDS.unkHeads || []);
+
+  if (META && META.isLocal) $("localBadge").hidden = false;
+
+  const esc = t => String(t ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const norm = w => w.toLowerCase().replace(/[’‘]/g, "'");
+  const byId = id => PASSAGES.findIndex(p => p.id === id);
+  const seriesName = id => (SERIES.find(x => x.id === id) || { name: id }).name;
+  const inSeries = p => PASSAGES.filter(x => x.series === p.series);
+
+  // ---------- persisted state (namespaced reading-*) ----------
+  const lsGet = (k, def) => { try { const v = localStorage.getItem(k); return v === null ? def : v; } catch (e) { return def; } };
+  const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+  const lsJson = (k, def) => { try { return JSON.parse(lsGet(k, "")) || def; } catch (e) { return def; } };
+
+  let cur = byId(lsGet("reading-cur-id", ""));
+  if (cur < 0) cur = 0;
+  let seen = new Set(lsJson("reading-seen", []));
+  let w61Map = lsJson("reading-w61", {});     // word_lower -> {w, zf, z, vi, p, passage, sentence, at}
+  let polyMap = lsJson("reading-poly", {});   // head_lower -> {w, dictVi, note, passage, sentence, at}
+  let wordTab = lsGet("reading-wordtab", "miss");     // "miss" | "new"
+  let wordView = lsGet("reading-wordview", "list");   // "list" | "cards"
+  let filterNew = "all";                              // all | c | m | r
+  let filterMiss = "all";                             // all | c | m | r
+  let hideRare = lsGet("reading-hiderare", "0") === "1";
+  let readMode = "read";                              // read | clean | review
+  let pasteActive = false;
+  let pastedPassage = null;
+  let unlockedWarn = new Set();
+
+  function readHash() {
+    const h = decodeURIComponent(location.hash.slice(1)).trim();
+    if (!h) return -1;
+    const id = h.split("?")[0].toUpperCase();
+    return PASSAGES.findIndex(p => p.id.toUpperCase() === id);
+  }
+  const hi = readHash();
+  if (hi >= 0) cur = hi;
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+
+  function markSeen(id) {
+    if (!id || id === "PASTE" || seen.has(id)) return;
+    seen.add(id);
+    lsSet("reading-seen", JSON.stringify([...seen]));
+  }
+  function saveW61() { lsSet("reading-w61", JSON.stringify(w61Map)); updateColBadge(); }
+  function savePoly() { lsSet("reading-poly", JSON.stringify(polyMap)); updateColBadge(); }
+  function updateColBadge() {
+    const n1 = Object.keys(w61Map).length, n2 = Object.keys(polyMap).length;
+    $("colBtn").textContent = "⭐ W61+ (" + (n1 + n2) + ")";
+  }
+  document.body.classList.toggle("hide-rare", hideRare);
+
+  // ---------- dictionary loader (same-origin /english-words-dictionary/data.js on web) ----------
+  const ON_WEB = /github\.io$/.test(location.hostname);
+  const DICT_BASE = ON_WEB ? "/english-words-dictionary/" : "../typing-app/exports/dictionary/site/";
+  const DICT_PAGE = ON_WEB ? "/english-words-dictionary/" : DICT_BASE + "index.html";
+  const AUDIO_CACHE = "dict-audio-v1";
+  let dict = null, dictState = "loading";
+
+  function loadDict() {
+    const sc = document.createElement("script");
+    sc.src = DICT_BASE + "data.js";
+    sc.onload = () => {
+      dict = new Map();
+      for (const e of (window.DICT && window.DICT.e) || []) {
+        const k = e.w.toLowerCase();
+        if (!dict.has(k)) dict.set(k, []);
+        dict.get(k).push(e);
+      }
+      dictState = dict.size ? "ok" : "failed";
+      if (pasteActive && pastedPassage) { pastedPassage = analyzePastedText(lsGet("reading-paste", "")); render(); }
+      else if (wordView === "cards" && wordTab === "new") refreshWords();
+      if (sheetWord) showWord(sheetWord.text, sheetWord.el, false);
+    };
+    sc.onerror = () => { dictState = "failed"; if (sheetWord) showWord(sheetWord.text, sheetWord.el, false); };
+    document.head.appendChild(sc);
+  }
+
+  // Client-side inflection + UK->US fallback (used in Paste & Read and lookup)
+  const FREE_JS = new Set("a an i one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred hundreds thousand thousands million millions billion first second third fourth fifth sixth seventh eighth ninth tenth am pm ok okay etc vs per via non pre post re co sub semi mid ex pro anti".split(" "));
+  const HYPH_PRE = new Set("non pre post anti co re sub inter intra multi over under out mis un self semi micro macro bio eco geo neuro socio pseudo quasi meta hyper ultra super mid ex pro trans counter extra cross".split(" "));
+
+  function clientCandidates(k) {
+    if (LEX[k]) return LEX[k];
+    if (!dict) return [k];
+    const tryWord = w => dict.has(w) ? [w] : null;
+    let hit = tryWord(k);
+    if (hit) return hit;
+    // UK -> US common suffixes
+    const uk = [];
+    if (k.includes("our") && k.length >= 5) uk.push(k.replace(/our(?=$|s$|ed$|ing$|ful$|less$|able$)/, "or"));
+    if (k.endsWith("isation")) uk.push(k.slice(0, -7) + "ization");
+    if (k.endsWith("ised")) uk.push(k.slice(0, -4) + "ized");
+    if (k.endsWith("ising")) uk.push(k.slice(0, -5) + "izing");
+    if (k.endsWith("ise") && k.length > 5) uk.push(k.slice(0, -3) + "ize");
+    if (k.endsWith("ises") && k.length > 6) uk.push(k.slice(0, -4) + "izes");
+    if (k.endsWith("re") && k.length >= 5) uk.push(k.slice(0, -2) + "er");
+    if (k.endsWith("res") && k.length >= 6) uk.push(k.slice(0, -3) + "ers");
+    if (k.endsWith("lled")) uk.push(k.slice(0, -4) + "led");
+    if (k.endsWith("lling")) uk.push(k.slice(0, -5) + "ling");
+    for (const v of uk) { if (v !== k && dict.has(v)) return [v]; }
+    // Inflectional suffixes
+    const baseTries = [];
+    const seeds = [k, ...uk.filter(v => v !== k)];
+    for (const s of seeds) {
+      if (s.endsWith("'s")) baseTries.push(s.slice(0, -2));
+      if (s.endsWith("ies") && s.length > 4) baseTries.push(s.slice(0, -3) + "y");
+      if (s.endsWith("ied") && s.length > 4) baseTries.push(s.slice(0, -3) + "y");
+      if (s.endsWith("ves") && s.length > 4) baseTries.push(s.slice(0, -3) + "f", s.slice(0, -3) + "fe");
+      if (s.endsWith("es") && s.length > 4) baseTries.push(s.slice(0, -2), s.slice(0, -1));
+      if (s.endsWith("s") && s.length > 3 && !s.endsWith("ss")) baseTries.push(s.slice(0, -1));
+      if (s.endsWith("ed") && s.length > 4) {
+        baseTries.push(s.slice(0, -2), s.slice(0, -1));
+        if (s.length > 5 && s[s.length - 3] === s[s.length - 4]) baseTries.push(s.slice(0, -3));
+      }
+      if (s.endsWith("ing") && s.length > 5) {
+        baseTries.push(s.slice(0, -3), s.slice(0, -3) + "e");
+        if (s.length > 6 && s[s.length - 4] === s[s.length - 5]) baseTries.push(s.slice(0, -4));
+      }
+      if (s.endsWith("ly") && s.length > 4) baseTries.push(s.slice(0, -2));
+      if (s.endsWith("er") && s.length > 4) baseTries.push(s.slice(0, -2), s.slice(0, -1));
+      if (s.endsWith("est") && s.length > 5) baseTries.push(s.slice(0, -3), s.slice(0, -2));
+    }
+    for (const b of baseTries) { if (dict.has(b)) return [b]; }
+    return [];
+  }
+  const cands = k => {
+    const c = LEX[k];
+    if (c) return c;
+    const cc = clientCandidates(k);
+    return cc.length ? cc : [k];
+  };
+
+  // ---------- Band labels ----------
+  const BAND_LABEL = { c: "Phổ biến", m: "Trung bình", r: "Hiếm" };
+  const BAND_EN = { c: "common", m: "mid", r: "rare" };
+  function zipfPillHtml(z, zf) {
+    if (!z) return "<span class='fz'>Chưa rõ</span>";
+    const lbl = (zf ? zf.toFixed(2) + " · " : "") + (BAND_LABEL[z] || z);
+    return "<span class='fz fz-" + z + "' title='Tần suất Zipf: Phổ biến ≥4.0 · Trung bình 3.0–3.99 · Hiếm <3.0'>" + esc(lbl) + "</span>";
+  }
+
+  // ---------- Passage rendering ----------
+  const WORD_RE = /\p{L}+(?:['’-]\p{L}+)*/gu;
+  function activePassage() { return pasteActive ? pastedPassage : PASSAGES[cur]; }
+
+  function wordsHtml(text, st, dynMaps) {
+    let out = "", last = 0;
+    const unkMap = dynMaps ? dynMaps.unk : UNK_FORMS;
+    const missMap = dynMaps ? dynMaps.miss : MISS_FORMS;
+    for (const m of text.matchAll(WORD_RE)) {
+      out += esc(text.slice(last, m.index)).replace(/\n/g, "<br>");
+      const w = m[0];
+      const hasMidCap = /[A-Z]/.test(w.slice(1));
+      const name = hasMidCap || (!st.first && /^[A-Z]/.test(w) && !/^I(?:'|’|$)/.test(w)) || (w.length >= 2 && w === w.toUpperCase() && /^[A-Z]+$/.test(w));
+      st.first = false;
+      if (/^[A-Za-z'’-]+$/.test(w)) {
+        const k = norm(w);
+        if (!name && unkMap[k]) {
+          const z = unkMap[k];
+          out += "<span class='nw nw-" + z + "' role='button' tabindex='0' data-first='" + esc(w[0]) + "'>" + esc(w) + "</span>";
+        } else if (!name && missMap[k]) {
+          const z = missMap[k][1] || "r";
+          out += "<span class='w mw mw-" + z + "'>" + esc(w) + "</span>";
+        } else {
+          out += "<span class='w'>" + esc(w) + "</span>";
+        }
+      } else {
+        out += esc(w);
+      }
+      last = m.index + w.length;
+    }
+    return out + esc(text.slice(last)).replace(/\n/g, "<br>");
+  }
+
+  function sentenceHtml(sen, dynMaps) {
+    return wordsHtml(sen, { first: true }, dynMaps);
+  }
+
+  function countBands(arr) {
+    let c = 0, m = 0, r = 0;
+    for (const x of arr) { if (x.z === "c") c++; else if (x.z === "m") m++; else r++; }
+    return { c, m, r };
+  }
+
+  function render() {
+    stopSpeak();
+    closeSheet();
+    $("backBtn").hidden = true;
+    backRow = null;
+    $("pasteBtn").classList.toggle("on", pasteActive);
+    updateColBadge();
+
+    if (pasteActive) {
+      renderPasteView();
+      return;
+    }
+    const s = PASSAGES[cur];
+    if (!s) { main.innerHTML = "<p>Chưa có bài đọc nào.</p>"; return; }
+    lsSet("reading-cur-id", s.id);
+    history.replaceState(null, "", "#" + s.id);
+    const list = inSeries(s);
+    $("pick").querySelector(".t").textContent = s.id + " · " + s.title;
+    markSeen(s.id);
+
+    const nb = countBands(s.new || []);
+    const mb = countBands(s.miss || []);
+    let h = "<h1>" + esc(s.title) + "</h1><div class='meta'>" +
+      "<span>" + esc(seriesName(s.series)) + " · " + esc(s.group) + " · " + (list.indexOf(s) + 1) + "/" + list.length + "</span>" +
+      "<span>" + esc(s.id) + (s.level ? " · " + esc(s.level) : "") + " · " + s.words + " từ</span>" +
+      (s.hasVi ? "<span class='pill vi'>Có dịch VI</span>" : "") +
+      (s.warn ? "<span class='pill warn'>⚠️ Đề thi thử</span>" : "") + "</div>";
+
+    if (s.warn && !unlockedWarn.has(s.id)) {
+      h += "<div class='guard'><h3>⚠️ Bài thuộc nhóm Cam 19–20 (để thi thử)</h3>" +
+        "<div>Bài này được đánh dấu giữ lại để đo trình độ thực tế. Nếu đọc trước có thể làm mất tính khách quan khi làm đề.</div>" +
+        "<div class='acts'><button id='unlockBtn' class='on'>Tôi chắc chắn, mở đọc bài này</button>" +
+        "<button id='pickOtherBtn'>Chọn bài khác</button></div></div>";
+      main.innerHTML = h;
+      $("unlockBtn").onclick = () => { unlockedWarn.add(s.id); render(); };
+      $("pickOtherBtn").onclick = openLib;
+      window.scrollTo(0, 0);
+      return;
+    }
+
+    h += "<div class='bar'>" +
+      (s.hasVi ? "<button id='allViBtn'>Hiện tất cả VI</button>" : "") +
+      "<button id='rareBtn' class='" + (hideRare ? "on" : "") + "' title='Ẩn gạch chân các từ tần suất hiếm (Zipf < 3.0)'>" +
+      (hideRare ? "Đang ẩn tô Rare" : "Ẩn tô Rare") + "</button>" +
+      "<span class='legend'>" +
+        "<span><b style='color:var(--hl)'>Xanh</b>: từ new (" + s.new.length + ": " + nb.c + "C/" + nb.m + "M/" + nb.r + "R)</span>" +
+        "<span><b style='color:#b45309'>Cam</b>: chưa có (" + s.miss.length + ": " + mb.c + "C/" + mb.m + "M/" + mb.r + "R)</span>" +
+      "</span></div>";
+
+    let sn = 0;
+    s.p.forEach(([quote, sents, vi], pi) => {
+      const t = sents.map(sen => "<span class='s' data-n='" + (++sn) + "'>" + sentenceHtml(sen, null) + "</span>").join("") +
+                (vi ? "<button class='vib' data-p='" + pi + "' title='Dịch tiếng Việt đoạn này'>VI</button>" : "");
+      h += (quote ? "<blockquote><p data-p='" + pi + "'>" + t + "</p></blockquote>" : "<p data-p='" + pi + "'>" + t + "</p>") +
+           (vi ? "<div class='pvi' id='pvi" + pi + "' hidden>" + esc(vi) + "</div>" : "");
+    });
+
+    h += wordSectionHtml(s);
+    h += "<div class='nav'><button id='prev2'>◀ Bài trước</button><button id='next2'>Bài tiếp ▶</button></div>";
+    h += "<div class='help'>Chạm bất kỳ từ nào để tra từ điển & audio Jon. <b>Clean</b>: tắt màu tô để đọc như đi thi. <b>Review</b>: che từ new. " +
+         "Tích chọn ở bảng <b>Từ chưa có</b> (ưu tiên Common + Mid) rồi mở <b>⭐ W61+</b> để copy gửi AI nạp từ điển.</div>";
+    main.innerHTML = h;
+    bindPassageControls(s);
+    refreshWords();
+    window.scrollTo(0, 0);
+  }
+
+  function wordSectionHtml(s) {
+    return "<div class='wsec' id='wordsArea'>" +
+      "<div class='whead'><div class='mtabs'>" +
+        "<button data-wt='miss' class='" + (wordTab === "miss" ? "on" : "") + "'>Từ chưa có (" + s.miss.length + ")</button>" +
+        "<button data-wt='new' class='" + (wordTab === "new" ? "on" : "") + "'>Từ new trong từ điển (" + s.new.length + ")</button>" +
+      "</div></div>" +
+      "<div id='wordsBox'></div></div>";
+  }
+
+  function bindPassageControls(s) {
+    const av = $("allViBtn");
+    if (av) {
+      let shownAll = false;
+      av.onclick = () => {
+        shownAll = !shownAll;
+        main.querySelectorAll(".pvi").forEach(d => { d.hidden = !shownAll; });
+        av.textContent = shownAll ? "Ẩn tất cả VI" : "Hiện tất cả VI";
+        av.classList.toggle("on", shownAll);
+      };
+    }
+    const rb = $("rareBtn");
+    if (rb) {
+      rb.onclick = () => {
+        hideRare = !hideRare;
+        lsSet("reading-hiderare", hideRare ? "1" : "0");
+        document.body.classList.toggle("hide-rare", hideRare);
+        rb.textContent = hideRare ? "Đang ẩn tô Rare" : "Ẩn tô Rare";
+        rb.classList.toggle("on", hideRare);
+      };
+    }
+    main.querySelectorAll(".mtabs button").forEach(b => b.onclick = () => {
+      wordTab = b.dataset.wt;
+      lsSet("reading-wordtab", wordTab);
+      main.querySelectorAll(".mtabs button").forEach(x => x.classList.toggle("on", x.dataset.wt === wordTab));
+      refreshWords();
+    });
+    const p2 = $("prev2"), n2 = $("next2");
+    if (p2) p2.onclick = () => go(-1);
+    if (n2) n2.onclick = () => go(1);
+  }
+
+  // ---------- Word tables (Missing words + New words) ----------
+  let backRow = null;
+  let cardEntries = [];
+  function rowWord(tr) { return tr.querySelector(".w").textContent; }
+
+  function wordCardHtml(n) {
+    const e = dict && (dict.get(n.w.toLowerCase()) || [])[0];
+    const head = w => "<div class='nwr wcard ent' tabindex='0'><div class='hd'><span class='hw w' role='button' title='Tìm trong bài'>" + esc(w) + "</span>";
+    if (!e) {
+      return head(n.w) + (n.p ? "<span class='pos'>" + esc(n.p) + "</span>" : "") + zipfPillHtml(n.z, n.zf) +
+        "<button class='play' data-say='" + esc(n.w) + "' title='Nghe'>🔊</button></div>" +
+        "<div class='vi'>" + esc(n.vi) + "</div></div>";
+    }
+    const i = cardEntries.push(e) - 1;
+    return head(e.w) + (e.i ? "<span class='ipa'>/" + esc(e.i) + "/</span>" : "") + (e.p ? "<span class='pos'>" + esc(e.p) + "</span>" : "") +
+      "<button class='play' data-ce='" + i + "' title='Nghe'>🔊</button>" + zipfPillHtml(e.z || n.z, n.zf) + "</div>" +
+      "<div class='vi'>" + esc(e.vi || n.vi) + "</div>" + hookHtml(e) + partsHtml(e) +
+      "<div class='more'>" + (e.u ? "<span>" + esc(e.u) + (e.g ? " · p." + e.g : "") + "</span>" : "") +
+      ext(DICT_PAGE + "#q=" + encodeURIComponent(e.w), "Dictionary") + ext(camUrl(e.w), "Cambridge") + ext(imgUrl(e.w), "Clipart") + "</div></div>";
+  }
+
+  function refreshWords() {
+    const box = $("wordsBox"), s = activePassage();
+    if (!box || !s) return;
+    cardEntries = [];
+    if (wordTab === "miss") {
+      const mb = countBands(s.miss);
+      const list = filterMiss === "all" ? s.miss : s.miss.filter(x => x.z === filterMiss);
+      let h = "<div class='fbar'>" +
+        "<button data-fm='all' class='" + (filterMiss === "all" ? "on" : "") + "'>Tất cả (" + s.miss.length + ")</button>" +
+        "<button data-fm='c' class='" + (filterMiss === "c" ? "on" : "") + "'>Phổ biến (" + mb.c + ")</button>" +
+        "<button data-fm='m' class='" + (filterMiss === "m" ? "on" : "") + "'>Vừa (" + mb.m + ")</button>" +
+        "<button data-fm='r' class='" + (filterMiss === "r" ? "on" : "") + "'>Hiếm (" + mb.r + ")</button>" +
+        "<span class='sp'></span>" +
+        "<button id='pickCM' title='Tích chọn tất cả từ Phổ biến + Vừa (bỏ qua từ hiếm)'>✓ Chọn Common + Mid</button>" +
+        "<button id='pickAllMiss'>✓ Chọn hết</button>" +
+        "<button id='unpickMiss'>Bỏ chọn</button>" +
+      "</div>";
+      if (!list.length) {
+        h += "<div style='color:var(--muted);padding:10px 0'>Không có từ nào trong nhóm này.</div>";
+      } else {
+        h += "<div class='keys'>Xếp theo tần suất <b>Zipf từ cao xuống thấp</b>. Tích ô bên trái để đưa vào <b>⭐ W61+</b>; bấm từ để nhảy lên bài & tra.</div>";
+        h += "<table>" + list.map(m => {
+          const k = m.w.toLowerCase();
+          const checked = !!w61Map[k];
+          const rec = (SEEN[k] || []).length;
+          return "<tr class='nwr' tabindex='0'>" +
+            "<td class='ck'><input type='checkbox' data-w61='" + esc(k) + "'" + (checked ? " checked" : "") + " title='Chọn vào W61+'></td>" +
+            "<td class='w mw-lbl' role='button' title='Tìm trong bài'>" + esc(m.w) + "</td>" +
+            "<td class='z'>" + zipfPillHtml(m.z, m.zf) + "</td>" +
+            "<td class='p'>" + esc(m.p || "") + "</td>" +
+            "<td class='vi' role='button'><span>" + esc(m.vi || "") + "</span></td>" +
+            "<td class='cnt' title='Xuất hiện trong " + rec + " bài'>" + (rec > 1 ? "↻ " + rec + " bài" : "") + "</td></tr>";
+        }).join("") + "</table>";
+      }
+      box.innerHTML = h;
+      box.querySelectorAll("[data-fm]").forEach(b => b.onclick = () => { filterMiss = b.dataset.fm; refreshWords(); });
+      const pcm = $("pickCM"), pall = $("pickAllMiss"), pun = $("unpickMiss");
+      if (pcm) pcm.onclick = () => { batchSelectMiss(s, m => m.z === "c" || m.z === "m", true); };
+      if (pall) pall.onclick = () => { batchSelectMiss(s, () => true, true); };
+      if (pun) pun.onclick = () => { batchSelectMiss(s, () => true, false); };
+    } else {
+      const nb = countBands(s.new);
+      const list = filterNew === "all" ? s.new : s.new.filter(x => x.z === filterNew);
+      let h = "<div class='fbar'>" +
+        "<button data-fn='all' class='" + (filterNew === "all" ? "on" : "") + "'>Tất cả (" + s.new.length + ")</button>" +
+        "<button data-fn='c' class='" + (filterNew === "c" ? "on" : "") + "'>Common (" + nb.c + ")</button>" +
+        "<button data-fn='m' class='" + (filterNew === "m" ? "on" : "") + "'>Mid (" + nb.m + ")</button>" +
+        "<button data-fn='r' class='" + (filterNew === "r" ? "on" : "") + "'>Rare (" + nb.r + ")</button>" +
+        "<span class='sp'></span>" +
+        "<span class='seg'><button data-view='list' class='" + (wordView === "list" ? "on" : "") + "'>List</button>" +
+        "<button data-view='cards' class='" + (wordView === "cards" ? "on" : "") + "'>Cards</button></span>" +
+        "<button id='viBtn'>" + (document.body.classList.contains("hidevi") ? "Hiện" : "Ẩn") + " VI</button>" +
+      "</div>";
+      if (!list.length) {
+        h += "<div style='color:var(--muted);padding:10px 0'>Không có từ nào trong nhóm này.</div>";
+      } else {
+        h += "<div class='keys'>Phím: <kbd>↑</kbd> <kbd>↓</kbd> di chuyển · <kbd>Space</kbd> ẩn/hiện nghĩa · <kbd>Enter</kbd> tìm trong bài · <kbd>Backspace</kbd> quay lại · Vimium <kbd>f</kbd></div>";
+        h += wordView === "cards"
+          ? "<div class='wcards'>" + list.map(wordCardHtml).join("") + "</div>"
+          : "<table>" + list.map(n => "<tr class='nwr' tabindex='0'>" +
+              "<td class='w' role='button' title='Tìm trong bài'>" + esc(n.w) + "</td>" +
+              "<td class='z'>" + zipfPillHtml(n.z, n.zf) + "</td>" +
+              "<td class='p'>" + esc(n.p) + "</td>" +
+              "<td class='vi' role='button' title='Ẩn/hiện nghĩa'><span>" + esc(n.vi) + "</span></td></tr>").join("") + "</table>";
+      }
+      box.innerHTML = h;
+      box.querySelectorAll("[data-fn]").forEach(b => b.onclick = () => { filterNew = b.dataset.fn; refreshWords(); });
+      box.querySelectorAll("[data-view]").forEach(b => b.onclick = () => {
+        wordView = b.dataset.view; lsSet("reading-wordview", wordView); refreshWords();
+      });
+      const vb = $("viBtn");
+      if (vb) vb.onclick = () => {
+        document.body.classList.toggle("hidevi");
+        vb.textContent = document.body.classList.contains("hidevi") ? "Hiện VI" : "Ẩn VI";
+      };
+    }
+  }
+
+  function findSentenceForWord(wordLower) {
+    const el = [...main.querySelectorAll(".w, .nw")].find(x => norm(x.textContent) === wordLower || cands(norm(x.textContent)).includes(wordLower));
+    const sen = el && el.closest(".s");
+    return sen ? cleanText(sen) : "";
+  }
+
+  function toggleW61(word, metaObj, forceState) {
+    const k = norm(word);
+    const shouldAdd = forceState !== undefined ? forceState : !w61Map[k];
+    if (shouldAdd) {
+      const s = activePassage();
+      const mf = (s && s.miss.find(x => x.w.toLowerCase() === k)) || null;
+      const zinfo = MISS_FORMS[k];
+      w61Map[k] = {
+        w: k,
+        zf: (metaObj && metaObj.zf) || (mf && mf.zf) || (zinfo && zinfo[0]) || 0,
+        z: (metaObj && metaObj.z) || (mf && mf.z) || (zinfo && zinfo[1]) || "",
+        p: (metaObj && metaObj.p) || (mf && mf.p) || "",
+        vi: (metaObj && metaObj.vi) || (mf && mf.vi) || "",
+        passage: (s && s.id) || "PASTE",
+        sentence: (metaObj && metaObj.sentence) || findSentenceForWord(k),
+        at: new Date().toISOString().slice(0, 10),
+      };
+    } else {
+      delete w61Map[k];
+    }
+    saveW61();
+  }
+
+  function batchSelectMiss(s, pred, state) {
+    for (const m of s.miss) {
+      if (pred(m)) toggleW61(m.w, m, state);
+    }
+    refreshWords();
+  }
+
+  function gotoRow(tr) {
+    const text = rowWord(tr), head = norm(text);
+    const el = [...main.querySelectorAll(".w, .nw")].find(x => cands(norm(x.textContent)).includes(head) || norm(x.textContent) === head);
+    backRow = tr;
+    $("backBtn").hidden = false;
+    showWord(text, el || null, true);
+    if (el) {
+      el.classList.remove("flash");
+      requestAnimationFrame(() => { el.scrollIntoView({ block: "center" }); el.classList.add("flash"); });
+    }
+  }
+  function goBack() {
+    if (!backRow || !backRow.isConnected) { backRow = null; $("backBtn").hidden = true; return false; }
+    const tr = backRow; backRow = null; $("backBtn").hidden = true; closeSheet();
+    tr.scrollIntoView({ block: "center" }); tr.focus({ preventScroll: true });
+    return true;
+  }
+  function moveRow(tr, d) {
+    const rows = [...main.querySelectorAll(".nwr")];
+    const next = rows[rows.indexOf(tr) + d];
+    if (next) { next.focus({ preventScroll: true }); next.scrollIntoView({ block: "nearest" }); }
+  }
+  function focusWord(head) {
+    const el = [...main.querySelectorAll(".w, .nw")].find(x => cands(norm(x.textContent)).includes(head) || norm(x.textContent) === head);
+    if (!el) return;
+    requestAnimationFrame(() => { el.scrollIntoView({ block: "center" }); el.classList.add("flash"); });
+  }
+
+  // ---------- Paste & Read (client-side analyzer) ----------
+  function splitSentsJs(text) {
+    const parts = text.match(/[^.!?]+(?:[.!?]+["'’”)\]]*\s*|$)/g) || [text];
+    const out = [];
+    for (const p of parts) {
+      if (!p) continue;
+      if (out.length && /(?:\b(?:Mr|Mrs|Ms|Dr|Prof|St|vs|etc|Fig|No|e\.g|i\.e)\.|(?:\([A-Z]\)|^[A-Z])\.)$/.test(out[out.length - 1].trimEnd())) {
+        out[out.length - 1] += p;
+      } else out.push(p);
+    }
+    return out;
+  }
+
+  function analyzePastedText(raw) {
+    const text = (raw || "").trim();
+    if (!text) return null;
+    const rawBlocks = text.split(/\n\s*\n/).filter(b => b.trim());
+    const paras = [];
+    const allEn = [];
+    for (const blk of rawBlocks) {
+      const enL = [], viL = [];
+      for (const line of blk.split("\n")) {
+        const s = line.trim();
+        if (s.startsWith("=")) viL.push(s.slice(1).trim());
+        else if (s) enL.push(line.trimEnd());
+      }
+      if (enL.length) {
+        const en = enL.join(" "), vi = viL.join("\n");
+        allEn.push(en);
+        paras.push(vi ? [0, splitSentsJs(en), vi] : [0, splitSentsJs(en)]);
+      }
+    }
+    const full = allEn.join("\n\n");
+    const unkMap = {}, missMap = {};
+    const newArr = [], newSeen = new Set();
+    const missArr = [], missSeen = new Set();
+    let wordCount = 0;
+
+    // First pass: check lower-case occurrences
+    const lowerSeen = new Set();
+    for (const m of full.matchAll(WORD_RE)) {
+      if (/^[A-Za-z'’-]+$/.test(m[0]) && !/^[A-Z]/.test(m[0])) lowerSeen.add(norm(m[0]));
+    }
+    for (const para of paras) {
+      for (const sen of para[1]) {
+        let first = true;
+        for (const m of sen.matchAll(WORD_RE)) {
+          const w = m[0];
+          if (!/^[A-Za-z'’-]+$/.test(w)) continue;
+          wordCount++;
+          const k = norm(w);
+          const hasMidCap = /[A-Z]/.test(w.slice(1));
+          const isName = hasMidCap || (!first && /^[A-Z]/.test(w) && !/^I(?:'|’|$)/.test(w)) || (w.length >= 2 && w === w.toUpperCase());
+          first = false;
+          if (k.length <= 1 || FREE_JS.has(k) || k.includes("'") || hasMidCap) continue;
+          const cs = clientCandidates(k);
+          if (cs.length) {
+            if (cs.every(c => UNK_HEADS.has(c))) {
+              const head = cs[0];
+              const de = dict && (dict.get(head) || [])[0];
+              const z = (de && de.z) || UNK_FORMS[k] || "m";
+              unkMap[k] = z;
+              if (!newSeen.has(head)) {
+                newSeen.add(head);
+                newArr.push({ w: (de && de.w) || head, p: (de && de.p) || "", vi: (de && de.vi) || "", z, zf: 0 });
+              }
+            }
+          } else {
+            // Check hyphenated compound
+            let covered = false;
+            if (k.includes("-")) {
+              const parts = k.split("-").filter(Boolean);
+              if (parts.length >= 2 && parts.every(pt => FREE_JS.has(pt) || HYPH_PRE.has(pt) || clientCandidates(pt).length > 0)) covered = true;
+            }
+            if (!covered && !(isName && !lowerSeen.has(k))) {
+              const zinfo = MISS_FORMS[k] || [0, ""];
+              missMap[k] = zinfo;
+              if (!missSeen.has(k)) {
+                missSeen.add(k);
+                missArr.push({ w: k, z: zinfo[1] || "m", zf: zinfo[0] || 0 });
+              }
+            }
+          }
+        }
+      }
+    }
+    missArr.sort((a, b) => (b.zf - a.zf) || a.w.localeCompare(b.w));
+    return {
+      id: "PASTE", series: "paste", group: "Dán tự do", title: "Bài đọc dán tự do",
+      level: "", hasVi: paras.some(p => !!p[2]), warn: false, words: wordCount,
+      p: paras, new: newArr, miss: missArr, extra: [],
+      dynMaps: { unk: unkMap, miss: missMap },
+    };
+  }
+
+  function renderPasteView() {
+    const saved = lsGet("reading-paste", "");
+    let h = "<div class='paste-wrap'><h1>📋 Dán bài tự do (Paste & Read)</h1>" +
+      "<div class='meta'>Dán bất kỳ bài Reading nào (muốn thêm dịch tiếng Việt thì thêm dòng bắt đầu bằng <code>= </code> ngay dưới đoạn). Trang tự tô màu theo bộ 9.142 từ của bạn.</div>" +
+      "<textarea id='pasteInput' placeholder='Dán đoạn tiếng Anh vào đây...'>" + esc(saved) + "</textarea>" +
+      "<div class='acts'><button id='doPaste' class='on'>Phân tích & Đọc</button>" +
+      "<button id='clearPaste'>Xóa ô</button>" +
+      "<button id='exitPaste' style='margin-left:auto'>← Quay lại kho bài</button></div></div>";
+
+    if (pastedPassage) {
+      const s = pastedPassage;
+      const nb = countBands(s.new), mb = countBands(s.miss);
+      h += "<hr style='border:0;border-top:1px solid var(--line);margin:14px 0 18px'>" +
+        "<div class='bar'>" +
+        (s.hasVi ? "<button id='allViBtn'>Hiện tất cả VI</button>" : "") +
+        "<button id='rareBtn' class='" + (hideRare ? "on" : "") + "'>" + (hideRare ? "Đang ẩn tô Rare" : "Ẩn tô Rare") + "</button>" +
+        "<span class='legend'><span>" + s.words + " từ</span><span><b style='color:var(--hl)'>Xanh</b>: " + s.new.length + "</span><span><b style='color:#b45309'>Cam</b>: " + s.miss.length + "</span></span></div>";
+      let sn = 0;
+      s.p.forEach(([quote, sents, vi], pi) => {
+        const t = sents.map(sen => "<span class='s' data-n='" + (++sn) + "'>" + sentenceHtml(sen, s.dynMaps) + "</span>").join("") +
+                  (vi ? "<button class='vib' data-p='" + pi + "'>VI</button>" : "");
+        h += "<p data-p='" + pi + "'>" + t + "</p>" + (vi ? "<div class='pvi' id='pvi" + pi + "' hidden>" + esc(vi) + "</div>" : "");
+      });
+      h += wordSectionHtml(s);
+    }
+    main.innerHTML = h;
+    $("doPaste").onclick = () => {
+      const val = $("pasteInput").value;
+      lsSet("reading-paste", val);
+      pastedPassage = analyzePastedText(val);
+      render();
+    };
+    $("clearPaste").onclick = () => { $("pasteInput").value = ""; lsSet("reading-paste", ""); pastedPassage = null; render(); };
+    $("exitPaste").onclick = () => { pasteActive = false; render(); };
+    if (pastedPassage) { bindPassageControls(pastedPassage); refreshWords(); }
+  }
+
+  $("pasteBtn").onclick = () => {
+    pasteActive = !pasteActive;
+    if (pasteActive && !pastedPassage) {
+      const saved = lsGet("reading-paste", "");
+      if (saved.trim()) pastedPassage = analyzePastedText(saved);
+    }
+    render();
+  };
+
+  // ---------- Navigation & Library modal ----------
+  function go(d) {
+    if (pasteActive) { pasteActive = false; render(); return; }
+    const list = inSeries(PASSAGES[cur]), k = list.indexOf(PASSAGES[cur]) + d;
+    if (k >= 0 && k < list.length) { cur = PASSAGES.indexOf(list[k]); render(); }
+  }
+  $("prev").onclick = () => go(-1);
+  $("next").onclick = () => go(1);
+
+  const lib = $("lib"), libList = $("libList"), libQ = $("libQ");
+  let libSeries = null, libViOnly = false;
+  const fold = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").toLowerCase();
+
+  function drawLib(scrollToCur) {
+    $("libTabs").innerHTML = SERIES.map(se => {
+      const n = PASSAGES.filter(p => p.series === se.id).length;
+      return n ? "<button data-se='" + se.id + "'" + (se.id === libSeries ? " class='on'" : "") + ">" + esc(se.name) + " (" + n + ")</button>" : "";
+    }).join("");
+    $("libViOnly").classList.toggle("on", libViOnly);
+    const q = fold(libQ.value.trim());
+    const all = PASSAGES.map((p, i) => [p, i]).filter(([p]) => p.series === libSeries);
+    let h = "", group = "", shown = 0;
+    all.forEach(([p, i], j) => {
+      if (libViOnly && !p.hasVi) return;
+      let hit = "";
+      if (q) {
+        const num = String(j + 1);
+        const inTitle = /^\d+$/.test(q) ? num.startsWith(q) : fold(p.title).includes(q) || fold(p.id).includes(q) || fold(p.group).includes(q);
+        if (!inTitle) {
+          const wn = q.length > 1 && p.new.find(n => fold(n.w).startsWith(q));
+          const wm = !wn && q.length > 1 && p.miss.find(m => fold(m.w).startsWith(q));
+          if (!wn && !wm) return;
+          hit = " · có từ: " + (wn ? wn.w : wm.w);
+        }
+      }
+      if (p.group && p.group !== group) { group = p.group; h += "<div class='gh'>" + esc(group) + "</div>"; }
+      shown++;
+      h += "<button class='it" + (i === cur && !pasteActive ? " cur" : "") + "' data-i='" + i + "'>" +
+        "<span class='n'>" + (j + 1) + "</span>" +
+        "<span class='tt'><b>" + esc(p.title) + " " + (p.hasVi ? "<span class='pill vi'>VI</span>" : "") + (p.warn ? " <span class='pill warn'>⚠️</span>" : "") + "</b>" +
+        "<small>" + esc(p.id) + (p.level ? " · " + esc(p.level) : "") + " · " + p.words + "w · " + p.new.length + " new · " + p.miss.length + " ngoài từ điển" + esc(hit) + "</small></span>" +
+        "<span class='ck'>" + (seen.has(p.id) ? "✓" : "") + "</span></button>";
+    });
+    libList.innerHTML = h || "<div class='empty'>Không tìm thấy bài đọc phù hợp.</div>";
+    const here = all.findIndex(([, i]) => i === cur);
+    const done = all.filter(([p]) => seen.has(p.id)).length;
+    const viCnt = all.filter(([p]) => p.hasVi).length;
+    $("libInfo").textContent = all.length + " bài · đã mở " + done + (viCnt ? " · " + viCnt + " có VI" : "") + (q || libViOnly ? " · lọc còn " + shown : "");
+    $("libCur").hidden = here < 0 || !!q;
+    if (scrollToCur && here >= 0) { const c = libList.querySelector(".it.cur"); if (c) c.scrollIntoView({ block: "center" }); }
+    else libList.scrollTop = 0;
+  }
+
+  function openLib() {
+    libSeries = (PASSAGES[cur] && PASSAGES[cur].series) || SERIES[0].id;
+    libQ.value = "";
+    lib.hidden = false;
+    document.body.classList.add("modal-open");
+    closeSheet();
+    drawLib(true);
+    if (window.matchMedia("(hover: hover)").matches) libQ.focus({ preventScroll: true });
+  }
+  function closeLib() { lib.hidden = true; if ($("colModal").hidden) document.body.classList.remove("modal-open"); }
+  $("pick").onclick = openLib;
+  $("libX").onclick = closeLib;
+  lib.addEventListener("click", ev => { if (ev.target === lib) closeLib(); });
+  $("libTabs").onclick = ev => { const b = ev.target.closest("button"); if (!b) return; libSeries = b.dataset.se; drawLib(true); };
+  $("libViOnly").onclick = () => { libViOnly = !libViOnly; drawLib(false); };
+  libQ.oninput = () => drawLib(false);
+  libQ.onkeydown = ev => { if (ev.key === "Enter") { const f = libList.querySelector(".it"); if (f) f.click(); } };
+  $("libCur").onclick = () => { libQ.value = ""; libViOnly = false; libSeries = PASSAGES[cur].series; drawLib(true); };
+  libList.onclick = ev => {
+    const it = ev.target.closest(".it");
+    if (!it) return;
+    closeLib(); pasteActive = false; cur = +it.dataset.i; render();
+  };
+  addEventListener("hashchange", () => {
+    const i = readHash();
+    if (i >= 0 && (i !== cur || pasteActive)) { pasteActive = false; cur = i; render(); }
+  });
+
+  // ---------- Collection & Polysemy modal ----------
+  const colModal = $("colModal");
+  let colTab = "w61";
+
+  function drawCol() {
+    const w61Arr = Object.values(w61Map).sort((a, b) => (b.zf - a.zf) || a.w.localeCompare(b.w));
+    const polyArr = Object.values(polyMap).sort((a, b) => a.w.localeCompare(b.w));
+    $("colTabs").innerHTML =
+      "<button data-ct='w61' class='" + (colTab === "w61" ? "on" : "") + "'>Chưa có · W61+ (" + w61Arr.length + ")</button>" +
+      "<button data-ct='poly' class='" + (colTab === "poly" ? "on" : "") + "'>Nghĩa học thuật khác (" + polyArr.length + ")</button>";
+    if (colTab === "w61") {
+      $("colInfo").textContent = w61Arr.length + " từ đã đánh dấu để nạp vào W61+ (xếp theo Zipf giảm dần)";
+      $("colList").innerHTML = w61Arr.length ? w61Arr.map(x =>
+        "<div class='col-row'><div class='cbody'><b>" + esc(x.w) + "</b> " + zipfPillHtml(x.z, x.zf) +
+        " <small style='color:var(--muted)'>" + esc(x.passage) + "</small>" +
+        (x.vi ? "<div class='sub'>" + (x.p ? "<i>(" + esc(x.p) + ")</i> " : "") + esc(x.vi) + "</div>" : "") +
+        (x.sentence ? "<div class='ctx'>" + esc(x.sentence) + "</div>" : "") +
+        "</div><button class='del' data-delw='" + esc(x.w) + "' title='Xóa'>×</button></div>").join("")
+        : "<div class='empty'>Chưa chọn từ nào. Hãy tích chọn ở bảng <b>Từ chưa có</b> hoặc bấm <b>＋ Thêm vào W61+</b> khi tra từ.</div>";
+    } else {
+      $("colInfo").textContent = polyArr.length + " từ quen có nghĩa học thuật khác với nghĩa duy nhất trong từ điển";
+      $("colList").innerHTML = polyArr.length ? polyArr.map(x =>
+        "<div class='col-row'><div class='cbody'><b class='poly'>" + esc(x.w) + "</b> <small style='color:var(--muted)'>" + esc(x.passage) + "</small>" +
+        "<div class='sub'>Từ điển: <i>" + esc(x.dictVi || "—") + "</i> → Trong Reading: <b>" + esc(x.note || "(chưa ghi)") + "</b></div>" +
+        (x.sentence ? "<div class='ctx'>" + esc(x.sentence) + "</div>" : "") +
+        "</div><button class='del' data-delp='" + esc(x.w.toLowerCase()) + "' title='Xóa'>×</button></div>").join("")
+        : "<div class='empty'>Chưa đánh dấu từ nào. Khi tra một từ đã có trong từ điển, bấm <b>📌 Lưu nghĩa học thuật khác</b> nếu nghĩa trong bài lệch với từ điển.</div>";
+    }
+  }
+  function openCol() { closeSheet(); colModal.hidden = false; document.body.classList.add("modal-open"); drawCol(); }
+  function closeCol() { colModal.hidden = true; if (lib.hidden) document.body.classList.remove("modal-open"); }
+  $("colBtn").onclick = openCol;
+  $("colX").onclick = closeCol;
+  colModal.addEventListener("click", ev => { if (ev.target === colModal) closeCol(); });
+  $("colTabs").onclick = ev => { const b = ev.target.closest("button"); if (!b) return; colTab = b.dataset.ct; drawCol(); };
+  $("colList").onclick = ev => {
+    const b = ev.target.closest("button.del");
+    if (!b) return;
+    if (b.dataset.delw) { delete w61Map[b.dataset.delw]; saveW61(); refreshWords(); drawCol(); }
+    if (b.dataset.delp) { delete polyMap[b.dataset.delp]; savePoly(); drawCol(); }
+  };
+  function copyText(text, btn) {
+    (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(
+      () => { const old = btn.textContent; btn.textContent = "Đã copy ✓"; setTimeout(() => { btn.textContent = old; }, 1400); },
+      () => { prompt("Copy:", text); });
+  }
+  $("colCopyTsv").onclick = () => {
+    if (colTab === "w61") {
+      const rows = Object.values(w61Map).sort((a, b) => b.zf - a.zf);
+      const tsv = ["word\tzipf\tband\tpos\tvi\tpassage\tsentence"]
+        .concat(rows.map(x => [x.w, x.zf || "", BAND_EN[x.z] || "", x.p || "", x.vi || "", x.passage || "", (x.sentence || "").replace(/\s+/g, " ")].join("\t"))).join("\n");
+      copyText(tsv, $("colCopyTsv"));
+    } else {
+      const rows = Object.values(polyMap).sort((a, b) => a.w.localeCompare(b.w));
+      const tsv = ["word\tdict_vi\treading_meaning\tpassage\tsentence"]
+        .concat(rows.map(x => [x.w, x.dictVi || "", x.note || "", x.passage || "", (x.sentence || "").replace(/\s+/g, " ")].join("\t"))).join("\n");
+      copyText(tsv, $("colCopyTsv"));
+    }
+  };
+  $("colCopyJson").onclick = () => {
+    const data = colTab === "w61" ? Object.values(w61Map).sort((a, b) => b.zf - a.zf) : Object.values(polyMap);
+    copyText(JSON.stringify(data, null, 2), $("colCopyJson"));
+  };
+  $("colClear").onclick = () => {
+    if (!confirm("Xóa toàn bộ danh sách đang xem?")) return;
+    if (colTab === "w61") { w61Map = {}; saveW61(); refreshWords(); }
+    else { polyMap = {}; savePoly(); }
+    drawCol();
+  };
+
+  // ---------- Read / Clean / Review modes ----------
+  function setMode(m) {
+    readMode = m;
+    document.body.classList.toggle("clean", m === "clean");
+    document.body.classList.toggle("review", m === "review");
+    $("modeRead").classList.toggle("on", m === "read");
+    $("modeClean").classList.toggle("on", m === "clean");
+    $("modeReview").classList.toggle("on", m === "review");
+    main.querySelectorAll(".nw.shown").forEach(x => x.classList.remove("shown"));
+    closeSheet();
+  }
+  $("modeRead").onclick = () => setMode("read");
+  $("modeClean").onclick = () => setMode("clean");
+  $("modeReview").onclick = () => setMode("review");
+
+  // ---------- Tap mode ----------
+  let listenMode = lsGet("reading-tap", "lookup") === "listen";
+  function setTap(listen) {
+    listenMode = listen;
+    lsSet("reading-tap", listen ? "listen" : "lookup");
+    document.body.classList.toggle("listen", listen);
+    $("tapMode").textContent = listen ? "Tap: listen 🎧" : "Tap: look up";
+    $("tapMode").classList.toggle("on", listen);
+    if (!listen) stopSpeak();
+  }
+  $("tapMode").onclick = () => setTap(!listenMode);
+
+  // ---------- Audio (Jon's voice from shared dict-audio-v1 cache) ----------
+  const player = new Audio();
+  let blobUrl = null, playingBtn = null;
+  const markPlaying = b => { if (playingBtn) playingBtn.classList.remove("playing"); playingBtn = b; if (b) b.classList.add("playing"); };
+  player.addEventListener("ended", () => markPlaying(null));
+  async function playEntry(e, btn) {
+    stopSpeak();
+    player.pause();
+    if (!e.s) { say(e.w); return; }
+    markPlaying(btn);
+    const url = new URL(DICT_BASE + "audio/" + e.s + ".mp3", location.href).href;
+    let src = url;
+    if (window.caches && location.protocol.startsWith("http")) {
+      try {
+        let res = await caches.match(url);
+        if (!res) {
+          const r = await fetch(url);
+          if (r.ok) { res = r.clone(); caches.open(AUDIO_CACHE).then(c => c.put(url, r)).catch(() => {}); }
+        }
+        if (res) {
+          if (blobUrl) URL.revokeObjectURL(blobUrl);
+          blobUrl = URL.createObjectURL(await res.blob());
+          src = blobUrl;
+        }
+      } catch (err) {}
+    }
+    player.onerror = () => { markPlaying(null); say(e.w); };
+    player.src = src;
+    player.play().catch(() => { markPlaying(null); say(e.w); });
+  }
+
+  // ---------- Bottom Lookup Sheet ----------
+  const sheet = $("sheet"), sheetBody = $("sheetBody");
+  let sheetWord = null, sheetEntries = [];
+  function closeSheet() {
+    sheet.hidden = true;
+    document.body.classList.remove("sheet-open");
+    main.querySelectorAll(".picked").forEach(x => x.classList.remove("picked"));
+    sheetWord = null;
+  }
+  $("sheetX").onclick = closeSheet;
+  function openSheet(html) {
+    sheetBody.innerHTML = html;
+    sheet.hidden = false;
+    sheet.scrollTop = 0;
+    document.body.classList.add("sheet-open");
+  }
+  function keepVisible(el) {
+    if (!el) return;
+    requestAnimationFrame(() => {
+      const r = el.getBoundingClientRect(), top = innerHeight - sheet.offsetHeight;
+      const head = document.querySelector("header").offsetHeight;
+      if (r.bottom > top - 12) window.scrollBy(0, r.bottom - top + 60);
+      else if (r.top < head + 10) window.scrollBy(0, r.top - head - 40);
+    });
+  }
+
+  const gtUrl = t => "https://translate.google.com/?sl=en&tl=vi&op=translate&text=" + encodeURIComponent(t);
+  const imgUrl = w => "https://www.google.com/search?udm=2&q=" + encodeURIComponent("clipart " + w.trim());
+  const camUrl = w => "https://dictionary.cambridge.org/dictionary/english/" + encodeURIComponent(w.trim().toLowerCase().replace(/\s+/g, "-"));
+  const aiUrl = sen => "https://claude.ai/new?q=" + encodeURIComponent(
+    "Giải thích câu IELTS Reading này bằng tiếng Việt: (1) nghĩa tự nhiên cả câu, (2) tách cấu trúc câu phức, (3) từ học thuật/nghĩa thứ 2 và cụm paraphrase đáng chú ý.\n\n\"" + sen + "\"");
+  const winFor = href => /english-words-dictionary|exports\/dictionary/.test(href) ? "ws_dict" : /cambridge\.org/.test(href) ? "ws_cam" :
+    /translate\.google/.test(href) ? "ws_gt" : /claude\.ai/.test(href) ? "ws_ai" : /udm=2/.test(href) ? "ws_img" : "ws_ext";
+  const ext = (href, label) => "<a href='" + esc(href) + "' target='_blank' rel='noopener' data-win='" + winFor(href) + "'>" + esc(label) + "</a>";
+
+  const partsHtml = e => e.m ? "<div class='mp'>" + e.m.map(([t, g]) => "<b>" + esc(t) + "</b>" + (g ? " <i>(" + esc(g) + ")</i>" : "")).join(" + ") + "</div>" : "";
+  const hookHtml = e => e.h ? "<div class='mn'>" + e.h.map(([c, g]) => "<b>" + esc(c) + "</b> <i>" + esc(g) + "</i>").join(" · ") + " → " + esc(e.ht) + "</div>" : "";
+  function familyHtml(e) {
+    const all = (window.DICT && window.DICT.e) || [];
+    const ws = [...(e.f || []), ...(e.r || [])].map(j => all[j] && all[j].w).filter(Boolean).slice(0, 6);
+    return ws.length ? "<div class='fam'>Family: " + ws.map(esc).join(" · ") + "</div>" : "";
+  }
+  function entryHtml(e, i, tapped) {
+    const from = tapped && tapped !== e.w.toLowerCase() ? "<span class='from'>" + esc(tapped) + " → " + esc(e.w) + "</span>" : "";
+    const statusTag = UNK_HEADS.has(e.w.toLowerCase()) ? "<span class='fz fz-c'>new</span>" : "<span class='fz' title='Từ đã biết'>known</span>";
+    return "<div class='ent'><div class='hd'><span class='hw'>" + esc(e.w) + "</span>" +
+      (e.i ? "<span class='ipa'>/" + esc(e.i) + "/</span>" : "") + (e.p ? "<span class='pos'>" + esc(e.p) + "</span>" : "") +
+      "<button class='play' data-e='" + i + "' title='Nghe'>🔊</button>" + zipfPillHtml(e.z, 0) + statusTag + from + "</div>" +
+      (e.vi ? "<div class='vi'>" + esc(e.vi) + "</div>" : "") + hookHtml(e) +
+      (e.def ? "<div class='def'>" + esc(e.def) + "</div>" : "") + partsHtml(e) +
+      (e.x ? "<div class='ex'>" + esc(e.x) + "</div>" : "") + familyHtml(e) +
+      "<div class='more'>" + (e.u ? "<span>" + esc(e.u) + (e.g ? " · p." + e.g : "") + "</span>" : "") +
+      ext(DICT_PAGE + "#q=" + encodeURIComponent(e.w), "Dictionary") + ext(camUrl(e.w), "Cambridge") + ext(imgUrl(e.w), "Clipart") + "</div></div>";
+  }
+
+  function showWord(text, el, autoplay) {
+    const s = activePassage(), k = norm(text.trim());
+    sheetWord = { text, el };
+    main.querySelectorAll(".picked").forEach(x => x.classList.remove("picked"));
+    if (el) el.classList.add("picked");
+    const senEl = el && el.closest(".s");
+    const senText = senEl ? cleanText(senEl) : "";
+
+    let heads = k.includes(" ") ? [k] : cands(k);
+    let found = [];
+    if (dict) {
+      for (const c of heads) for (const e of dict.get(c) || []) found.push(e);
+      if (!found.length && k.includes("-")) {
+        for (const part of k.split("-")) {
+          for (const pc of cands(part)) for (const e of dict.get(pc) || []) found.push(e);
+        }
+      }
+    }
+    const extra = (s && s.extra || []).find(x => x.w.toLowerCase() === k);
+    const missObj = (s && s.miss || []).find(x => x.w.toLowerCase() === k);
+    const zinfo = MISS_FORMS[k];
+    sheetEntries = found.slice(0, 3);
+
+    let h = "";
+    if (sheetEntries.length) {
+      h += sheetEntries.map((e, i) => entryHtml(e, i, i === 0 ? k : "")).join("");
+      const head0 = sheetEntries[0].w.toLowerCase();
+      const savedPoly = polyMap[head0];
+      h += "<div class='more' style='margin-bottom:6px'>" +
+        "<button id='polyToggle' class='" + (savedPoly ? "on" : "accent") + "'>" +
+        (savedPoly ? "✓ Nghĩa khác: " + esc(savedPoly.note || "(đã lưu)") : "📌 Lưu nghĩa học thuật khác") + "</button></div>" +
+        "<div class='poly-box' id='polyBox' hidden>" +
+        "<input id='polyInput' type='text' placeholder='Nghĩa trong bài Reading này (vd: lớp trầm tích, làm trầm trọng thêm)...' value='" + esc(savedPoly ? savedPoly.note : "") + "'>" +
+        "<button id='polySave' class='on'>Lưu</button>" + (savedPoly ? "<button id='polyDel'>Xóa</button>" : "") + "</div>";
+    } else if (dictState === "loading") {
+      h += "<div class='none'><b>" + esc(text) + "</b>: đang tải từ điển…</div>";
+    } else {
+      const z = (missObj && missObj.z) || (zinfo && zinfo[1]) || "";
+      const zf = (missObj && missObj.zf) || (zinfo && zinfo[0]) || 0;
+      const inW61 = !!w61Map[k];
+      h += "<div class='ent'><div class='hd'><span class='hw miss-hw'>" + esc(text) + "</span>" +
+        (extra && extra.p ? "<span class='pos'>" + esc(extra.p) + "</span>" : "") +
+        "<button class='play' data-say='" + esc(text) + "' title='Nghe'>🔊</button>" +
+        zipfPillHtml(z, zf) + "<span class='fz'>Chưa có trong từ điển</span></div>" +
+        (extra && extra.vi ? "<div class='vi'>" + esc(extra.vi) + "</div>" : "<div style='color:var(--muted);font-size:13.5px;margin:3px 0'>Chưa có nghĩa Việt sẵn — tra nhanh bên dưới.</div>") +
+        "<div class='more'>" +
+          "<button id='w61Toggle' class='" + (inW61 ? "on" : "accent") + "'>" + (inW61 ? "✓ Đã chọn vào W61+" : "＋ Thêm vào W61+") + "</button>" +
+          ext(gtUrl(text), "Google Translate") + ext(camUrl(text), "Cambridge") + ext(imgUrl(text), "Clipart") +
+        "</div></div>";
+    }
+
+    const headKey = sheetEntries.length ? sheetEntries[0].w.toLowerCase() : k;
+    const others = (SEEN[headKey] || []).filter(id => !s || id !== s.id);
+    if (others.length) {
+      h += "<div class='seen'>Xuất hiện ở <b>" + others.length + "</b> bài khác: " +
+        others.slice(0, 12).map(id => {
+          const pi = byId(id);
+          return "<button data-go='" + esc(id) + "' data-head='" + esc(headKey) + "' title='" + esc(pi >= 0 ? PASSAGES[pi].title : id) + "'>" + esc(id) + "</button>";
+        }).join("") + (others.length > 12 ? " …" : "") + "</div>";
+    }
+
+    if (senEl && s) {
+      const pEl = senEl.closest("[data-p]"), para = pEl ? s.p[+pEl.dataset.p] : null;
+      h += "<div class='sen'><q>" + esc(senText) + "</q><div class='more'>" +
+        (para && para[2] ? "<button id='paraVi'>Dịch đoạn (VI)</button>" : "") +
+        ext(gtUrl(senText), "Google Translate (câu)") + ext(aiUrl(senText), "Ask AI") + "</div>" +
+        (para && para[2] ? "<div class='vi-para' id='paraViText' hidden>" + esc(para[2]) + "</div>" : "") + "</div>";
+    }
+
+    openSheet(h);
+    keepVisible(el);
+
+    const wt = $("w61Toggle");
+    if (wt) {
+      wt.onclick = () => {
+        toggleW61(k, { z: (missObj && missObj.z) || (zinfo && zinfo[1]) || "", zf: (missObj && missObj.zf) || (zinfo && zinfo[0]) || 0, p: extra ? extra.p : "", vi: extra ? extra.vi : "", sentence: senText });
+        const now = !!w61Map[k];
+        wt.textContent = now ? "✓ Đã chọn vào W61+" : "＋ Thêm vào W61+";
+        wt.className = now ? "on" : "accent";
+        refreshWords();
+      };
+    }
+    const pt = $("polyToggle");
+    if (pt && sheetEntries.length) {
+      const e0 = sheetEntries[0], hk = e0.w.toLowerCase();
+      pt.onclick = () => { const bx = $("polyBox"); bx.hidden = !bx.hidden; if (!bx.hidden) $("polyInput").focus(); };
+      $("polySave").onclick = () => {
+        const note = $("polyInput").value.trim();
+        polyMap[hk] = { w: e0.w, dictVi: e0.vi || "", note: note || "(xem câu ngữ cảnh)", passage: (s && s.id) || "PASTE", sentence: senText, at: new Date().toISOString().slice(0, 10) };
+        savePoly();
+        showWord(text, el, false);
+      };
+      const pd = $("polyDel");
+      if (pd) pd.onclick = () => { delete polyMap[hk]; savePoly(); showWord(text, el, false); };
+    }
+
+    if (autoplay) {
+      if (sheetEntries.length) playEntry(sheetEntries[0], sheetBody.querySelector(".play"));
+      else say(text);
+    }
+  }
+
+  sheetBody.addEventListener("click", ev => {
+    const b = ev.target.closest("button");
+    if (!b) return;
+    if (b.dataset.e !== undefined) playEntry(sheetEntries[+b.dataset.e], b);
+    else if (b.dataset.say) say(b.dataset.say);
+    else if (b.dataset.go) {
+      const i = byId(b.dataset.go), head = b.dataset.head;
+      if (i < 0) return;
+      pasteActive = false; cur = i; render(); focusWord(head);
+    } else if (b.id === "paraVi") { const t = $("paraViText"); t.hidden = !t.hidden; }
+  });
+
+  // ---------- Pointer / Keyboard interactions ----------
+  let lpTimer = 0, lpAt = null, skipClick = false;
+  main.addEventListener("pointerdown", ev => {
+    if (!listenMode) return;
+    const w = ev.target.closest(".w, .nw");
+    if (!w) return;
+    lpAt = [ev.clientX, ev.clientY];
+    clearTimeout(lpTimer);
+    lpTimer = setTimeout(() => {
+      skipClick = true; setTimeout(() => { skipClick = false; }, 900);
+      stopSpeak();
+      showWord(w.textContent, w, true);
+    }, 450);
+  });
+  main.addEventListener("pointermove", ev => {
+    if (lpAt && Math.hypot(ev.clientX - lpAt[0], ev.clientY - lpAt[1]) > 10) { clearTimeout(lpTimer); lpAt = null; }
+  });
+  ["pointerup", "pointercancel"].forEach(t => main.addEventListener(t, () => { clearTimeout(lpTimer); lpAt = null; }));
+  $("backBtn").onclick = () => goBack();
+  main.addEventListener("contextmenu", ev => { if (listenMode && ev.target.closest(".w, .nw")) ev.preventDefault(); });
+
+  main.addEventListener("change", ev => {
+    const ck = ev.target.closest("input[data-w61]");
+    if (!ck) return;
+    const s = activePassage();
+    const k = ck.dataset.w61;
+    const mf = s && s.miss.find(x => x.w.toLowerCase() === k);
+    toggleW61(k, mf || {}, ck.checked);
+  });
+
+  document.addEventListener("keydown", ev => {
+    if (ev.key === "Escape") {
+      if (!lib.hidden) { closeLib(); return; }
+      if (!colModal.hidden) { closeCol(); return; }
+      closeSheet(); return;
+    }
+    const inField = ev.target.closest && ev.target.closest("input, textarea, select");
+    if (inField || ev.ctrlKey || ev.metaKey || ev.altKey || !lib.hidden || !colModal.hidden) return;
+    const tr = ev.target.closest && ev.target.closest(".nwr");
+    if (ev.key === "Backspace" && backRow) { ev.preventDefault(); goBack(); return; }
+    if (tr) {
+      if (ev.key === "ArrowDown" || ev.key === "ArrowUp") { ev.preventDefault(); moveRow(tr, ev.key === "ArrowDown" ? 1 : -1); return; }
+      if (ev.key === " ") { ev.preventDefault(); const v = tr.matches(".wcard") ? tr : tr.querySelector("td.vi"); if (v) v.classList.toggle("peek"); return; }
+      if (ev.key === "Enter") { ev.preventDefault(); gotoRow(tr); return; }
+    }
+    if ((ev.key === "Enter" || ev.key === " ") && ev.target.classList && ev.target.classList.contains("nw")) {
+      ev.preventDefault(); ev.target.click();
+    }
+  });
+
+  main.addEventListener("click", ev => {
+    if (skipClick) { skipClick = false; return; }
+    const t = ev.target;
+    if (t.closest("input, textarea")) return;
+    const vib = t.closest(".vib");
+    if (vib) { const d = $("pvi" + vib.dataset.p); if (d) d.hidden = !d.hidden; return; }
+    const card = t.closest(".wcard");
+    if (card) {
+      if (t.closest("a")) return;
+      card.focus({ preventScroll: true });
+      const b = t.closest("button");
+      if (b && b.dataset.ce !== undefined) playEntry(cardEntries[+b.dataset.ce], b);
+      else if (b && b.dataset.say) say(b.dataset.say);
+      else if (t.closest(".w")) gotoRow(card);
+      else card.classList.toggle("peek");
+      return;
+    }
+    const td = t.closest("td");
+    if (td) {
+      if (td.classList.contains("ck")) return;
+      const tr = td.closest("tr.nwr");
+      if (tr) tr.focus({ preventScroll: true });
+      if (td.classList.contains("vi")) td.classList.toggle("peek");
+      if (td.classList.contains("w")) { if (tr) gotoRow(tr); else showWord(td.textContent, null, true); }
+      return;
+    }
+    const nw = t.closest(".nw");
+    if (nw && document.body.classList.contains("review") && !nw.classList.contains("shown")) { nw.classList.add("shown"); return; }
+    const sen = t.closest(".s");
+    if (listenMode) {
+      closeSheet();
+      if (sen) playFrom([...main.querySelectorAll(".s")].indexOf(sen));
+      return;
+    }
+    const w = t.closest(".w, .nw");
+    if (w) { showWord(w.textContent, w, true); return; }
+    closeSheet();
+  });
+
+  // ---------- TTS Listen (same proven engine as Word Stories) ----------
+  let speaking = false;
+  const score = v => (/natural|premium|enhanced/i.test(v.name) ? 0 : /google/i.test(v.name) ? 1 : /online/i.test(v.name) ? 2 : 3) + (/en[-_](GB|US)/i.test(v.lang) ? 0 : 0.5);
+  function englishVoices() {
+    return window.speechSynthesis ? speechSynthesis.getVoices().filter(v => /^en[-_]/i.test(v.lang)).sort((a, b) => score(a) - score(b) || a.name.localeCompare(b.name)) : [];
+  }
+  function firstDefault() {
+    const vs = window.speechSynthesis ? speechSynthesis.getVoices().filter(v => /^en[-_]/i.test(v.lang)) : [];
+    return vs.find(v => /natural|online/i.test(v.name) && /en[-_](GB|US)/i.test(v.lang)) || vs.find(v => /en[-_]GB/i.test(v.lang)) || vs[0];
+  }
+  function fillVoices() {
+    const vs = englishVoices(), sel = $("voiceSel");
+    if (!vs.length) { sel.innerHTML = "<option value=''>Phone voice</option>"; return; }
+    const saved = lsGet("reading-voice", "");
+    const def = firstDefault();
+    sel.innerHTML = "";
+    const best = document.createElement("optgroup"); best.label = "Natural (best)";
+    const other = document.createElement("optgroup"); other.label = "Other voices";
+    vs.forEach(v => {
+      const o = document.createElement("option");
+      o.value = v.name;
+      o.textContent = (v === def ? "★ " : "") + v.name.replace(/^Microsoft /, "").replace(/ Online \(Natural\)/, "")
+        .replace(/ - English \((.+)\)/, (m, c) => " · " + c.replace("United Kingdom", "UK").replace("United States", "US"));
+      (score(v) < 1 ? best : other).appendChild(o);
+    });
+    if (best.children.length) sel.appendChild(best);
+    if (other.children.length) sel.appendChild(other);
+    sel.value = vs.some(v => v.name === saved) ? saved : (def || vs[0]).name;
+  }
+  let voiceCount = -1;
+  function refreshVoices() { const n = englishVoices().length; if (n !== voiceCount) { voiceCount = n; fillVoices(); } }
+  if (window.speechSynthesis) {
+    refreshVoices();
+    speechSynthesis.onvoiceschanged = refreshVoices;
+    let tries = 0; const t = setInterval(() => { refreshVoices(); if (++tries > 20) clearInterval(t); }, 500);
+    $("voiceSel").addEventListener("focus", refreshVoices);
+    $("listen").addEventListener("pointerdown", refreshVoices);
+  }
+  $("voiceSel").onchange = () => { lsSet("reading-voice", $("voiceSel").value); say("Hello. Ready to read."); };
+  function voice() { const vs = englishVoices(); return vs.find(v => v.name === $("voiceSel").value) || vs[0]; }
+  function say(text) {
+    if (!window.speechSynthesis) return;
+    stopSpeak();
+    const v = voice() || null;
+    const u = new SpeechSynthesisUtterance(text); u.lang = v ? v.lang : "en-GB"; u.voice = v; u.rate = +$("rate").value;
+    speechSynthesis.speak(u);
+  }
+  let token = 0, keepAlive = 0, guessTimer = 0, charsPerSec = 14;
+  function stopSpeak() {
+    token++; clearInterval(keepAlive); clearInterval(guessTimer);
+    if (window.speechSynthesis) speechSynthesis.cancel();
+    speaking = false; $("listen").textContent = "▶ Listen"; $("listen").classList.remove("on");
+    const at = main.querySelector(".s.speaking");
+    if (at) { main.querySelectorAll(".s.last").forEach(x => x.classList.remove("last")); at.classList.add("last"); }
+    main.querySelectorAll(".speaking").forEach(x => x.classList.remove("speaking"));
+  }
+  function cleanText(el) {
+    const c = el.cloneNode(true);
+    c.querySelectorAll("br").forEach(b => b.replaceWith(" "));
+    return c.textContent.replace(/\b(Mr|Mrs|Ms|Dr)\./g, "$1").replace(/\s+/g, " ").trim();
+  }
+  function mark(el) {
+    main.querySelectorAll(".speaking").forEach(x => x.classList.remove("speaking"));
+    if (!el) return;
+    el.classList.add("speaking");
+    const r = el.getBoundingClientRect();
+    if (r.top < 60 || r.bottom > innerHeight - 40) el.scrollIntoView({ block: "center", behavior: "smooth" });
+  }
+  function playFrom(k) {
+    if (!window.speechSynthesis) return;
+    stopSpeak();
+    const sents = [...main.querySelectorAll(".s")];
+    if (k < 0 || k >= sents.length) return;
+    const chunks = []; let para = null;
+    for (let i = k; i < sents.length; i++) {
+      if (sents[i].parentElement !== para) { para = sents[i].parentElement; chunks.push([]); }
+      chunks[chunks.length - 1].push(sents[i]);
+    }
+    const my = ++token;
+    speaking = true; $("listen").textContent = "■ Stop"; $("listen").classList.add("on");
+    const v = voice() || null, rate = +$("rate").value;
+    if (v && !v.localService && /google/i.test(v.name) && !/android/i.test(navigator.userAgent)) {
+      keepAlive = setInterval(() => { if (speechSynthesis.speaking) { speechSynthesis.pause(); speechSynthesis.resume(); } }, 10000);
+    }
+    const play = c => {
+      if (my !== token) return;
+      if (c >= chunks.length) { stopSpeak(); main.querySelectorAll(".s.last").forEach(x => x.classList.remove("last")); return; }
+      const items = chunks[c], starts = []; let text = "";
+      for (const el of items) { starts.push(text.length); text += cleanText(el) + " "; }
+      mark(items[0]);
+      const u = new SpeechSynthesisUtterance(text.trim());
+      u.lang = v ? v.lang : "en-GB"; u.voice = v; u.rate = rate;
+      const markAt = ch => { let j = 0; while (j + 1 < starts.length && starts[j + 1] <= ch) j++; if (!items[j].classList.contains("speaking")) mark(items[j]); };
+      let t0 = performance.now(), gotBoundary = false;
+      clearInterval(guessTimer);
+      guessTimer = setInterval(() => { if (my !== token || gotBoundary) return; markAt((performance.now() - t0) / 1000 * charsPerSec * rate); }, 250);
+      u.onstart = () => { t0 = performance.now(); };
+      u.onboundary = e => { if (my === token) { gotBoundary = true; markAt(e.charIndex); } };
+      u.onend = () => { clearInterval(guessTimer); const sec = (performance.now() - t0) / 1000; if (!gotBoundary && sec > 2) charsPerSec = (charsPerSec + text.length / sec / rate) / 2; play(c + 1); };
+      u.onerror = e => { clearInterval(guessTimer); if (my === token && e.error !== "interrupted" && e.error !== "canceled") play(c + 1); };
+      speechSynthesis.speak(u);
+    };
+    play(0);
+  }
+  $("listen").onclick = () => {
+    if (speaking) { stopSpeak(); return; }
+    const sents = [...main.querySelectorAll(".s")];
+    const last = sents.findIndex(x => x.classList.contains("last"));
+    playFrom(last > 0 ? last : 0);
+  };
+
+  // External links in side window on desktop (same as Word Stories)
+  const wide = () => window.matchMedia("(min-width: 760px) and (hover: hover)").matches;
+  document.addEventListener("click", ev => {
+    const a = ev.target.closest && ev.target.closest("a[data-win]");
+    if (!a || !wide() || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+    ev.preventDefault();
+    const w = Math.min(980, screen.availWidth - 80), h = Math.min(860, screen.availHeight - 80);
+    const win = window.open(a.href, a.dataset.win, "popup=yes,width=" + w + ",height=" + h + ",left=" + (screen.availWidth - w - 20) + ",top=40");
+    if (win) win.focus(); else window.open(a.href, "_blank", "noopener");
+  });
+
+  setTap(listenMode);
+  render();
+  loadDict();
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+})();
+</script>
+</body>
+</html>
