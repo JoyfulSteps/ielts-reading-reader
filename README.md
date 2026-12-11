@@ -35,7 +35,7 @@ Trang đọc hiểu IELTS tái sử dụng engine của `word-stories`, nối tr
    = Bản dịch tiếng Việt của đoạn thứ hai.
 
    ## Extra words
-   word | pos | nghĩa tiếng Việt ngắn gọn
+   word | ipa | pos | nghĩa tiếng Việt ngắn gọn
    ```
 2. Dựng lại cả 2 bản (`index.html` + `local.html`):
    ```powershell

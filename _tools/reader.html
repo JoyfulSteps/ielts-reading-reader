@@ -103,12 +103,45 @@
   .whead .mtabs { display:inline-flex; gap:6px; }
   .whead .mtabs button { border-radius:20px; padding:5px 12px; font-weight:600; }
   .whead .mtabs button.on { background:var(--brand); color:#fff; border-color:var(--brand); }
-  .fbar { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-bottom:10px; }
+  .fbar { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-bottom:8px; }
   .fbar button { font-size:12.5px; padding:3px 9px; border-radius:14px; }
   .fbar button.on { background:#1e293b; color:#fff; border-color:#1e293b; }
   .fbar .sp { flex:1; }
+  .sbar { display:flex; flex-wrap:wrap; gap:6px 8px; align-items:center; margin-bottom:10px; padding:6px 10px;
+          background:#f5f3ec; border-radius:8px; font-size:12.5px; color:var(--muted); }
+  .sbar button { font-size:12px; padding:2px 8px; border-radius:6px; background:#fff; }
+  .sbar .stat { margin-left:auto; font-weight:600; color:var(--brand); }
   .keys { font:12.5px/1.5 system-ui, sans-serif; color:var(--muted); margin:0 0 8px; }
   .keys kbd { font:11.5px ui-monospace, monospace; border:1px solid var(--line); border-radius:4px; padding:0 4px; background:#fff; }
+
+  /* Compact 2-line Missing Words list (clean on both mobile and desktop) */
+  .mlist { display:grid; gap:6px; }
+  .mrow { display:flex; gap:10px; align-items:flex-start; padding:8px 11px; background:#fff;
+          border:1px solid var(--line); border-left:3px solid #e5e7eb; border-radius:8px; transition:background .12s; }
+  .mrow.mb-c { border-left-color:#d97706; }
+  .mrow.mb-m { border-left-color:#f59e0b; }
+  .mrow.mb-r { border-left-color:#d6d3d1; }
+  .mrow.checked { background:#f0fdfa; border-color:#99f6e4; }
+  .mrow:focus { outline:2px solid var(--brand); outline-offset:-2px; }
+  .mrow .mck { flex:none; padding-top:3px; }
+  .mrow .mck input { width:17px; height:17px; accent-color:var(--brand); cursor:pointer; margin:0; display:block; }
+  .mrow .mbody { flex:1; min-width:0; }
+  .mrow .mtop { display:flex; flex-wrap:wrap; align-items:baseline; gap:3px 8px; }
+  .mrow .w { font-size:16px; font-weight:700; color:#9a3412; cursor:pointer; }
+  .mrow .w:hover { text-decoration:underline; }
+  .mrow .mipa { font-size:13.5px; color:#555; }
+  .mrow .mpos { font-size:12.5px; color:var(--muted); font-style:italic; }
+  .mrow .mright { margin-left:auto; display:inline-flex; align-items:center; gap:6px; }
+  .mrow .mrec { font-size:11.5px; color:var(--muted); font-variant-numeric:tabular-nums; }
+  .mrow .msay { border:none; background:none; padding:0 3px; font-size:14px; line-height:1; color:#555; }
+  .mrow .msay:hover { color:var(--brand); }
+  .mrow .mvi { font-size:14.5px; color:#2b2b2b; margin-top:2px; line-height:1.45; }
+  .mrow .mvi.empty { color:var(--muted); font-style:italic; font-size:13px; }
+  body.hidevi .mrow:not(.peek) .mvi { color:transparent; background:#f1f0ea; border-radius:4px; cursor:pointer; user-select:none; }
+  @media (max-width:520px) {
+    .mrow { padding:8px 9px; gap:8px; }
+    .mrow .mright { width:100%; margin-left:0; margin-top:2px; }
+  }
 
   table { border-collapse:collapse; width:100%; font:14.5px/1.5 system-ui, sans-serif; }
   td { border-bottom:1px solid var(--line); padding:6px 6px; vertical-align:middle; }
@@ -616,39 +649,52 @@ const META = /*META*/null;
     if (wordTab === "miss") {
       const mb = countBands(s.miss);
       const list = filterMiss === "all" ? s.miss : s.miss.filter(x => x.z === filterMiss);
+      const selCount = s.miss.filter(x => !!w61Map[x.w.toLowerCase()]).length;
       let h = "<div class='fbar'>" +
         "<button data-fm='all' class='" + (filterMiss === "all" ? "on" : "") + "'>Tất cả (" + s.miss.length + ")</button>" +
         "<button data-fm='c' class='" + (filterMiss === "c" ? "on" : "") + "'>Common (" + mb.c + ")</button>" +
         "<button data-fm='m' class='" + (filterMiss === "m" ? "on" : "") + "'>Mid (" + mb.m + ")</button>" +
         "<button data-fm='r' class='" + (filterMiss === "r" ? "on" : "") + "'>Rare (" + mb.r + ")</button>" +
         "<span class='sp'></span>" +
-        "<button id='pickCM' title='Tích chọn tất cả từ Phổ biến + Vừa (bỏ qua từ hiếm)'>✓ Chọn Common + Mid</button>" +
+        "<button id='viBtn'>" + (document.body.classList.contains("hidevi") ? "Hiện" : "Ẩn") + " VI</button>" +
+      "</div>" +
+      "<div class='sbar'><span>Chọn vào <b>W61+</b>:</span>" +
+        "<button id='pickCM' title='Tích chọn tất cả từ Common + Mid (bỏ qua Rare)'>✓ Common + Mid</button>" +
         "<button id='pickAllMiss'>✓ Chọn hết</button>" +
         "<button id='unpickMiss'>Bỏ chọn</button>" +
-      "</div>";
+        "<span class='stat' id='missStat'>Đã chọn " + selCount + "/" + s.miss.length + "</span></div>";
       if (!list.length) {
         h += "<div style='color:var(--muted);padding:10px 0'>Không có từ nào trong nhóm này.</div>";
       } else {
-        h += "<div class='keys'>Xếp theo tần suất <b>Zipf từ cao xuống thấp</b>. Tích ô bên trái để đưa vào <b>⭐ W61+</b>; bấm từ để nhảy lên bài & tra.</div>";
-        h += "<table>" + list.map(m => {
+        h += "<div class='mlist'>" + list.map(m => {
           const k = m.w.toLowerCase();
           const checked = !!w61Map[k];
           const rec = (SEEN[k] || []).length;
-          return "<tr class='nwr' tabindex='0'>" +
-            "<td class='ck'><input type='checkbox' data-w61='" + esc(k) + "'" + (checked ? " checked" : "") + " title='Chọn vào W61+'></td>" +
-            "<td class='w mw-lbl' role='button' title='Tìm trong bài'>" + esc(m.w) + "</td>" +
-            "<td class='z'>" + zipfPillHtml(m.z, m.zf) + "</td>" +
-            "<td class='p'>" + esc(m.p || "") + "</td>" +
-            "<td class='vi' role='button'><span>" + esc(m.vi || "") + "</span></td>" +
-            "<td class='cnt' title='Xuất hiện trong " + rec + " bài'>" + (rec > 1 ? "↻ " + rec + " bài" : "") + "</td></tr>";
-        }).join("") + "</table>";
+          return "<div class='nwr mrow mb-" + esc(m.z || "r") + (checked ? " checked" : "") + "' tabindex='0'>" +
+            "<label class='mck'><input type='checkbox' data-w61='" + esc(k) + "'" + (checked ? " checked" : "") + " title='Chọn vào W61+'></label>" +
+            "<div class='mbody'><div class='mtop'>" +
+              "<span class='w mw-lbl' role='button' title='Tìm trong bài'>" + esc(m.w) + "</span>" +
+              (m.i ? "<span class='mipa'>/" + esc(m.i) + "/</span>" : "") +
+              (m.p ? "<span class='mpos'>" + esc(m.p) + "</span>" : "") +
+              "<span class='mright'>" +
+                zipfPillHtml(m.z, m.zf) +
+                (rec > 1 ? "<span class='mrec' title='Xuất hiện trong " + rec + " bài'>↻" + rec + "</span>" : "") +
+                "<button class='msay' data-say='" + esc(m.w) + "' title='Nghe phát âm'>🔊</button>" +
+              "</span></div>" +
+            "<div class='mvi" + (m.vi ? "" : " empty") + "' role='button' title='Ẩn/hiện nghĩa'>" + esc(m.vi || "Chưa có nghĩa sẵn — bấm từ để tra") + "</div>" +
+            "</div></div>";
+        }).join("") + "</div>";
       }
       box.innerHTML = h;
       box.querySelectorAll("[data-fm]").forEach(b => b.onclick = () => { filterMiss = b.dataset.fm; refreshWords(); });
-      const pcm = $("pickCM"), pall = $("pickAllMiss"), pun = $("unpickMiss");
+      const pcm = $("pickCM"), pall = $("pickAllMiss"), pun = $("unpickMiss"), vb = $("viBtn");
       if (pcm) pcm.onclick = () => { batchSelectMiss(s, m => m.z === "c" || m.z === "m", true); };
       if (pall) pall.onclick = () => { batchSelectMiss(s, () => true, true); };
       if (pun) pun.onclick = () => { batchSelectMiss(s, () => true, false); };
+      if (vb) vb.onclick = () => {
+        document.body.classList.toggle("hidevi");
+        vb.textContent = document.body.classList.contains("hidevi") ? "Hiện VI" : "Ẩn VI";
+      };
     } else {
       const nb = countBands(s.new);
       const list = filterNew === "all" ? s.new : s.new.filter(x => x.z === filterNew);
@@ -702,6 +748,7 @@ const META = /*META*/null;
       const zinfo = MISS_FORMS[k];
       w61Map[k] = {
         w: k,
+        i: (metaObj && metaObj.i) || (mf && mf.i) || "",
         zf: (metaObj && metaObj.zf) || (mf && mf.zf) || (zinfo && zinfo[0]) || 0,
         z: (metaObj && metaObj.z) || (mf && mf.z) || (zinfo && zinfo[1]) || "",
         p: (metaObj && metaObj.p) || (mf && mf.p) || "",
@@ -986,7 +1033,8 @@ const META = /*META*/null;
     if (colTab === "w61") {
       $("colInfo").textContent = w61Arr.length + " từ đã đánh dấu để nạp vào W61+ (xếp theo Zipf giảm dần)";
       $("colList").innerHTML = w61Arr.length ? w61Arr.map(x =>
-        "<div class='col-row'><div class='cbody'><b>" + esc(x.w) + "</b> " + zipfPillHtml(x.z, x.zf) +
+        "<div class='col-row'><div class='cbody'><b>" + esc(x.w) + "</b>" +
+        (x.i ? " <span style='color:#555;font-size:13.5px'>/" + esc(x.i) + "/</span>" : "") + " " + zipfPillHtml(x.z, x.zf) +
         " <small style='color:var(--muted)'>" + esc(x.passage) + "</small>" +
         (x.vi ? "<div class='sub'>" + (x.p ? "<i>(" + esc(x.p) + ")</i> " : "") + esc(x.vi) + "</div>" : "") +
         (x.sentence ? "<div class='ctx'>" + esc(x.sentence) + "</div>" : "") +
@@ -1022,8 +1070,8 @@ const META = /*META*/null;
   $("colCopyTsv").onclick = () => {
     if (colTab === "w61") {
       const rows = Object.values(w61Map).sort((a, b) => b.zf - a.zf);
-      const tsv = ["word\tzipf\tband\tpos\tvi\tpassage\tsentence"]
-        .concat(rows.map(x => [x.w, x.zf || "", BAND_EN[x.z] || "", x.p || "", x.vi || "", x.passage || "", (x.sentence || "").replace(/\s+/g, " ")].join("\t"))).join("\n");
+      const tsv = ["word\tipa\tzipf\tband\tpos\tvi\tpassage\tsentence"]
+        .concat(rows.map(x => [x.w, x.i || "", x.zf || "", BAND_EN[x.z] || "", x.p || "", x.vi || "", x.passage || "", (x.sentence || "").replace(/\s+/g, " ")].join("\t"))).join("\n");
       copyText(tsv, $("colCopyTsv"));
     } else {
       const rows = Object.values(polyMap).sort((a, b) => a.w.localeCompare(b.w));
@@ -1197,12 +1245,16 @@ const META = /*META*/null;
     } else {
       const z = (missObj && missObj.z) || (zinfo && zinfo[1]) || "";
       const zf = (missObj && missObj.zf) || (zinfo && zinfo[0]) || 0;
+      const mIpa = (missObj && missObj.i) || (extra && extra.i) || "";
+      const mPos = (missObj && missObj.p) || (extra && extra.p) || "";
+      const mVi = (missObj && missObj.vi) || (extra && extra.vi) || "";
       const inW61 = !!w61Map[k];
       h += "<div class='ent'><div class='hd'><span class='hw miss-hw'>" + esc(text) + "</span>" +
-        (extra && extra.p ? "<span class='pos'>" + esc(extra.p) + "</span>" : "") +
+        (mIpa ? "<span class='ipa'>/" + esc(mIpa) + "/</span>" : "") +
+        (mPos ? "<span class='pos'>" + esc(mPos) + "</span>" : "") +
         "<button class='play' data-say='" + esc(text) + "' title='Listen'>🔊</button>" +
-        zipfPillHtml(z, zf) + "<span class='fz'>not in dictionary</span></div>" +
-        (extra && extra.vi ? "<div class='vi'>" + esc(extra.vi) + "</div>" : "<div style='color:var(--muted);font-size:13.5px;margin:3px 0'>Chưa có nghĩa Việt sẵn — tra nhanh bên dưới.</div>") +
+        zipfPillHtml(z, zf) + "</div>" +
+        (mVi ? "<div class='vi'>" + esc(mVi) + "</div>" : "<div style='color:var(--muted);font-size:13.5px;margin:3px 0'>Chưa có nghĩa Việt sẵn — tra nhanh bên dưới.</div>") +
         "<div class='more'>" +
           "<button id='w61Toggle' class='" + (inW61 ? "on" : "accent") + "'>" + (inW61 ? "✓ Đã chọn vào W61+" : "＋ Thêm vào W61+") + "</button>" +
           ext(gtUrl(text), "Google Translate") + ext(camUrl(text), "Cambridge") + ext(imgUrl(text), "Clipart") +
@@ -1225,7 +1277,7 @@ const META = /*META*/null;
     const wt = $("w61Toggle");
     if (wt) {
       wt.onclick = () => {
-        toggleW61(k, { z: (missObj && missObj.z) || (zinfo && zinfo[1]) || "", zf: (missObj && missObj.zf) || (zinfo && zinfo[0]) || 0, p: extra ? extra.p : "", vi: extra ? extra.vi : "", sentence: senText });
+        toggleW61(k, { i: (missObj && missObj.i) || (extra && extra.i) || "", z: (missObj && missObj.z) || (zinfo && zinfo[1]) || "", zf: (missObj && missObj.zf) || (zinfo && zinfo[0]) || 0, p: (missObj && missObj.p) || (extra && extra.p) || "", vi: (missObj && missObj.vi) || (extra && extra.vi) || "", sentence: senText });
         const now = !!w61Map[k];
         wt.textContent = now ? "✓ Đã chọn vào W61+" : "＋ Thêm vào W61+";
         wt.className = now ? "on" : "accent";
@@ -1295,6 +1347,10 @@ const META = /*META*/null;
     const k = ck.dataset.w61;
     const mf = s && s.miss.find(x => x.w.toLowerCase() === k);
     toggleW61(k, mf || {}, ck.checked);
+    const row = ck.closest(".mrow");
+    if (row) row.classList.toggle("checked", ck.checked);
+    const st = $("missStat");
+    if (st && s) st.textContent = "Đã chọn " + s.miss.filter(x => !!w61Map[x.w.toLowerCase()]).length + "/" + s.miss.length;
   });
 
   document.addEventListener("keydown", ev => {
@@ -1309,7 +1365,7 @@ const META = /*META*/null;
     if (ev.key === "Backspace" && backRow) { ev.preventDefault(); goBack(); return; }
     if (tr) {
       if (ev.key === "ArrowDown" || ev.key === "ArrowUp") { ev.preventDefault(); moveRow(tr, ev.key === "ArrowDown" ? 1 : -1); return; }
-      if (ev.key === " ") { ev.preventDefault(); const v = tr.matches(".wcard") ? tr : tr.querySelector("td.vi"); if (v) v.classList.toggle("peek"); return; }
+      if (ev.key === " ") { ev.preventDefault(); const v = tr.matches(".wcard, .mrow") ? tr : tr.querySelector("td.vi"); if (v) v.classList.toggle("peek"); return; }
       if (ev.key === "Enter") { ev.preventDefault(); gotoRow(tr); return; }
     }
     if ((ev.key === "Enter" || ev.key === " ") && ev.target.classList && ev.target.classList.contains("nw")) {
@@ -1320,9 +1376,18 @@ const META = /*META*/null;
   main.addEventListener("click", ev => {
     if (skipClick) { skipClick = false; return; }
     const t = ev.target;
-    if (t.closest("input, textarea")) return;
+    if (t.closest("input, textarea, label.mck")) return;
     const vib = t.closest(".vib");
     if (vib) { const d = $("pvi" + vib.dataset.p); if (d) d.hidden = !d.hidden; return; }
+    const mrow = t.closest(".mrow");
+    if (mrow) {
+      mrow.focus({ preventScroll: true });
+      const b = t.closest("button");
+      if (b && b.dataset.say) { say(b.dataset.say); return; }
+      if (t.closest(".w")) { gotoRow(mrow); return; }
+      if (t.closest(".mvi")) { mrow.classList.toggle("peek"); return; }
+      return;
+    }
     const card = t.closest(".wcard");
     if (card) {
       if (t.closest("a")) return;

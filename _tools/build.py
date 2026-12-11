@@ -18,8 +18,19 @@ ROOT = Path(__file__).resolve().parent.parent
 TEXT_DIR = ROOT / "text"
 CAM_DIR = ROOT.parent / "reading-by-anti" / "cambridge-ielts-books"
 TEMPLATE = ROOT / "_tools" / "reader.html"
+GLOSSARY_PATH = ROOT / "_tools" / "extra_glossary.json"
 
 sys.stdout.reconfigure(encoding="utf-8")
+
+
+def load_extra_glossary():
+    """Optional master glossary {word_lower: {ipa, p, vi}} used as fallback (especially for local Cambridge passages)."""
+    if not GLOSSARY_PATH.exists():
+        return {}
+    try:
+        return json.loads(GLOSSARY_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
 
 
 def split_sentences(text: str):
@@ -90,8 +101,10 @@ def parse_passage_md(path: Path):
                 en_lines.append(line.rstrip())
         elif section == "extra" and s:
             parts = [x.strip() for x in s.split("|")]
-            if len(parts) >= 3:
-                extra.append({"w": parts[0], "p": parts[1], "vi": parts[2]})
+            if len(parts) >= 4:
+                extra.append({"w": parts[0], "i": parts[1].strip("/"), "p": parts[2], "vi": parts[3]})
+            elif len(parts) == 3:
+                extra.append({"w": parts[0], "i": "", "p": parts[1], "vi": parts[2]})
     flush()
 
     pid = path.stem
@@ -164,11 +177,12 @@ def load_cambridge_passages():
     return items
 
 
-def analyze_passage(item, lex, dict_meta, tsv_meta):
-    """Build passage payload + word lists (new & missing with Zipf)."""
+def analyze_passage(item, lex, dict_meta, tsv_meta, glossary=None):
+    """Build passage payload + word lists (new & missing with Zipf + IPA + POS + VI)."""
     blocks = item["blocks"]
     extra = item["extra"]
     extra_map = {e["w"].lower(): e for e in extra}
+    glossary = glossary or {}
 
     paras = []
     en_all_parts = []
@@ -216,14 +230,23 @@ def analyze_passage(item, lex, dict_meta, tsv_meta):
                 miss_seen.add(k)
                 zf, zb = lx.word_zipf(k)
                 ex = extra_map.get(k)
+                gl = glossary.get(k)
                 entry = {"w": k, "z": zb, "zf": zf}
-                if ex:
-                    entry["p"] = ex["p"]
-                    entry["vi"] = ex["vi"]
+                ipa = (ex.get("i") if ex else "") or (gl.get("ipa") if gl else "")
+                pos = (ex.get("p") if ex else "") or (gl.get("p") if gl else "")
+                vi = (ex.get("vi") if ex else "") or (gl.get("vi") if gl else "")
+                if ipa:
+                    entry["i"] = ipa
+                if pos:
+                    entry["p"] = pos
+                if vi:
+                    entry["vi"] = vi
                 miss_list.append(entry)
 
     # Sort missing words by Zipf frequency descending (most useful IELTS words first!)
     miss_list.sort(key=lambda x: (-x["zf"], x["w"]))
+
+    extra_only = [e for e in extra if e["w"].lower() not in miss_seen]
 
     return {
         "id": item["id"],
@@ -238,7 +261,7 @@ def analyze_passage(item, lex, dict_meta, tsv_meta):
         "p": paras,
         "new": new_list,
         "miss": miss_list,
-        "extra": extra,
+        "extra": extra_only,
     }
 
 
@@ -312,15 +335,16 @@ def write_bundle(out_path: Path, passages, series_list, is_local: bool, lex, dic
 def main():
     heads, dict_meta = lx.load_dictionary()
     unk_set, tsv_meta = lx.load_unknown()
+    glossary = load_extra_glossary()
     lex = lx.Lexicon(heads, unk_set)
-    print(f"Loaded dictionary: {len(heads)} headwords ({len(unk_set)} new in words.tsv)")
+    print(f"Loaded dictionary: {len(heads)} headwords ({len(unk_set)} new in words.tsv), glossary: {len(glossary)} entries")
 
     public_raw = []
     for path in sorted(TEXT_DIR.glob("*.md")):
         public_raw.append(parse_passage_md(path))
     # Sort: reading (R01-1..R30-3) first, then custom
     public_raw.sort(key=lambda x: (0 if x["series"] == "reading" else 1, x["id"]))
-    public_passages = [analyze_passage(it, lex, dict_meta, tsv_meta) for it in public_raw]
+    public_passages = [analyze_passage(it, lex, dict_meta, tsv_meta, glossary) for it in public_raw]
 
     public_series = [
         {"id": "reading", "name": "Reading"},
@@ -330,7 +354,7 @@ def main():
 
     # Local-only bundle: public + 60 Cambridge 16-20 passages
     cam_raw = load_cambridge_passages()
-    cam_passages = [analyze_passage(it, lex, dict_meta, tsv_meta) for it in cam_raw]
+    cam_passages = [analyze_passage(it, lex, dict_meta, tsv_meta, glossary) for it in cam_raw]
     local_passages = public_passages + cam_passages
     local_series = public_series + [
         {"id": "cam_train", "name": "Cam 16–18 (Luyện)"},

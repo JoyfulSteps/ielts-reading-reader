@@ -1,0 +1,4542 @@
+{
+ "abnormalities": {
+  "ipa": "ˌæbnɔːrˈmælətiːz",
+  "p": "n",
+  "vi": "những điểm bất thường (abnormality)"
+ },
+ "absenteeism": {
+  "ipa": "ˌæbsənˈtiːɪzəm",
+  "p": "n",
+  "vi": "tình trạng nghỉ học/nghỉ làm vắng mặt"
+ },
+ "academia": {
+  "ipa": "ˌækəˈdiːmiːə",
+  "p": "n",
+  "vi": "giới học thuật"
+ },
+ "accompanied": {
+  "ipa": "əˈkʌmpəniːd",
+  "p": "v",
+  "vi": "đi kèm với, kèm theo (accompany)"
+ },
+ "accumulation": {
+  "ipa": "əˌkjuːmjəˈleɪʃən",
+  "p": "n",
+  "vi": "sự tích tụ, sự tích lũy"
+ },
+ "accuracy": {
+  "ipa": "ˈækjɚəsi",
+  "p": "n",
+  "vi": "độ chính xác"
+ },
+ "acidification": {
+  "ipa": "əˌsɪdəfəˈkeɪʃən",
+  "p": "n",
+  "vi": "sự axit hóa"
+ },
+ "acidity": {
+  "ipa": "əˈsɪdət̬i",
+  "p": "n",
+  "vi": "độ axit, tính axit"
+ },
+ "activate": {
+  "ipa": "ˈæktəveɪt",
+  "p": "v",
+  "vi": "kích hoạt, làm hoạt động"
+ },
+ "activates": {
+  "ipa": "ˈæktəˌveɪts",
+  "p": "v",
+  "vi": "kích hoạt (activate)"
+ },
+ "activation": {
+  "ipa": "ˌæktəˈveɪʃən",
+  "p": "n",
+  "vi": "sự kích hoạt"
+ },
+ "adjacent": {
+  "ipa": "əˈdʒeɪsənt",
+  "p": "adj",
+  "vi": "liền kề, sát bên"
+ },
+ "administrators": {
+  "ipa": "ædˈmɪnɪˌstreɪtərz",
+  "p": "n",
+  "vi": "nhà quản lý, quản trị viên (administrator)"
+ },
+ "admissions": {
+  "ipa": "ædˈmɪʃənz",
+  "p": "n",
+  "vi": "lượt nhập viện / tuyển sinh (admission)"
+ },
+ "adopters": {
+  "ipa": "əˈdɑːptərz",
+  "p": "n",
+  "vi": "người áp dụng (early adopters: người tiên phong áp dụng)"
+ },
+ "advantageous": {
+  "ipa": "ˌædvænˈteɪdʒəs",
+  "p": "adj",
+  "vi": "có lợi, mang lại ưu thế"
+ },
+ "adversarial": {
+  "ipa": "ˌædvɚˈseriəl",
+  "p": "adj",
+  "vi": "đối đầu, đối nghịch"
+ },
+ "aeroplane": {
+  "ipa": "ˈerəpleɪn",
+  "p": "n",
+  "vi": "máy bay (Mỹ: airplane)"
+ },
+ "aeroponic": {
+  "ipa": "ˌeroʊˈpɑːnɪk",
+  "p": "adj",
+  "vi": "thuộc khí canh (trồng cây phun sương)"
+ },
+ "aerospace": {
+  "ipa": "ˈeroʊˌspeɪs",
+  "p": "n",
+  "vi": "hàng không vũ trụ"
+ },
+ "afterlife": {
+  "ipa": "ˈæftərˌlaɪf",
+  "p": "n",
+  "vi": "thế giới bên kia, kiếp sau"
+ },
+ "agrarian": {
+  "ipa": "əˈɡreriːən",
+  "p": "adj",
+  "vi": "thuộc nông nghiệp, dựa vào nông nghiệp"
+ },
+ "agroecological": {
+  "ipa": "ˌæɡroʊˌiːkəˈlɑːdʒɪkəl",
+  "p": "adj",
+  "vi": "thuộc nông nghiệp sinh thái"
+ },
+ "agroecology": {
+  "ipa": "ˌæɡroʊɪˈkɑːlədʒi",
+  "p": "n",
+  "vi": "nông nghiệp sinh thái, sinh thái nông nghiệp"
+ },
+ "airflow": {
+  "ipa": "ˈerfloʊ",
+  "p": "n",
+  "vi": "luồng không khí, sự lưu thông khí"
+ },
+ "albatrosses": {
+  "ipa": "ˈælbəˌtrɑːsɪz",
+  "p": "n",
+  "vi": "chim hải âu lớn (albatross)"
+ },
+ "albedo": {
+  "ipa": "ælˈbiːdoʊ",
+  "p": "n",
+  "vi": "suất phản chiếu (tỷ lệ bức xạ phản xạ)"
+ },
+ "alert": {
+  "ipa": "əˈlɜːrt",
+  "p": "adj",
+  "vi": "tỉnh táo, minh mẫn"
+ },
+ "algae": {
+  "ipa": "ˈældʒiː",
+  "p": "n",
+  "vi": "tảo (số nhiều của alga)"
+ },
+ "algal": {
+  "ipa": "ˈælɡəl",
+  "p": "adj",
+  "vi": "thuộc về tảo"
+ },
+ "alienate": {
+  "ipa": "ˈeɪljəˌneɪt",
+  "p": "v",
+  "vi": "làm xa lánh, đánh mất thiện cảm"
+ },
+ "align": {
+  "ipa": "əˈlaɪn",
+  "p": "v",
+  "vi": "điều chỉnh cho phù hợp, sắp xếp đồng bộ"
+ },
+ "aligned": {
+  "ipa": "əˈlaɪnd",
+  "p": "adj",
+  "vi": "phù hợp, đồng bộ, khớp với"
+ },
+ "allocation": {
+  "ipa": "ˌæləˈkeɪʃən",
+  "p": "n",
+  "vi": "sự phân bổ (nguồn lực)"
+ },
+ "allotments": {
+  "ipa": "əˈlɑːtmənts",
+  "p": "n",
+  "vi": "mảnh đất chia lô để trồng trọt (allotment)"
+ },
+ "amygdala": {
+  "ipa": "ˌæmɪɡˈdɑːlə",
+  "p": "n",
+  "vi": "hạch hạnh nhân (vùng não xử lý cảm xúc)"
+ },
+ "anaemia": {
+  "ipa": "əˈniːmiːə",
+  "p": "n",
+  "vi": "bệnh thiếu máu (Mỹ: anemia)"
+ },
+ "anaesthesiologist": {
+  "ipa": "ˌænəsˌθiːziˈɑːlədʒɪst",
+  "p": "n",
+  "vi": "bác sĩ gây mê (US: anesthesiologist)"
+ },
+ "analgesic": {
+  "ipa": "ˌænəlˈdʒiːsɪk",
+  "p": "adj",
+  "vi": "giảm đau"
+ },
+ "analysts": {
+  "ipa": "ˈænələsts",
+  "p": "n",
+  "vi": "nhà phân tích (analyst)"
+ },
+ "anatomy": {
+  "ipa": "əˈnætəmiː",
+  "p": "n",
+  "vi": "giải phẫu học, cấu trúc cơ thể"
+ },
+ "anthropogenic": {
+  "ipa": "ˌænθrəpəˈdʒenɪk",
+  "p": "adj",
+  "vi": "do con người gây ra, nhân tạo"
+ },
+ "aqueducts": {
+  "ipa": "ˈækwəˌdʌkts",
+  "p": "n",
+  "vi": "cầu dẫn nước, máng dẫn nước cổ đại (aqueduct)"
+ },
+ "aquifers": {
+  "ipa": "ˈækwəfərz",
+  "p": "n",
+  "vi": "tầng chứa nước ngầm (aquifer)"
+ },
+ "arable": {
+  "ipa": "ˈerəbəl",
+  "p": "adj",
+  "vi": "có thể trồng trọt, canh tác được"
+ },
+ "archaeologists": {
+  "ipa": "ˌɑːrkiːˈɑːlədʒɪsts",
+  "p": "n",
+  "vi": "nhà khảo cổ học (archaeologist)"
+ },
+ "array": {
+  "ipa": "ərˈeɪ",
+  "p": "n",
+  "vi": "loạt, tập hợp đa dạng"
+ },
+ "arsenal": {
+  "ipa": "ˈɑːrsənəl",
+  "p": "n",
+  "vi": "kho vũ khí, tập hợp công cụ"
+ },
+ "artisan": {
+  "ipa": "ˈɑːrtəzən",
+  "p": "n",
+  "vi": "nghệ nhân, thợ thủ công"
+ },
+ "artisanal": {
+  "ipa": "ɑːrˈtɪzənəl",
+  "p": "adj",
+  "vi": "thuộc thủ công, do nghệ nhân làm"
+ },
+ "aspens": {
+  "ipa": "ˈæspənz",
+  "p": "n",
+  "vi": "cây dương rung, cây bạch dương (aspen)"
+ },
+ "asphalt": {
+  "ipa": "ˈæˌsfɔːlt",
+  "p": "n",
+  "vi": "nhựa đường"
+ },
+ "assemblages": {
+  "ipa": "əˈsemblɪdʒɪz",
+  "p": "n",
+  "vi": "quần hợp loài, tập hợp sinh vật"
+ },
+ "associated": {
+  "ipa": "əˈsoʊsieɪt̬ɪd",
+  "p": "adj",
+  "vi": "gắn liền với, liên quan đến"
+ },
+ "asymmetry": {
+  "ipa": "ˌeɪˈsɪmətriː",
+  "p": "n",
+  "vi": "sự bất đối xứng, sự không cân xứng"
+ },
+ "asynchrony": {
+  "ipa": "eɪˈsɪŋkrəni",
+  "p": "n",
+  "vi": "sự lệch nhịp, tính không đồng bộ"
+ },
+ "atmospheric": {
+  "ipa": "ˌætməsˈfɪrɪk",
+  "p": "adj",
+  "vi": "thuộc khí quyển"
+ },
+ "atop": {
+  "ipa": "əˈtɑːp",
+  "p": "prep",
+  "vi": "trên đỉnh, trên nóc"
+ },
+ "attainable": {
+  "ipa": "əˈteɪnəbəl",
+  "p": "adj",
+  "vi": "có thể đạt được"
+ },
+ "attentional": {
+  "ipa": "əˈtenʃənəl",
+  "p": "adj",
+  "vi": "thuộc về sự chú ý"
+ },
+ "attenuate": {
+  "ipa": "əˈtenjuːˌeɪt",
+  "p": "v",
+  "vi": "làm suy giảm, làm giảm bớt"
+ },
+ "attest": {
+  "ipa": "əˈtest",
+  "p": "v",
+  "vi": "chứng thực, minh chứng cho"
+ },
+ "auspices": {
+  "ipa": "ˈɔːspɪsɪz",
+  "p": "n",
+  "vi": "sự bảo trợ, sự chỉ đạo (under the auspices of)"
+ },
+ "authorised": {
+  "ipa": "ˈɑːθɚaɪzd",
+  "p": "v",
+  "vi": "đã cấp phép, phê duyệt (US: authorized)"
+ },
+ "automotive": {
+  "ipa": "ˌɑːt̬əˈmoʊt̬ɪv",
+  "p": "adj",
+  "vi": "thuộc ngành ô tô"
+ },
+ "aversion": {
+  "ipa": "əˈvɜːrʒən",
+  "p": "n",
+  "vi": "sự ác cảm, tâm lý né tránh (loss aversion: sợ mất mát)"
+ },
+ "barrier": {
+  "ipa": "ˈberiɚ",
+  "p": "n",
+  "vi": "rào cản, lớp ngăn cách"
+ },
+ "barriers": {
+  "ipa": "ˈbæriːərz",
+  "p": "n",
+  "vi": "rào cản, trở ngại (barrier)"
+ },
+ "bas-relief": {
+  "ipa": "ˈbɑːriːˈliːf",
+  "p": "n",
+  "vi": "phù điêu nổi thấp"
+ },
+ "bedrock": {
+  "ipa": "ˈbeˌdrɑːk",
+  "p": "n",
+  "vi": "nền tảng vững chắc, đá gốc"
+ },
+ "bedtime": {
+  "ipa": "ˈbedˌtaɪm",
+  "p": "n",
+  "vi": "giờ đi ngủ"
+ },
+ "beekeeping": {
+  "ipa": "ˈbiːˌkiːpɪŋ",
+  "p": "n",
+  "vi": "nghề nuôi ong, việc nuôi ong"
+ },
+ "behavioural": {
+  "ipa": "bɪˈheɪvjɚəl",
+  "p": "adj",
+  "vi": "thuộc hành vi (Mỹ: behavioral)"
+ },
+ "bespoke": {
+  "ipa": "bɪˈspoʊk",
+  "p": "adj",
+  "vi": "đặt làm riêng, thiết kế theo yêu cầu"
+ },
+ "bilingualism": {
+  "ipa": "baɪˈlɪŋɡwəlɪzəm",
+  "p": "n",
+  "vi": "tình trạng song ngữ, khả năng song ngữ"
+ },
+ "biocompatible": {
+  "ipa": "ˌbaɪoʊkəmˈpætəbəl",
+  "p": "adj",
+  "vi": "tương thích sinh học"
+ },
+ "biodegradability": {
+  "ipa": "ˌbaɪoʊdɪˌɡreɪdəˈbɪləti",
+  "p": "n",
+  "vi": "khả năng phân hủy sinh học"
+ },
+ "bioethicist": {
+  "ipa": "ˌbaɪoʊˈeθəsɪst",
+  "p": "n",
+  "vi": "nhà đạo đức sinh học"
+ },
+ "biologist": {
+  "ipa": "baɪˈɑːlədʒɪst",
+  "p": "n",
+  "vi": "nhà sinh vật học"
+ },
+ "biologists": {
+  "ipa": "baɪˈɑːlədʒəsts",
+  "p": "n",
+  "vi": "nhà sinh vật học (biologist)"
+ },
+ "bioplastics": {
+  "ipa": "ˌbaɪoʊˈplæstɪks",
+  "p": "n",
+  "vi": "nhựa sinh học"
+ },
+ "bioprinted": {
+  "ipa": "ˈbaɪoʊˌprɪntɪd",
+  "p": "adj",
+  "vi": "được in sinh học"
+ },
+ "bioprinting": {
+  "ipa": "ˈbaɪoʊˌprɪntɪŋ",
+  "p": "n",
+  "vi": "công nghệ in sinh học"
+ },
+ "biotechnologist": {
+  "ipa": "ˌbaɪoʊtekˈnɑːlədʒɪst",
+  "p": "n",
+  "vi": "nhà công nghệ sinh học"
+ },
+ "bits": {
+  "ipa": "bɪts",
+  "p": "n",
+  "vi": "bit, đơn vị thông tin nhị phân (bit)"
+ },
+ "blackboards": {
+  "ipa": "ˈblækˌbɔːrdz",
+  "p": "n",
+  "vi": "bảng đen (blackboard)"
+ },
+ "blockages": {
+  "ipa": "ˈblɑːkɪdʒɪz",
+  "p": "n",
+  "vi": "tình trạng tắc nghẽn (đường tiêu hóa)"
+ },
+ "bowel": {
+  "ipa": "ˈbaʊəl",
+  "p": "n",
+  "vi": "ruột (trong hội chứng ruột kích thích)"
+ },
+ "brackish": {
+  "ipa": "ˈbrækɪʃ",
+  "p": "adj",
+  "vi": "lợ, hơi mặn (nước lợ)"
+ },
+ "breakwaters": {
+  "ipa": "ˈbreɪkˌwɔːtərz",
+  "p": "n",
+  "vi": "đê chắn sóng"
+ },
+ "breeders": {
+  "ipa": "ˈbriːdərz",
+  "p": "n",
+  "vi": "nhà lai tạo giống cây trồng/vật nuôi (breeder)"
+ },
+ "brine": {
+  "ipa": "braɪn",
+  "p": "n",
+  "vi": "nước muối đậm đặc / nước muối ngầm"
+ },
+ "buffer": {
+  "ipa": "ˈbʌfər",
+  "p": "n",
+  "vi": "vùng đệm, lớp bảo vệ"
+ },
+ "burden": {
+  "ipa": "ˈbɝːdən",
+  "p": "n",
+  "vi": "gánh nặng"
+ },
+ "burdensome": {
+  "ipa": "ˈbɜːrdənsəm",
+  "p": "adj",
+  "vi": "nặng nề, gây gánh nặng"
+ },
+ "bypassing": {
+  "ipa": "ˈbaɪˌpæsɪŋ",
+  "p": "v",
+  "vi": "bỏ qua, đi vòng qua khâu trung gian (bypass)"
+ },
+ "bytes": {
+  "ipa": "baɪts",
+  "p": "n",
+  "vi": "byte, đơn vị dữ liệu máy tính (byte)"
+ },
+ "cacao": {
+  "ipa": "kəˈkeɪoʊ",
+  "p": "n",
+  "vi": "cây ca cao, hạt ca cao"
+ },
+ "calcium": {
+  "ipa": "ˈkælsiːəm",
+  "p": "n",
+  "vi": "canxi (Ca)"
+ },
+ "calmness": {
+  "ipa": "ˈkɑːmnəs",
+  "p": "n",
+  "vi": "sự điềm tĩnh, bình tĩnh"
+ },
+ "capabilities": {
+  "ipa": "ˌkeɪpəˈbɪlətiːz",
+  "p": "n",
+  "vi": "năng lực, khả năng (capability)"
+ },
+ "captivated": {
+  "ipa": "ˈkæptɪˌveɪtɪd",
+  "p": "v",
+  "vi": "mê hoặc, thu hút mạnh mẽ (captivate)"
+ },
+ "car-centric": {
+  "ipa": "ˌkɑːr ˈsentrɪk",
+  "p": "adj",
+  "vi": "lấy ô tô làm trung tâm, phụ thuộc ô tô"
+ },
+ "caravanserais": {
+  "ipa": "ˌkærəˈvænsəˌraɪz",
+  "p": "n",
+  "vi": "quán trọ ven đường cho đoàn thương nhân"
+ },
+ "carbonate": {
+  "ipa": "ˈkɑːrbəˌneɪt",
+  "p": "n",
+  "vi": "muối cacbonat"
+ },
+ "carbonic": {
+  "ipa": "kɑːrˈbɑːnɪk",
+  "p": "adj",
+  "vi": "cacbonic (axit cacbonic)"
+ },
+ "cardiovascular": {
+  "ipa": "ˌkɑːrdioʊˈvæskjəlɚ",
+  "p": "adj",
+  "vi": "thuộc tim mạch"
+ },
+ "cartilage": {
+  "ipa": "ˈkɑːrtələdʒ",
+  "p": "n",
+  "vi": "sụn"
+ },
+ "cassette": {
+  "ipa": "kəˈset",
+  "p": "n",
+  "vi": "băng cát-xét"
+ },
+ "causal": {
+  "ipa": "ˈkɑːzəl",
+  "p": "adj",
+  "vi": "mang tính nhân quả, thuộc nguyên nhân"
+ },
+ "cavalry": {
+  "ipa": "ˈkævəlriː",
+  "p": "n",
+  "vi": "kỵ binh"
+ },
+ "cerebral": {
+  "ipa": "ˈserəbrəl",
+  "p": "adj",
+  "vi": "thuộc đại não, thuộc não bộ"
+ },
+ "chaebol": {
+  "ipa": "ˈtʃeɪbəl",
+  "p": "n",
+  "vi": "tập đoàn tài phiệt gia đình (Hàn Quốc)"
+ },
+ "chamber": {
+  "ipa": "ˈtʃeɪmbɚ",
+  "p": "n",
+  "vi": "buồng, khoang kín"
+ },
+ "chambers": {
+  "ipa": "ˈtʃeɪmbərz",
+  "p": "n",
+  "vi": "các buồng, khoang kín (chamber)"
+ },
+ "characterisation": {
+  "ipa": "ˌkerəktərəˈzeɪʃən",
+  "p": "n",
+  "vi": "cách mô tả, sự khắc họa (Mỹ: characterization)"
+ },
+ "chariots": {
+  "ipa": "ˈtʃeriːəts",
+  "p": "n",
+  "vi": "chiến xa (chariot)"
+ },
+ "checklists": {
+  "ipa": "ˈtʃeˌklɪsts",
+  "p": "n",
+  "vi": "danh sách kiểm tra (checklist)"
+ },
+ "chilli": {
+  "ipa": "ˈtʃɪli",
+  "p": "n",
+  "vi": "ớt (Mỹ: chili)"
+ },
+ "cholera": {
+  "ipa": "ˈkɑːlərə",
+  "p": "n",
+  "vi": "bệnh tả"
+ },
+ "cholesterol": {
+  "ipa": "kəˈlestərˌɔːl",
+  "p": "n",
+  "vi": "cholesterol (mỡ trong máu)"
+ },
+ "chronobiology": {
+  "ipa": "ˌkrɑːnoʊbaɪˈɑːlədʒi",
+  "p": "n",
+  "vi": "thời sinh học (nghiên cứu nhịp sinh học)"
+ },
+ "circadian": {
+  "ipa": "sərˈkeɪdiːən",
+  "p": "adj",
+  "vi": "theo nhịp sinh học ngày đêm"
+ },
+ "circuitry": {
+  "ipa": "ˈsɜːrkətriː",
+  "p": "n",
+  "vi": "hệ thống mạch (thần kinh hoặc điện)"
+ },
+ "cite": {
+  "ipa": "saɪt",
+  "p": "v",
+  "vi": "trích dẫn, viện dẫn"
+ },
+ "citing": {
+  "ipa": "ˈsaɪtɪŋ",
+  "p": "v",
+  "vi": "viện dẫn, nêu lý do (cite)"
+ },
+ "civilizations": {
+  "ipa": "ˌsɪvəlɪˈzeɪʃənz",
+  "p": "n",
+  "vi": "nền văn minh (civilization)"
+ },
+ "cleanliness": {
+  "ipa": "ˈklenlinəs",
+  "p": "n",
+  "vi": "sự sạch sẽ"
+ },
+ "clinicians": {
+  "ipa": "klɪˈnɪʃənz",
+  "p": "n",
+  "vi": "bác sĩ lâm sàng (clinician)"
+ },
+ "clothing": {
+  "ipa": "ˈkloʊðɪŋ",
+  "p": "n",
+  "vi": "quần áo, trang phục"
+ },
+ "coagulants": {
+  "ipa": "koʊˈæɡjələnts",
+  "p": "n",
+  "vi": "chất keo tụ, chất làm đông tụ"
+ },
+ "coercion": {
+  "ipa": "koʊˈɜːrʃən",
+  "p": "n",
+  "vi": "sự cưỡng ép, sự ép buộc"
+ },
+ "cognition": {
+  "ipa": "kɑːɡˈnɪʃən",
+  "p": "n",
+  "vi": "nhận thức, quá trình nhận thức"
+ },
+ "cohesion": {
+  "ipa": "koʊˈhiːʒən",
+  "p": "n",
+  "vi": "sự gắn kết (social cohesion: gắn kết xã hội)"
+ },
+ "collective": {
+  "ipa": "kəˈlektɪv",
+  "p": "adj",
+  "vi": "tập thể, chung"
+ },
+ "collectively": {
+  "ipa": "kəˈlektɪvli",
+  "p": "adv",
+  "vi": "gọi chung, cùng nhau, tập thể"
+ },
+ "colorectal": {
+  "ipa": "ˌkoʊloʊˈrektəl",
+  "p": "adj",
+  "vi": "đại trực tràng"
+ },
+ "commensurately": {
+  "ipa": "kəˈmensərətliː",
+  "p": "adv",
+  "vi": "một cách tương xứng, tương ứng"
+ },
+ "commonplace": {
+  "ipa": "ˈkɑːmənˌpleɪs",
+  "p": "adj",
+  "vi": "phổ biến, thông thường"
+ },
+ "compelled": {
+  "ipa": "kəmˈpeld",
+  "p": "v",
+  "vi": "buộc phải, bắt buộc (compel)"
+ },
+ "complications": {
+  "ipa": "ˌkɑːmpləˈkeɪʃənz",
+  "p": "n",
+  "vi": "sự phức tạp, biến chứng (complication)"
+ },
+ "compressed": {
+  "ipa": "kəmˈprest",
+  "p": "adj",
+  "vi": "rút ngắn, dồn nén (thời gian làm việc)"
+ },
+ "computational": {
+  "ipa": "kɑːmpjəˈteɪʃənəl",
+  "p": "adj",
+  "vi": "thuộc tính toán, điện toán"
+ },
+ "computations": {
+  "ipa": "ˌkɑːmpjuːˈteɪʃənz",
+  "p": "n",
+  "vi": "phép tính, quá trình tính toán (computation)"
+ },
+ "conclusively": {
+  "ipa": "kənˈkluːsɪvli",
+  "p": "adv",
+  "vi": "một cách thuyết phục, rõ ràng dứt khoát"
+ },
+ "concomitant": {
+  "ipa": "ˌkɑːnˈkɑːmətənt",
+  "p": "adj",
+  "vi": "đi kèm, xảy ra đồng thời"
+ },
+ "condensed": {
+  "ipa": "kənˈdenst",
+  "p": "v",
+  "vi": "ngưng tụ (condense)"
+ },
+ "conduit": {
+  "ipa": "ˈkɑːnduːɪt",
+  "p": "n",
+  "vi": "kênh dẫn, cầu nối trung chuyển"
+ },
+ "confectionery": {
+  "ipa": "kənˈfekʃəˌneriː",
+  "p": "n",
+  "vi": "bánh kẹo, đồ ngọt"
+ },
+ "confluence": {
+  "ipa": "ˈkɑːnfluːəns",
+  "p": "n",
+  "vi": "sự hội tụ, sự kết hợp cùng lúc"
+ },
+ "consequential": {
+  "ipa": "ˌkɑːnsəˈkwəntʃəl",
+  "p": "adj",
+  "vi": "quan trọng, có hệ quả lớn"
+ },
+ "conservationists": {
+  "ipa": "ˌkɑːnsərˈveɪʃənəsts",
+  "p": "n",
+  "vi": "các nhà bảo tồn thiên nhiên"
+ },
+ "contaminants": {
+  "ipa": "kənˈtæmənənts",
+  "p": "n",
+  "vi": "chất gây ô nhiễm, tạp chất (contaminant)"
+ },
+ "contention": {
+  "ipa": "kənˈtentʃən",
+  "p": "n",
+  "vi": "sự tranh luận, tranh cãi (học thuật)"
+ },
+ "contextual": {
+  "ipa": "kənˈtekstʃuəl",
+  "p": "adj",
+  "vi": "thuộc bối cảnh, tùy theo hoàn cảnh"
+ },
+ "contextually": {
+  "ipa": "kənˈtekstʃuəli",
+  "p": "adv",
+  "vi": "phù hợp với ngữ cảnh, theo bối cảnh"
+ },
+ "contributors": {
+  "ipa": "kənˈtrɪbjətərz",
+  "p": "n",
+  "vi": "yếu tố góp phần, tác nhân gây ra (contributor)"
+ },
+ "convert": {
+  "ipa": "kənˈvɝːt",
+  "p": "v",
+  "vi": "chuyển hóa, chuyển đổi"
+ },
+ "converting": {
+  "ipa": "kənˈvɜːrtɪŋ",
+  "p": "v",
+  "vi": "chuyển đổi (convert)"
+ },
+ "converts": {
+  "ipa": "ˈkɑːnvərts",
+  "p": "v",
+  "vi": "chuyển hóa, chuyển đổi (convert)"
+ },
+ "cooperative": {
+  "ipa": "koʊˈɑːpɚət̬ɪv",
+  "p": "adj",
+  "vi": "mang tính hợp tác, phối hợp"
+ },
+ "cornmeal": {
+  "ipa": "ˈkɔːrnˌmiːl",
+  "p": "n",
+  "vi": "bột ngô, bột bắp"
+ },
+ "corrodes": {
+  "ipa": "kərˈoʊdz",
+  "p": "v",
+  "vi": "ăn mòn (corrode)"
+ },
+ "corrosion": {
+  "ipa": "kərˈoʊʒən",
+  "p": "n",
+  "vi": "sự ăn mòn (kim loại/đường ống)"
+ },
+ "corrosive": {
+  "ipa": "kərˈoʊsɪv",
+  "p": "adj",
+  "vi": "có tính ăn mòn"
+ },
+ "cortex": {
+  "ipa": "ˈkɔːrteks",
+  "p": "n",
+  "vi": "vỏ não"
+ },
+ "cortisol": {
+  "ipa": "ˈkɔːrtɪˌsɔːl",
+  "p": "n",
+  "vi": "hormone cortisol gây căng thẳng"
+ },
+ "cosmic": {
+  "ipa": "ˈkɑːzmɪk",
+  "p": "adj",
+  "vi": "thuộc vũ trụ"
+ },
+ "counterintuitive": {
+  "ipa": "ˌkaʊntərɪnˈtuːətɪv",
+  "p": "adj",
+  "vi": "trái với trực giác, ngược lẽ thường"
+ },
+ "countermeasure": {
+  "ipa": "ˈkaʊntərˌmeʒər",
+  "p": "n",
+  "vi": "biện pháp đối phó, giải pháp khắc phục"
+ },
+ "counterparts": {
+  "ipa": "ˈkaʊntərˌpɑːrts",
+  "p": "n",
+  "vi": "đối tượng tương ứng, bên tương đương (counterpart)"
+ },
+ "courtroom": {
+  "ipa": "ˈkɔːrtruːm",
+  "p": "n",
+  "vi": "phòng xử án, tòa án"
+ },
+ "cowardice": {
+  "ipa": "ˈkaʊərdəs",
+  "p": "n",
+  "vi": "sự hèn nhát"
+ },
+ "craftspeople": {
+  "ipa": "ˈkræftˌspiːpəl",
+  "p": "n",
+  "vi": "thợ thủ công, nghệ nhân"
+ },
+ "credential": {
+  "ipa": "krɪˈdentʃəl",
+  "p": "n",
+  "vi": "bằng cấp, chứng chỉ"
+ },
+ "cross-sectional": {
+  "ipa": "krɑːs ˈsekʃənəl",
+  "p": "adj",
+  "vi": "cắt ngang (nghiên cứu tại một thời điểm)"
+ },
+ "culling": {
+  "ipa": "ˈkʌlɪŋ",
+  "p": "n",
+  "vi": "việc tiêu hủy, chọn lọc giảm bớt đàn thú"
+ },
+ "culminating": {
+  "ipa": "ˈkʌlməˌneɪtɪŋ",
+  "p": "v",
+  "vi": "lên đến đỉnh điểm, dẫn đến (culminate)"
+ },
+ "curtail": {
+  "ipa": "kərˈteɪl",
+  "p": "v",
+  "vi": "cắt giảm, hạn chế bớt"
+ },
+ "customised": {
+  "ipa": "ˈkʌstəmaɪzd",
+  "p": "adj",
+  "vi": "được tùy chỉnh, cá nhân hóa (Mỹ: customized)"
+ },
+ "dam": {
+  "ipa": "dæm",
+  "p": "n",
+  "vi": "đập nước, đập ngăn nước"
+ },
+ "daylight": {
+  "ipa": "ˈdeɪlaɪt",
+  "p": "n",
+  "vi": "ánh sáng ban ngày, ban ngày"
+ },
+ "daytime": {
+  "ipa": "ˈdeɪtaɪm",
+  "p": "n",
+  "vi": "ban ngày"
+ },
+ "debunked": {
+  "ipa": "dɪˈbʌŋkt",
+  "p": "v",
+  "vi": "bác bỏ, vạch trần sự sai lệch (debunk)"
+ },
+ "deceived": {
+  "ipa": "dɪˈsiːvd",
+  "p": "v",
+  "vi": "lừa dối, đánh lừa (deceive)"
+ },
+ "decimate": {
+  "ipa": "ˈdesəˌmeɪt",
+  "p": "v",
+  "vi": "tàn phá, làm suy giảm nghiêm trọng"
+ },
+ "decision-makers": {
+  "ipa": "dɪˈsɪʒən ˈmeɪkərz",
+  "p": "n",
+  "vi": "người ra quyết định (decision-maker)"
+ },
+ "decisional": {
+  "ipa": "dɪˈsɪʒənəl",
+  "p": "adj",
+  "vi": "thuộc về việc ra quyết định"
+ },
+ "declarative": {
+  "ipa": "dɪˈklerət̬ɪv",
+  "p": "adj",
+  "vi": "tường minh, khai báo (trí nhớ sự kiện)"
+ },
+ "decoherence": {
+  "ipa": "ˌdiːkoʊˈhɪrəns",
+  "p": "n",
+  "vi": "sự mất kết hợp lượng tử"
+ },
+ "decompose": {
+  "ipa": "ˌdiːkəmˈpoʊz",
+  "p": "v",
+  "vi": "phân hủy"
+ },
+ "decomposition": {
+  "ipa": "ˌdiːkəmpoʊˈzɪʃən",
+  "p": "n",
+  "vi": "sự phân hủy"
+ },
+ "defensive": {
+  "ipa": "dɪˈfensɪv",
+  "p": "adj",
+  "vi": "mang tính phòng thủ, bảo vệ"
+ },
+ "definitively": {
+  "ipa": "dɪˈfɪnɪtɪvliː",
+  "p": "adv",
+  "vi": "dứt khoát, mang tính quyết định"
+ },
+ "deliberatively": {
+  "ipa": "dɪˈlɪbərətɪvli",
+  "p": "adv",
+  "vi": "một cách cân nhắc kỹ lưỡng, thận trọng"
+ },
+ "dementia": {
+  "ipa": "dɪˈmenʃiːə",
+  "p": "n",
+  "vi": "chứng sa sút trí tuệ"
+ },
+ "demonstrably": {
+  "ipa": "dɪˈmɑːnstrəbli",
+  "p": "adv",
+  "vi": "có thể chứng minh rõ ràng"
+ },
+ "deprivation": {
+  "ipa": "ˌdeprəˈveɪʃən",
+  "p": "n",
+  "vi": "sự thiếu thốn, tước đoạt (sleep deprivation: thiếu ngủ)"
+ },
+ "deprived": {
+  "ipa": "dɪˈpraɪvd",
+  "p": "v",
+  "vi": "tước đoạt, làm thiếu thốn (deprive)"
+ },
+ "dermatology": {
+  "ipa": "ˌdɜːrməˈtɑːlədʒiː",
+  "p": "n",
+  "vi": "khoa da liễu, ngành da liễu"
+ },
+ "desalinated": {
+  "ipa": "diːˈsæləˌneɪtɪd",
+  "p": "adj",
+  "vi": "đã được khử muối (nước lọc mặn)"
+ },
+ "desalination": {
+  "ipa": "diːˌseɪlɪˈneɪʃən",
+  "p": "n",
+  "vi": "quá trình khử muối (lọc nước biển)"
+ },
+ "determinant": {
+  "ipa": "dɪˈtɜːrmənənt",
+  "p": "n",
+  "vi": "yếu tố quyết định"
+ },
+ "determinants": {
+  "ipa": "dɪˈtɜːrmənənts",
+  "p": "n",
+  "vi": "các yếu tố quyết định (determinant)"
+ },
+ "deters": {
+  "ipa": "dɪˈtɜːrz",
+  "p": "v",
+  "vi": "làm nản lòng, ngăn cản (deter)"
+ },
+ "developers": {
+  "ipa": "dɪˈveləpərz",
+  "p": "n",
+  "vi": "nhà phát triển bất động sản (developer)"
+ },
+ "developmental": {
+  "ipa": "dɪˌveləpˈment̬əl",
+  "p": "adj",
+  "vi": "thuộc sự phát triển (cơ thể, tâm lý)"
+ },
+ "diagnostic": {
+  "ipa": "ˌdaɪəɡˈnɑːstɪk",
+  "p": "adj",
+  "vi": "thuộc chẩn đoán (y khoa)"
+ },
+ "diameter": {
+  "ipa": "daɪˈæmətər",
+  "p": "n",
+  "vi": "đường kính"
+ },
+ "digestive": {
+  "ipa": "daɪˈdʒestɪv",
+  "p": "adj",
+  "vi": "thuộc hệ tiêu hóa"
+ },
+ "directional": {
+  "ipa": "dərˈekʃənəl",
+  "p": "adj",
+  "vi": "chỉ phương hướng, định hướng"
+ },
+ "disc": {
+  "ipa": "dɪsk",
+  "p": "n",
+  "vi": "đĩa (đĩa quang, đĩa CD)"
+ },
+ "discomfort": {
+  "ipa": "dɪˈskʌmfərt",
+  "p": "n",
+  "vi": "sự khó chịu, cảm giác bất an"
+ },
+ "dispersed": {
+  "ipa": "dɪˈspɜːrst",
+  "p": "adj",
+  "vi": "phân tán, rải rác"
+ },
+ "displacement": {
+  "ipa": "dɪˈspleɪsmənt",
+  "p": "n",
+  "vi": "sự thay thế, sự đẩy ra ngoài, di dời"
+ },
+ "disposable": {
+  "ipa": "dɪˈspoʊzəbəl",
+  "p": "adj",
+  "vi": "dùng một lần rồi bỏ"
+ },
+ "disposal": {
+  "ipa": "dɪˈspoʊzəl",
+  "p": "n",
+  "vi": "việc thải bỏ, xử lý chất thải"
+ },
+ "disruptive": {
+  "ipa": "dɪsˈrʌpt̬ɪv",
+  "p": "adj",
+  "vi": "đột phá, làm đảo lộn trật tự cũ"
+ },
+ "dissipating": {
+  "ipa": "ˈdɪsəˌpeɪtɪŋ",
+  "p": "v",
+  "vi": "làm tiêu tán, làm suy giảm (dissipate)"
+ },
+ "distillation": {
+  "ipa": "ˌdɪstəˈleɪʃən",
+  "p": "n",
+  "vi": "quá trình chưng cất"
+ },
+ "distinction": {
+  "ipa": "dɪˈstɪŋkʃən",
+  "p": "n",
+  "vi": "sự khác biệt, điểm phân biệt"
+ },
+ "distractions": {
+  "ipa": "dɪˈstrækʃənz",
+  "p": "n",
+  "vi": "yếu tố gây xao nhãng, phân tâm (distraction)"
+ },
+ "distribution": {
+  "ipa": "ˌdɪstrɪˈbjuːʃən",
+  "p": "n",
+  "vi": "sự phân bổ, phân phối"
+ },
+ "diurnal": {
+  "ipa": "daɪˈɜːrnəl",
+  "p": "adj",
+  "vi": "hoạt động ban ngày"
+ },
+ "docosahexaenoic": {
+  "ipa": "ˌdoʊkoʊsəˌheksəɪˈnoʊɪk",
+  "p": "adj",
+  "vi": "axit docosahexaenoic (DHA, một loại omega-3)"
+ },
+ "documentation": {
+  "ipa": "ˌdɑːkjəmenˈteɪʃən",
+  "p": "n",
+  "vi": "việc ghi chép tư liệu, lập hồ sơ"
+ },
+ "dominant": {
+  "ipa": "ˈdɑːmənənt",
+  "p": "adj",
+  "vi": "chủ đạo, chiếm ưu thế"
+ },
+ "donors": {
+  "ipa": "ˈdoʊnərz",
+  "p": "n",
+  "vi": "người hiến tặng (tạng, máu) (donor)"
+ },
+ "dopamine": {
+  "ipa": "ˈdɑːpəˌmaɪn",
+  "p": "n",
+  "vi": "dopamine (chất dẫn truyền thần kinh)"
+ },
+ "double-hulled": {
+  "ipa": "ˈdʌbəl hʌld",
+  "p": "adj",
+  "vi": "hai thân (thuyền, ca nô)"
+ },
+ "downstream": {
+  "ipa": "ˈdaʊnˈstriːm",
+  "p": "adv",
+  "vi": "ở hạ lưu, xuôi dòng (dòng sông)"
+ },
+ "drainage": {
+  "ipa": "ˈdreɪnədʒ",
+  "p": "n",
+  "vi": "sự thoát nước, hệ thống thoát nước"
+ },
+ "drift": {
+  "ipa": "drɪft",
+  "p": "n",
+  "vi": "sự trôi dạt (theo dòng nước)"
+ },
+ "drone-based": {
+  "ipa": "droʊn beɪst",
+  "p": "adj",
+  "vi": "dùng máy bay không người lái (drone)"
+ },
+ "drowsiness": {
+  "ipa": "ˈdraʊziːnəs",
+  "p": "n",
+  "vi": "cơn buồn ngủ, sự lơ mơ"
+ },
+ "dual": {
+  "ipa": "ˈduːəl",
+  "p": "adj",
+  "vi": "kép, hai mặt"
+ },
+ "dual-process": {
+  "ipa": "ˈduːəl ˈprɑːses",
+  "p": "adj",
+  "vi": "hai quá trình, xử lý kép"
+ },
+ "durability": {
+  "ipa": "ˌdʊrəˈbɪlət̬i",
+  "p": "n",
+  "vi": "độ bền, tính bền vững"
+ },
+ "earthworms": {
+  "ipa": "ˈɜːrˌθwɜːrmz",
+  "p": "n",
+  "vi": "giun đất"
+ },
+ "ecologist": {
+  "ipa": "ɪˈkɑːlədʒɪst",
+  "p": "n",
+  "vi": "nhà sinh thái học"
+ },
+ "ecologists": {
+  "ipa": "ɪˈkɑːlədʒɪsts",
+  "p": "n",
+  "vi": "các nhà sinh thái học"
+ },
+ "economicus": {
+  "ipa": "ˌekəˈnɑːmɪkəs",
+  "p": "adj",
+  "vi": "thuộc kinh tế (homo economicus: con người kinh tế)"
+ },
+ "economist": {
+  "ipa": "iˈkɑːnəmɪst",
+  "p": "n",
+  "vi": "nhà kinh tế học"
+ },
+ "economists": {
+  "ipa": "ɪˈkɑːnəmɪsts",
+  "p": "n",
+  "vi": "các nhà kinh tế học (economist)"
+ },
+ "educators": {
+  "ipa": "ˈedʒəˌkeɪtərz",
+  "p": "n",
+  "vi": "nhà giáo dục (educator)"
+ },
+ "effectiveness": {
+  "ipa": "əˈfektɪvnəs",
+  "p": "n",
+  "vi": "tính hiệu quả, hiệu lực"
+ },
+ "ego-depletion": {
+  "ipa": "ˈiːɡoʊ dɪˈpliːʃən",
+  "p": "n",
+  "vi": "sự cạn kiệt ý chí tự chủ (tâm lý học)"
+ },
+ "eighteenth": {
+  "ipa": "eɪˈtiːnθ",
+  "p": "adj",
+  "vi": "thứ mười tám"
+ },
+ "electrical": {
+  "ipa": "ɪˈlektrɪkəl",
+  "p": "adj",
+  "vi": "thuộc về điện, dùng điện"
+ },
+ "electromagnetic": {
+  "ipa": "ɪˌlektroʊmæɡˈnetɪk",
+  "p": "adj",
+  "vi": "điện từ"
+ },
+ "elk": {
+  "ipa": "elk",
+  "p": "n",
+  "vi": "nai sừng tấm Bắc Mỹ, hươu lớn"
+ },
+ "elsewhere": {
+  "ipa": "ˈelˌswer",
+  "p": "adv",
+  "vi": "ở nơi khác"
+ },
+ "emblematic": {
+  "ipa": "ˌembləˈmætɪk",
+  "p": "adj",
+  "vi": "mang tính biểu tượng, tiêu biểu"
+ },
+ "emergence": {
+  "ipa": "ɪˈmɝːdʒəns",
+  "p": "n",
+  "vi": "sự xuất hiện, sự nổi lên"
+ },
+ "emperor": {
+  "ipa": "ˈempɚɚ",
+  "p": "n",
+  "vi": "hoàng đế"
+ },
+ "empowerment": {
+  "ipa": "ɪmˈpaʊɚmənt",
+  "p": "n",
+  "vi": "sự trao quyền, nâng cao vị thế"
+ },
+ "endogenous": {
+  "ipa": "enˈdɑːdʒənəs",
+  "p": "adj",
+  "vi": "nội sinh, do cơ thể tự sản sinh"
+ },
+ "energy-intensive": {
+  "ipa": "ˈenɚdʒi ɪnˈtensɪv",
+  "p": "adj",
+  "vi": "tiêu tốn nhiều năng lượng"
+ },
+ "enforcing": {
+  "ipa": "enˈfɔːrsɪŋ",
+  "p": "v",
+  "vi": "thực thi, thi hành (enforce)"
+ },
+ "engender": {
+  "ipa": "enˈdʒendər",
+  "p": "v",
+  "vi": "tạo ra, gây ra, làm nảy sinh"
+ },
+ "engenders": {
+  "ipa": "ˈeŋɡəndərz",
+  "p": "v",
+  "vi": "tạo ra, làm nảy sinh (engender)"
+ },
+ "enhancement": {
+  "ipa": "ɪnˈhænsmənt",
+  "p": "n",
+  "vi": "sự nâng cao, sự cải thiện"
+ },
+ "entangled": {
+  "ipa": "enˈtæŋɡəld",
+  "p": "adj",
+  "vi": "vướng víu lượng tử, liên kết chặt (entangle)"
+ },
+ "entanglement": {
+  "ipa": "enˈtæŋɡəlmənt",
+  "p": "n",
+  "vi": "sự vướng víu lượng tử, sự liên kết rối"
+ },
+ "entrenched": {
+  "ipa": "enˈtrentʃt",
+  "p": "adj",
+  "vi": "ăn sâu, bám rễ, khó thay đổi"
+ },
+ "envoy": {
+  "ipa": "ˈenvɔɪ",
+  "p": "n",
+  "vi": "sứ giả, đặc phái viên"
+ },
+ "epidemiology": {
+  "ipa": "ˌepəˌdemiːˈɑːlədʒiː",
+  "p": "n",
+  "vi": "dịch tễ học"
+ },
+ "equalising": {
+  "ipa": "ˈiːkwəˌlaɪzɪŋ",
+  "p": "v",
+  "vi": "cân bằng, tạo bình đẳng (US: equalizing)"
+ },
+ "equipping": {
+  "ipa": "ɪˈkwɪpɪŋ",
+  "p": "v",
+  "vi": "trang bị cho (equip)"
+ },
+ "equivalent": {
+  "ipa": "ɪˈkwɪvələnt",
+  "p": "adj",
+  "vi": "tương đương"
+ },
+ "establishment": {
+  "ipa": "ɪˈstæblɪʃmənt",
+  "p": "n",
+  "vi": "sự thiết lập, thành lập"
+ },
+ "evaporate": {
+  "ipa": "ɪˈvæpərˌeɪt",
+  "p": "v",
+  "vi": "bay hơi"
+ },
+ "evaporates": {
+  "ipa": "ɪˈvæpərˌeɪts",
+  "p": "v",
+  "vi": "bay hơi, bốc hơi (evaporate)"
+ },
+ "evaporation": {
+  "ipa": "ɪˌvæpərˈeɪʃən",
+  "p": "n",
+  "vi": "sự bay hơi"
+ },
+ "evapotranspiration": {
+  "ipa": "ɪˌvæpoʊˌtrænspəˈreɪʃən",
+  "p": "n",
+  "vi": "sự bốc thoát hơi nước"
+ },
+ "evokes": {
+  "ipa": "ɪˈvoʊks",
+  "p": "v",
+  "vi": "gợi lên (evoke)"
+ },
+ "evolutionary": {
+  "ipa": "ˌevəˈluːʃəneri",
+  "p": "adj",
+  "vi": "thuộc tiến hóa"
+ },
+ "excellence": {
+  "ipa": "ˈeksələns",
+  "p": "n",
+  "vi": "sự xuất sắc, thành tích cao"
+ },
+ "excess": {
+  "ipa": "ɪkˈses",
+  "p": "adj",
+  "vi": "dư thừa, quá mức"
+ },
+ "exert": {
+  "ipa": "ɪɡˈzɜːrt",
+  "p": "v",
+  "vi": "tạo ra, gây ra (tác động/ảnh hưởng)"
+ },
+ "exhaustive": {
+  "ipa": "ɪɡˈzɑːstɪv",
+  "p": "adj",
+  "vi": "toàn diện, thấu đáo, cặn kẽ"
+ },
+ "exhaustively": {
+  "ipa": "ɪɡˈzɔstɪvli",
+  "p": "adv",
+  "vi": "một cách triệt để, thấu đáo, toàn diện"
+ },
+ "expansion": {
+  "ipa": "ɪkˈspænʃən",
+  "p": "n",
+  "vi": "sự mở rộng"
+ },
+ "expectancy": {
+  "ipa": "ɪkˈspektənsi",
+  "p": "n",
+  "vi": "tuổi thọ dự kiến (life expectancy), kỳ vọng"
+ },
+ "explorers": {
+  "ipa": "ɪkˈsplɔːrərz",
+  "p": "n",
+  "vi": "nhà thám hiểm (explorer)"
+ },
+ "export-oriented": {
+  "ipa": "ˈekspɔːrt ˌɔriˌentɪd",
+  "p": "adj",
+  "vi": "hướng vào xuất khẩu"
+ },
+ "exposes": {
+  "ipa": "ɪkˈspoʊzɪz",
+  "p": "v",
+  "vi": "làm tiếp xúc với, phơi nhiễm (expose)"
+ },
+ "exposure": {
+  "ipa": "ɪkˈspoʊʒɚ",
+  "p": "n",
+  "vi": "sự tiếp xúc, phơi nhiễm"
+ },
+ "extent": {
+  "ipa": "ɪkˈstent",
+  "p": "n",
+  "vi": "mức độ, phạm vi"
+ },
+ "extraction": {
+  "ipa": "ɪkˈstrækʃən",
+  "p": "n",
+  "vi": "sự chiết xuất, khai thác"
+ },
+ "fabricate": {
+  "ipa": "ˈfæbrɪkeɪt",
+  "p": "v",
+  "vi": "chế tạo, lắp ráp"
+ },
+ "facsimile": {
+  "ipa": "fækˈsɪməliː",
+  "p": "n",
+  "vi": "bản sao y hệt, hàng mô phỏng giống thật"
+ },
+ "fallacy": {
+  "ipa": "ˈfæləsiː",
+  "p": "n",
+  "vi": "ngụy biện, sai lầm trong tư duy"
+ },
+ "fascinated": {
+  "ipa": "ˈfæsəˌneɪtəd",
+  "p": "v",
+  "vi": "làm say mê, lôi cuốn (fascinate)"
+ },
+ "fascination": {
+  "ipa": "ˌfæsəˈneɪʃən",
+  "p": "n",
+  "vi": "sự say mê, sức hấp dẫn kỳ lạ"
+ },
+ "fatal": {
+  "ipa": "ˈfeɪtəl",
+  "p": "adj",
+  "vi": "gây tử vong, chí mạng"
+ },
+ "fatty": {
+  "ipa": "ˈfæt̬i",
+  "p": "adj",
+  "vi": "béo (fatty acid: axit béo)"
+ },
+ "feat": {
+  "ipa": "fiːt",
+  "p": "n",
+  "vi": "kỳ tích, thành tựu phi thường"
+ },
+ "filter": {
+  "ipa": "ˈfɪltɚ",
+  "p": "n/v",
+  "vi": "lọc, sàng lọc; bộ lọc"
+ },
+ "filtering": {
+  "ipa": "ˈfɪltərɪŋ",
+  "p": "v",
+  "vi": "việc sàng lọc, lọc bớt (filter)"
+ },
+ "filters": {
+  "ipa": "ˈfɪltərz",
+  "p": "n",
+  "vi": "bộ lọc (filter)"
+ },
+ "finalising": {
+  "ipa": "ˈfaɪnəˌlaɪzɪŋ",
+  "p": "v",
+  "vi": "hoàn tất, chốt lại (finalise, US: finalize)"
+ },
+ "fisheries": {
+  "ipa": "ˈfɪʃəriːz",
+  "p": "n",
+  "vi": "ngành đánh bắt cá, ngư trường (fishery)"
+ },
+ "fishermen": {
+  "ipa": "ˈfɪʃərmɪn",
+  "p": "n",
+  "vi": "ngư dân (số nhiều của fisherman)"
+ },
+ "fivefold": {
+  "ipa": "ˈfaɪvˌfoʊld",
+  "p": "adv",
+  "vi": "gấp năm lần"
+ },
+ "flake": {
+  "ipa": "fleɪk",
+  "p": "v",
+  "vi": "bong tróc thành mảng (flake off)"
+ },
+ "fleet": {
+  "ipa": "fliːt",
+  "p": "n",
+  "vi": "đội xe, đoàn phương tiện"
+ },
+ "fluoride": {
+  "ipa": "ˈflʊˌraɪd",
+  "p": "n",
+  "vi": "chất florua (ngừa sâu răng)"
+ },
+ "forager": {
+  "ipa": "ˈfɔːrɪdʒər",
+  "p": "n",
+  "vi": "sinh vật kiếm ăn, ong thợ tìm mật"
+ },
+ "foragers": {
+  "ipa": "ˈfɔːrɪdʒərz",
+  "p": "n",
+  "vi": "ong thợ kiếm mật, loài kiếm ăn"
+ },
+ "formation": {
+  "ipa": "fɔːrˈmeɪʃən",
+  "p": "n",
+  "vi": "sự hình thành"
+ },
+ "formidable": {
+  "ipa": "ˈfɔːrmədəbəl",
+  "p": "adj",
+  "vi": "đầy thách thức, ghê gớm, khó vượt qua"
+ },
+ "foundational": {
+  "ipa": "faʊnˈdeɪʃənəl",
+  "p": "adj",
+  "vi": "mang tính nền tảng, cơ bản"
+ },
+ "frontier": {
+  "ipa": "frənˈtɪr",
+  "p": "n",
+  "vi": "biên giới, lĩnh vực mới chưa khám phá"
+ },
+ "frothy": {
+  "ipa": "ˈfrɔːθiː",
+  "p": "adj",
+  "vi": "có nhiều bọt, sủi bọt"
+ },
+ "functional": {
+  "ipa": "ˈfʌŋkʃənəl",
+  "p": "adj",
+  "vi": "thuộc chức năng, hoạt động được"
+ },
+ "functionality": {
+  "ipa": "ˌfʌŋkʃənˈælət̬i",
+  "p": "n",
+  "vi": "chức năng hoạt động, tính năng"
+ },
+ "ganglia": {
+  "ipa": "ˈɡæŋɡliːə",
+  "p": "n",
+  "vi": "hạch thần kinh (basal ganglia: hạch nền não)"
+ },
+ "gemstones": {
+  "ipa": "ˈdʒemˌstoʊnz",
+  "p": "n",
+  "vi": "đá quý"
+ },
+ "geographer": {
+  "ipa": "dʒiˈɑːɡrəfɚ",
+  "p": "n",
+  "vi": "nhà địa lý học"
+ },
+ "geometric": {
+  "ipa": "ˌdʒiːəˈmetrɪk",
+  "p": "adj",
+  "vi": "thuộc hình học, có dạng hình học"
+ },
+ "glassware": {
+  "ipa": "ˈɡlæˌswer",
+  "p": "n",
+  "vi": "đồ thủy tinh"
+ },
+ "glazes": {
+  "ipa": "ˈɡleɪzəz",
+  "p": "n",
+  "vi": "lớp men (gốm, sứ)"
+ },
+ "gleaned": {
+  "ipa": "ɡliːnd",
+  "p": "v",
+  "vi": "thu thập, chắt lọc được (glean)"
+ },
+ "globe": {
+  "ipa": "ɡloʊb",
+  "p": "n",
+  "vi": "toàn cầu, địa cầu"
+ },
+ "glorifies": {
+  "ipa": "ˈɡlɔːrəˌfaɪz",
+  "p": "v",
+  "vi": "tôn vinh, ca ngợi quá mức (glorify)"
+ },
+ "goalposts": {
+  "ipa": "ˈɡoʊlˌpoʊsts",
+  "p": "n",
+  "vi": "tiêu chuẩn, mục tiêu (nghĩa bóng)"
+ },
+ "govern": {
+  "ipa": "ˈɡʌvɚn",
+  "p": "v",
+  "vi": "chi phối, điều khiển, quy định"
+ },
+ "governs": {
+  "ipa": "ˈɡʌvərnz",
+  "p": "v",
+  "vi": "chi phối, điều khiển (govern)"
+ },
+ "grant": {
+  "ipa": "ɡrænt",
+  "p": "v",
+  "vi": "chấp thuận, cấp, ban cho"
+ },
+ "granted": {
+  "ipa": "ˈɡrænt̬ɪd",
+  "p": "v",
+  "vi": "đã chấp thuận, đã cấp (grant)"
+ },
+ "grants": {
+  "ipa": "ɡrænts",
+  "p": "n",
+  "vi": "khoản tài trợ, trợ cấp nghiên cứu (grant)"
+ },
+ "grassland": {
+  "ipa": "ˈɡræˌslænd",
+  "p": "n",
+  "vi": "đồng cỏ, thảo nguyên"
+ },
+ "grazing": {
+  "ipa": "ˈɡreɪzɪŋ",
+  "p": "n",
+  "vi": "sự gặm cỏ, chăn thả"
+ },
+ "greenery": {
+  "ipa": "ˈɡriːnəri",
+  "p": "n",
+  "vi": "mảng xanh, cây cối xanh tươi"
+ },
+ "greenwashing": {
+  "ipa": "ˈɡriːnˌwɑːʃɪŋ",
+  "p": "n",
+  "vi": "tẩy xanh (giả vờ thân thiện môi trường để quảng bá)"
+ },
+ "grind": {
+  "ipa": "ɡraɪnd",
+  "p": "v",
+  "vi": "nghiền, xay nhỏ"
+ },
+ "guano": {
+  "ipa": "ˈɡwɑːˌnoʊ",
+  "p": "n",
+  "vi": "phân dơi, phân chim biển"
+ },
+ "habitable": {
+  "ipa": "ˈhæbɪt̬əbəl",
+  "p": "adj",
+  "vi": "có thể sinh sống được"
+ },
+ "hallucinations": {
+  "ipa": "həˌluːsəˈneɪʃənz",
+  "p": "n",
+  "vi": "ảo giác (hallucination)"
+ },
+ "halt": {
+  "ipa": "hɔːlt",
+  "p": "v",
+  "vi": "ngăn chặn, làm dừng lại"
+ },
+ "hand-dyed": {
+  "ipa": "hænd daɪd",
+  "p": "adj",
+  "vi": "nhuộm thủ công, nhuộm tay"
+ },
+ "handmade": {
+  "ipa": "ˈhændˈmeɪd",
+  "p": "adj",
+  "vi": "làm thủ công, làm bằng tay"
+ },
+ "headline-grabbing": {
+  "ipa": "ˈhedlaɪn ˈɡræbɪŋ",
+  "p": "adj",
+  "vi": "giật gân, thu hút sự chú ý truyền thông"
+ },
+ "herbivorous": {
+  "ipa": "hərˈbɪvərəs",
+  "p": "adj",
+  "vi": "ăn thực vật, ăn cỏ"
+ },
+ "heuristic": {
+  "ipa": "hjʊˈrɪstɪk",
+  "p": "n",
+  "vi": "quy tắc kinh nghiệm, lối tư duy tắt"
+ },
+ "higher-stakes": {
+  "ipa": "ˈhaɪər steɪks",
+  "p": "adj",
+  "vi": "có rủi ro cao hơn, hệ trọng hơn"
+ },
+ "hippocampus": {
+  "ipa": "ˌhɪpoʊˈkæmpəs",
+  "p": "n",
+  "vi": "hồi hải mã (vùng não xử lý trí nhớ)"
+ },
+ "holistic": {
+  "ipa": "hoʊlˈɪstɪk",
+  "p": "adj",
+  "vi": "toàn diện, tổng thể"
+ },
+ "homo": {
+  "ipa": "ˈhoʊmoʊ",
+  "p": "n",
+  "vi": "con người (tiếng Latinh, trong homo economicus)"
+ },
+ "hostility": {
+  "ipa": "hɑːˈstɪlət̬i",
+  "p": "n",
+  "vi": "sự thù địch, thái độ chống đối"
+ },
+ "hubs": {
+  "ipa": "hʌbz",
+  "p": "n",
+  "vi": "trung tâm, đầu mối lớn (hub)"
+ },
+ "humanity": {
+  "ipa": "hjuːˈmænət̬i",
+  "p": "n",
+  "vi": "nhân loại, loài người"
+ },
+ "hydrochloric": {
+  "ipa": "ˌhaɪdrəˈklɔːrɪk",
+  "p": "adj",
+  "vi": "(axit) clohydric"
+ },
+ "hydroponic": {
+  "ipa": "ˌhaɪdrəˈpɑːnɪk",
+  "p": "adj",
+  "vi": "thuộc thủy canh (trồng cây trong nước không cần đất)"
+ },
+ "hydroxide": {
+  "ipa": "haɪˈdrɑːksaɪd",
+  "p": "n",
+  "vi": "hiđrôxít"
+ },
+ "idealism": {
+  "ipa": "aɪˈdiːəlɪzəm",
+  "p": "n",
+  "vi": "chủ nghĩa lý tưởng, tinh thần lý tưởng hóa"
+ },
+ "illusion": {
+  "ipa": "ɪˈluːʒən",
+  "p": "n",
+  "vi": "ảo tưởng, sự ngộ nhận"
+ },
+ "imbalance": {
+  "ipa": "ˌɪmˈbæləns",
+  "p": "n",
+  "vi": "sự mất cân bằng, mất cân đối"
+ },
+ "imitations": {
+  "ipa": "ˌɪmɪˈteɪʃənz",
+  "p": "n",
+  "vi": "đồ nhái, bản bắt chước (imitation)"
+ },
+ "immediacy": {
+  "ipa": "ɪˈmiːdiəsi",
+  "p": "n",
+  "vi": "tính cấp bách, tức thì"
+ },
+ "immersion": {
+  "ipa": "ɪˈmɝːʒən",
+  "p": "n",
+  "vi": "sự đắm mình (trong môi trường ngôn ngữ)"
+ },
+ "impairment": {
+  "ipa": "ɪmˈpermənt",
+  "p": "n",
+  "vi": "sự suy giảm (chức năng/nhận thức)"
+ },
+ "imperfections": {
+  "ipa": "ˌɪmpərˈfekʃənz",
+  "p": "n",
+  "vi": "khiếm khuyết, thiếu sót (imperfection)"
+ },
+ "impervious": {
+  "ipa": "ɪmˈpɝːviəs",
+  "p": "adj",
+  "vi": "không thấm nước, không thể xuyên qua"
+ },
+ "implanted": {
+  "ipa": "ɪmˈplæntɪd",
+  "p": "v",
+  "vi": "cấy ghép (implant)"
+ },
+ "impoverishment": {
+  "ipa": "ɪmˈpɑːvrɪʃmənt",
+  "p": "n",
+  "vi": "sự nghèo nàn hóa, sự suy kiệt"
+ },
+ "impractical": {
+  "ipa": "ɪmˈpræktɪkəl",
+  "p": "adj",
+  "vi": "không thực tế, phi thực tiễn"
+ },
+ "impulsiveness": {
+  "ipa": "ɪmˈpʌlsɪvnəs",
+  "p": "n",
+  "vi": "tính bốc đồng, sự thiếu kiềm chế"
+ },
+ "inaccessible": {
+  "ipa": "ˌɪnəkˈsesəbəl",
+  "p": "adj",
+  "vi": "không thể tiếp cận được"
+ },
+ "inaccuracies": {
+  "ipa": "ɪˈnækjərˌæsiːz",
+  "p": "n",
+  "vi": "điểm thiếu chính xác, sai lệch (inaccuracy)"
+ },
+ "inactivity": {
+  "ipa": "ˌɪnækˈtɪvət̬i",
+  "p": "n",
+  "vi": "sự bất động, không hoạt động"
+ },
+ "inappropriate": {
+  "ipa": "ˌɪnəˈproʊpriət",
+  "p": "adj",
+  "vi": "không phù hợp, thiếu thích đáng"
+ },
+ "incinerated": {
+  "ipa": "ɪnˈsɪnərˌeɪtɪd",
+  "p": "v",
+  "vi": "đốt thành tro, thiêu hủy (incinerate)"
+ },
+ "inclined": {
+  "ipa": "ɪnˈklaɪnd",
+  "p": "adj",
+  "vi": "có xu hướng, nghiêng về"
+ },
+ "incomplete": {
+  "ipa": "ˌɪnkəmˈpliːt",
+  "p": "adj",
+  "vi": "không đầy đủ, chưa hoàn chỉnh"
+ },
+ "inconceivable": {
+  "ipa": "ˌɪnkənˈsiːvəbəl",
+  "p": "adj",
+  "vi": "không thể tưởng tượng nổi"
+ },
+ "inconsistent": {
+  "ipa": "ˌɪnkənˈsɪstənt",
+  "p": "adj",
+  "vi": "thiếu nhất quán, không đồng nhất"
+ },
+ "incorrect": {
+  "ipa": "ˌɪnkəˈrekt",
+  "p": "adj",
+  "vi": "không chính xác, sai lệch"
+ },
+ "indigenous": {
+  "ipa": "ɪnˈdɪdʒənəs",
+  "p": "adj",
+  "vi": "bản địa"
+ },
+ "inefficiency": {
+  "ipa": "ˌɪnɪˈfɪʃənsi",
+  "p": "n",
+  "vi": "sự kém hiệu quả, tính phi hiệu quả"
+ },
+ "inefficient": {
+  "ipa": "ˌɪnɪˈfɪʃənt",
+  "p": "adj",
+  "vi": "kém hiệu quả, lãng phí"
+ },
+ "inequitable": {
+  "ipa": "ˌɪnˈekwət̬əbəl",
+  "p": "adj",
+  "vi": "bất công, thiếu công bằng"
+ },
+ "infancy": {
+  "ipa": "ˈɪnfənsi",
+  "p": "n",
+  "vi": "tuổi sơ sinh, giai đoạn ấu thơ"
+ },
+ "influential": {
+  "ipa": "ˌɪnfluˈenʃəl",
+  "p": "adj",
+  "vi": "có sức ảnh hưởng lớn"
+ },
+ "infrared": {
+  "ipa": "ˌɪnfrərˈed",
+  "p": "adj",
+  "vi": "hồng ngoại"
+ },
+ "ingest": {
+  "ipa": "ɪnˈdʒest",
+  "p": "v",
+  "vi": "nuốt vào, hấp thụ qua tiêu hóa"
+ },
+ "ingested": {
+  "ipa": "ɪnˈdʒestəd",
+  "p": "v",
+  "vi": "nuốt vào, hấp thụ qua đường tiêu hóa (ingest)"
+ },
+ "ingestion": {
+  "ipa": "ɪnˈdʒestʃən",
+  "p": "n",
+  "vi": "sự nuốt vào, sự ăn phải"
+ },
+ "inhospitable": {
+  "ipa": "ˌɪnhɑːˈspɪt̬əbəl",
+  "p": "adj",
+  "vi": "khắc nghiệt, khó sinh sống"
+ },
+ "inns": {
+  "ipa": "ɪnz",
+  "p": "n",
+  "vi": "quán trọ, nhà nghỉ ven đường (inn)"
+ },
+ "insecurity": {
+  "ipa": "ˌɪnsəˈkjʊrət̬i",
+  "p": "n",
+  "vi": "tình trạng mất an ninh, bất ổn (lương thực)"
+ },
+ "instinctive": {
+  "ipa": "ɪnˈstɪŋktɪv",
+  "p": "adj",
+  "vi": "theo bản năng, mang tính bản năng"
+ },
+ "institutional": {
+  "ipa": "ˌɪnstəˈtuːʃənəl",
+  "p": "adj",
+  "vi": "thuộc thể chế, thuộc tổ chức"
+ },
+ "instrumental": {
+  "ipa": "ˌɪnstrəˈment̬əl",
+  "p": "adj",
+  "vi": "đóng vai trò then chốt, quan trọng"
+ },
+ "insufficient": {
+  "ipa": "ˌɪnsəˈfɪʃənt",
+  "p": "adj",
+  "vi": "không đủ, thiếu"
+ },
+ "intake": {
+  "ipa": "ˈɪnteɪk",
+  "p": "n",
+  "vi": "đầu hút, cửa nạp; lượng hấp thụ"
+ },
+ "intensified": {
+  "ipa": "ɪnˈtensəˌfaɪd",
+  "p": "v",
+  "vi": "gia tăng mạnh mẽ, trở nên gay gắt (intensify)"
+ },
+ "intensifies": {
+  "ipa": "ɪnˈtensəˌfaɪz",
+  "p": "v",
+  "vi": "gia tăng mạnh, trở nên gay gắt hơn (intensify)"
+ },
+ "intensify": {
+  "ipa": "ɪnˈtensəfaɪ",
+  "p": "v",
+  "vi": "làm gia tăng cường độ, trầm trọng thêm"
+ },
+ "intensifying": {
+  "ipa": "ɪnˈtensəˌfaɪɪŋ",
+  "p": "v",
+  "vi": "làm gia tăng cường độ, gay gắt thêm (intensify)"
+ },
+ "intensity": {
+  "ipa": "ɪnˈtensət̬i",
+  "p": "n",
+  "vi": "cường độ, mức độ mạnh"
+ },
+ "intensive": {
+  "ipa": "ɪnˈtensɪv",
+  "p": "adj",
+  "vi": "chuyên sâu, cường độ cao"
+ },
+ "intercepted": {
+  "ipa": "ˌɪntərˈseptəd",
+  "p": "v",
+  "vi": "bị chặn lại, giữ lại (intercept)"
+ },
+ "interconnected": {
+  "ipa": "ˌɪnt̬ɚkəˈnektɪd",
+  "p": "adj",
+  "vi": "có liên kết chặt chẽ, liên hệ lẫn nhau"
+ },
+ "interior": {
+  "ipa": "ɪnˈtɪriːər",
+  "p": "n",
+  "vi": "nội thất, bên trong"
+ },
+ "intermediaries": {
+  "ipa": "ˌɪntərˈmiːdiːˌeriːz",
+  "p": "n",
+  "vi": "bên trung gian, khâu trung gian (intermediary)"
+ },
+ "intermediate": {
+  "ipa": "ˌɪntərˈmiːdiːɪt",
+  "p": "adj",
+  "vi": "trung gian, xen giữa"
+ },
+ "intermittently": {
+  "ipa": "ˌɪntərˈmɪtəntliː",
+  "p": "adv",
+  "vi": "gián đoạn, từng đợt, không liên tục"
+ },
+ "interplay": {
+  "ipa": "ˈɪntərˌpleɪ",
+  "p": "n",
+  "vi": "sự tương tác qua lại, tác động lẫn nhau"
+ },
+ "interpretation": {
+  "ipa": "ɪnˌtɝːprəˈteɪʃən",
+  "p": "n",
+  "vi": "sự diễn giải, cách hiểu"
+ },
+ "intractable": {
+  "ipa": "ɪnˈtræktəbəl",
+  "p": "adj",
+  "vi": "nan giải, khó giải quyết, khó kiểm soát"
+ },
+ "intriguing": {
+  "ipa": "ɪnˈtriːɡɪŋ",
+  "p": "adj",
+  "vi": "hấp dẫn, gây tò mò, thú vị"
+ },
+ "ion-exchange": {
+  "ipa": "ˈaɪən ɪksˈtʃeɪndʒ",
+  "p": "adj",
+  "vi": "trao đổi ion"
+ },
+ "ions": {
+  "ipa": "ˈaɪənz",
+  "p": "n",
+  "vi": "ion, hạt mang điện (ion)"
+ },
+ "irrationality": {
+  "ipa": "ɪˌræʃəˈnælətiː",
+  "p": "n",
+  "vi": "tính phi lý trí, sự thiếu lý trí"
+ },
+ "irregularities": {
+  "ipa": "ɪreɡjəˈlerətiːz",
+  "p": "n",
+  "vi": "nét không đồng đều, điểm bất quy tắc (irregularity)"
+ },
+ "isolate": {
+  "ipa": "ˈaɪsəleɪt",
+  "p": "v",
+  "vi": "tách riêng, cô lập"
+ },
+ "isolation": {
+  "ipa": "ˌaɪsəlˈeɪʃən",
+  "p": "n",
+  "vi": "sự cô lập, tách biệt xã hội"
+ },
+ "jetlag": {
+  "ipa": "ˈdʒetˌlæɡ",
+  "p": "n",
+  "vi": "sự lệch múi giờ, rối loạn nhịp sinh học"
+ },
+ "justification": {
+  "ipa": "ˌdʒʌstəfəˈkeɪʃən",
+  "p": "n",
+  "vi": "lý do chính đáng, cơ sở biện minh"
+ },
+ "juvenile": {
+  "ipa": "ˈdʒuːvənaɪl",
+  "p": "adj",
+  "vi": "non, chưa trưởng thành"
+ },
+ "keystone": {
+  "ipa": "ˈkiːˌstoʊn",
+  "p": "n",
+  "vi": "yếu tố chủ chốt, loài then chốt (keystone species)"
+ },
+ "lacquerware": {
+  "ipa": "ˈlækərˌwer",
+  "p": "n",
+  "vi": "đồ sơn mài"
+ },
+ "languish": {
+  "ipa": "ˈlæŋɡwɪʃ",
+  "p": "v",
+  "vi": "bị bỏ xó, chìm vào quên lãng"
+ },
+ "leafy": {
+  "ipa": "ˈliːfiː",
+  "p": "adj",
+  "vi": "nhiều lá (leafy vegetables: rau ăn lá)"
+ },
+ "leatherwork": {
+  "ipa": "ˈleðərˌwɜːrk",
+  "p": "n",
+  "vi": "nghề làm đồ da, đồ da thủ công"
+ },
+ "liberalization": {
+  "ipa": "ˌlɪbərələˈzeɪʃən",
+  "p": "n",
+  "vi": "sự tự do hóa (thương mại, kinh tế)"
+ },
+ "lichen": {
+  "ipa": "ˈlaɪkən",
+  "p": "n",
+  "vi": "địa y"
+ },
+ "lichens": {
+  "ipa": "ˈlaɪkənz",
+  "p": "n",
+  "vi": "địa y"
+ },
+ "lifelong": {
+  "ipa": "ˈlaɪflɑːŋ",
+  "p": "adj",
+  "vi": "suốt đời, trọn đời"
+ },
+ "lightweight": {
+  "ipa": "ˈlaɪˈtweɪt",
+  "p": "adj",
+  "vi": "nhẹ, trọng lượng nhẹ"
+ },
+ "likelihood": {
+  "ipa": "ˈlaɪkliːˌhʊd",
+  "p": "n",
+  "vi": "khả năng xảy ra, xác suất"
+ },
+ "limbic": {
+  "ipa": "ˈlɪmbɪk",
+  "p": "adj",
+  "vi": "thuộc hệ viền (vùng não cảm xúc)"
+ },
+ "limestone": {
+  "ipa": "ˈlaɪmˌstoʊn",
+  "p": "n",
+  "vi": "đá vôi"
+ },
+ "limitation": {
+  "ipa": "ˌlɪmɪˈteɪʃən",
+  "p": "n",
+  "vi": "hạn chế, nhược điểm"
+ },
+ "lithium": {
+  "ipa": "ˈlɪθiːəm",
+  "p": "n",
+  "vi": "kim loại lithium (Li)"
+ },
+ "load": {
+  "ipa": "loʊd",
+  "p": "n",
+  "vi": "tải trọng, gánh nặng (nhận thức)"
+ },
+ "loads": {
+  "ipa": "loʊdz",
+  "p": "n",
+  "vi": "tải lượng, mức tải (load)"
+ },
+ "localised": {
+  "ipa": "ˈləʊkəlaɪzd",
+  "p": "adj",
+  "vi": "cục bộ, mang tính địa phương (Mỹ: localized)"
+ },
+ "longitudinal": {
+  "ipa": "ˌlɑːndʒəˈtuːdənəl",
+  "p": "adj",
+  "vi": "theo chiều dọc (nghiên cứu dài hạn theo thời gian)"
+ },
+ "loom": {
+  "ipa": "luːm",
+  "p": "v",
+  "vi": "hiện ra lớn hơn, nổi trội đầy áp lực"
+ },
+ "low-salinity": {
+  "ipa": "loʊ səˈlɪnətiː",
+  "p": "adj",
+  "vi": "độ mặn thấp"
+ },
+ "lowers": {
+  "ipa": "ˈloʊərz",
+  "p": "v",
+  "vi": "làm giảm, hạ thấp (lower)"
+ },
+ "lynx": {
+  "ipa": "lɪŋks",
+  "p": "n",
+  "vi": "linh miêu (mèo rừng)"
+ },
+ "magnesium": {
+  "ipa": "mæɡˈniːziːəm",
+  "p": "n",
+  "vi": "magiê (nguyên tố khoáng Mg)"
+ },
+ "maize": {
+  "ipa": "meɪz",
+  "p": "n",
+  "vi": "ngô, bắp (Anh; Mỹ: corn)"
+ },
+ "makers": {
+  "ipa": "ˈmeɪkərz",
+  "p": "n",
+  "vi": "người làm đồ thủ công, nhà sản xuất (maker)"
+ },
+ "manageable": {
+  "ipa": "ˈmænədʒəbəl",
+  "p": "adj",
+  "vi": "có thể kiểm soát được, quản lý được"
+ },
+ "manifold": {
+  "ipa": "ˈmænəˌfoʊld",
+  "p": "adj",
+  "vi": "đa dạng, nhiều mặt"
+ },
+ "manipulation": {
+  "ipa": "məˌnɪpjəˈleɪʃən",
+  "p": "n",
+  "vi": "sự thao túng, điều khiển"
+ },
+ "maritime": {
+  "ipa": "ˈmerəˌtaɪm",
+  "p": "adj",
+  "vi": "thuộc hàng hải, đường biển"
+ },
+ "materialise": {
+  "ipa": "məˈtɪriəlaɪz",
+  "p": "v",
+  "vi": "trở thành hiện thực, thành hình (Mỹ: materialize)"
+ },
+ "mathematician": {
+  "ipa": "ˌmæθməˈtɪʃən",
+  "p": "n",
+  "vi": "nhà toán học"
+ },
+ "maximisers": {
+  "ipa": "ˈmæksəˌmaɪzərz",
+  "p": "n",
+  "vi": "người tối đa hóa lựa chọn (US: maximizers)"
+ },
+ "meaningless": {
+  "ipa": "ˈmiːnɪŋləs",
+  "p": "adj",
+  "vi": "vô nghĩa, không có ý nghĩa"
+ },
+ "measurable": {
+  "ipa": "ˈmeʒɚəbəl",
+  "p": "adj",
+  "vi": "có thể đo lường được, đáng kể"
+ },
+ "measurably": {
+  "ipa": "ˈmeʒɚəbli",
+  "p": "adv",
+  "vi": "một cách đo đếm được, rõ rệt"
+ },
+ "mechanical": {
+  "ipa": "məˈkænɪkəl",
+  "p": "adj",
+  "vi": "thuộc cơ học, cơ khí"
+ },
+ "mechanised": {
+  "ipa": "ˈmekənaɪzd",
+  "p": "adj",
+  "vi": "cơ giới hóa (Mỹ: mechanized)"
+ },
+ "medial": {
+  "ipa": "ˈmiːdiːəl",
+  "p": "adj",
+  "vi": "thuộc phần giữa, nằm phía trong (giải phẫu)"
+ },
+ "melatonin": {
+  "ipa": "ˌmeləˈtoʊnɪn",
+  "p": "n",
+  "vi": "hormone melatonin điều hòa giấc ngủ"
+ },
+ "merchants": {
+  "ipa": "ˈmɜːrtʃənts",
+  "p": "n",
+  "vi": "thương nhân, nhà buôn (merchant)"
+ },
+ "metacognitive": {
+  "ipa": "ˌmetəˈkɑːɡnətɪv",
+  "p": "adj",
+  "vi": "siêu nhận thức (nhận thức về tư duy)"
+ },
+ "methodological": {
+  "ipa": "ˌmeθədəlˈɑːdʒɪkəl",
+  "p": "adj",
+  "vi": "thuộc phương pháp luận, phương pháp nghiên cứu"
+ },
+ "microbiome": {
+  "ipa": "ˌmaɪkroʊˈbaɪoʊm",
+  "p": "n",
+  "vi": "hệ vi sinh vật"
+ },
+ "microplastic": {
+  "ipa": "ˌmaɪkroʊˈplæstɪk",
+  "p": "n",
+  "vi": "vi nhựa, hạt vi nhựa"
+ },
+ "microplastics": {
+  "ipa": "ˌmaɪkroʊˈplæstɪks",
+  "p": "n",
+  "vi": "vi nhựa (hạt nhựa siêu nhỏ)"
+ },
+ "microscopic": {
+  "ipa": "ˌmaɪkrəˈskɑːpɪk",
+  "p": "adj",
+  "vi": "siêu nhỏ, nhìn qua kính hiển vi"
+ },
+ "million-qubit": {
+  "ipa": "ˈmɪljən ˈkjuːbɪt",
+  "p": "adj",
+  "vi": "quy mô một triệu bit lượng tử"
+ },
+ "mimic": {
+  "ipa": "ˈmɪmɪk",
+  "p": "v",
+  "vi": "bắt chước, mô phỏng theo"
+ },
+ "minimal": {
+  "ipa": "ˈmɪnəməl",
+  "p": "adj",
+  "vi": "tối thiểu"
+ },
+ "mining-adjacent": {
+  "ipa": "ˈmaɪnɪŋ əˈdʒeɪsənt",
+  "p": "adj",
+  "vi": "nằm sát khu vực khai mỏ"
+ },
+ "miracle": {
+  "ipa": "ˈmɪrəkəl",
+  "p": "n",
+  "vi": "phép màu, kỳ diệu (miracle cure: thuốc thần kỳ)"
+ },
+ "misguided": {
+  "ipa": "mɪsˈɡaɪdɪd",
+  "p": "adj",
+  "vi": "sai lầm, lệch lạc"
+ },
+ "misplaced": {
+  "ipa": "mɪˈspleɪst",
+  "p": "adj",
+  "vi": "đặt sai chỗ, không đúng trọng tâm"
+ },
+ "missionaries": {
+  "ipa": "ˈmɪʃəˌneriːz",
+  "p": "n",
+  "vi": "nhà truyền giáo (missionary)"
+ },
+ "moat": {
+  "ipa": "moʊt",
+  "p": "n",
+  "vi": "hào nước bao quanh thành hoặc đền"
+ },
+ "moderate": {
+  "ipa": "ˈmɑːdɚət",
+  "p": "adj",
+  "vi": "vừa phải, ở mức trung bình"
+ },
+ "moderately": {
+  "ipa": "ˈmɑːdɚətli",
+  "p": "adv",
+  "vi": "ở mức độ vừa phải, điều độ"
+ },
+ "modernity": {
+  "ipa": "mɑːˈdɝːnət̬i",
+  "p": "n",
+  "vi": "tính hiện đại, thời hiện đại"
+ },
+ "modifications": {
+  "ipa": "ˌmɑːdəfəˈkeɪʃənz",
+  "p": "n",
+  "vi": "sự điều chỉnh, thay đổi nhỏ (modification)"
+ },
+ "molecular": {
+  "ipa": "məˈlekjələr",
+  "p": "adj",
+  "vi": "thuộc phân tử"
+ },
+ "mollusc": {
+  "ipa": "ˈmɑːləsk",
+  "p": "n",
+  "vi": "động vật thân mềm (ốc, sò, mực...)"
+ },
+ "molluscs": {
+  "ipa": "ˈmɑːləsks",
+  "p": "n",
+  "vi": "động vật thân mềm (US: mollusks)"
+ },
+ "monoculture": {
+  "ipa": "ˈmɑːnoʊˌkʌltʃər",
+  "p": "n",
+  "vi": "độc canh (chỉ trồng một loại cây)"
+ },
+ "morphine": {
+  "ipa": "ˈmɔːrfiːn",
+  "p": "n",
+  "vi": "moóc-phin (thuốc giảm đau mạnh)"
+ },
+ "mortality": {
+  "ipa": "mɔːrˈtælət̬i",
+  "p": "n",
+  "vi": "tỷ lệ tử vong, sự tử vong"
+ },
+ "motorised": {
+  "ipa": "ˈmoʊtərˌaɪzd",
+  "p": "adj",
+  "vi": "gắn động cơ, cơ giới hóa (Mỹ: motorized)"
+ },
+ "mythical": {
+  "ipa": "ˈmɪθɪkəl",
+  "p": "adj",
+  "vi": "huyền thoại, không có thật"
+ },
+ "naloxone": {
+  "ipa": "nəˈlɑːksoʊn",
+  "p": "n",
+  "vi": "thuốc naloxone (ức chế thụ thể opioid)"
+ },
+ "naturalist": {
+  "ipa": "ˈnætʃərələst",
+  "p": "n",
+  "vi": "nhà tự nhiên học"
+ },
+ "navigational": {
+  "ipa": "ˌnævəˈɡeɪʃənəl",
+  "p": "adj",
+  "vi": "thuộc hàng hải, thuộc định hướng đi biển"
+ },
+ "navigators": {
+  "ipa": "ˈnævəˌɡeɪtərz",
+  "p": "n",
+  "vi": "nhà hàng hải, hoa tiêu (navigator)"
+ },
+ "necessity": {
+  "ipa": "nəˈsesət̬i",
+  "p": "n",
+  "vi": "sự cần thiết, nhu cầu thiết yếu"
+ },
+ "nectar": {
+  "ipa": "ˈnektər",
+  "p": "n",
+  "vi": "mật hoa"
+ },
+ "neocortex": {
+  "ipa": "ˌniːoʊˈkɔːrteks",
+  "p": "n",
+  "vi": "vỏ não mới (lưu trữ trí nhớ dài hạn)"
+ },
+ "neonicotinoid": {
+  "ipa": "ˌniːoʊˈnɪkətəˌnɔɪd",
+  "p": "adj",
+  "vi": "thuộc nhóm thuốc trừ sâu neonicotinoid"
+ },
+ "neonicotinoids": {
+  "ipa": "ˌniːoʊˈnɪkətəˌnɔɪdz",
+  "p": "n",
+  "vi": "thuốc trừ sâu nhóm neonicotinoid"
+ },
+ "nephrons": {
+  "ipa": "ˈnefrɑːnz",
+  "p": "n",
+  "vi": "đơn vị lọc thận (nephron)"
+ },
+ "neural": {
+  "ipa": "ˈnʊrəl",
+  "p": "adj",
+  "vi": "thuộc thần kinh, hệ thần kinh"
+ },
+ "neurochemical": {
+  "ipa": "ˌnʊroʊˈkemɪkəl",
+  "p": "adj",
+  "vi": "thuộc hóa thần kinh"
+ },
+ "neuroimaging": {
+  "ipa": "ˌnʊroʊˈɪmɪdʒɪŋ",
+  "p": "n",
+  "vi": "chẩn đoán hình ảnh thần kinh, chụp ảnh não"
+ },
+ "neurological": {
+  "ipa": "ˌnʊrəˈlɑːdʒɪkəl",
+  "p": "adj",
+  "vi": "thuộc thần kinh"
+ },
+ "neurologist": {
+  "ipa": "nʊˈrɑːlədʒəst",
+  "p": "n",
+  "vi": "bác sĩ thần kinh học, nhà thần kinh học"
+ },
+ "neuroscience": {
+  "ipa": "ˈnjʊroʊˌsaɪəns",
+  "p": "n",
+  "vi": "khoa học thần kinh"
+ },
+ "neuroscientific": {
+  "ipa": "ˌnʊroʊˌsaɪənˈtɪfɪk",
+  "p": "adj",
+  "vi": "thuộc khoa học thần kinh"
+ },
+ "neuroscientist": {
+  "ipa": "ˈnjʊroʊˌsaɪəntɪst",
+  "p": "n",
+  "vi": "nhà khoa học thần kinh"
+ },
+ "neuroscientists": {
+  "ipa": "ˌnʊroʊˈsaɪəntɪsts",
+  "p": "n",
+  "vi": "các nhà khoa học thần kinh"
+ },
+ "neurotoxic": {
+  "ipa": "ˌnʊroʊˈtɑːksɪk",
+  "p": "adj",
+  "vi": "độc hại cho hệ thần kinh"
+ },
+ "neutralise": {
+  "ipa": "ˈnuːtrəlaɪz",
+  "p": "v",
+  "vi": "trung hòa, vô hiệu hóa (Mỹ: neutralize)"
+ },
+ "niche": {
+  "ipa": "nɪtʃ",
+  "p": "n",
+  "vi": "thị trường ngách, phân khúc hẹp"
+ },
+ "niches": {
+  "ipa": "ˈnɪtʃɪz",
+  "p": "n",
+  "vi": "thị trường ngách, phân khúc hẹp (niche)"
+ },
+ "nineteenth": {
+  "ipa": "ˈnaɪnˈtiːnθ",
+  "p": "adj",
+  "vi": "thứ mười chín"
+ },
+ "non-verbal": {
+  "ipa": "ˌnɑːnˈvɝːbəl",
+  "p": "adj",
+  "vi": "phi ngôn ngữ"
+ },
+ "none": {
+  "ipa": "nʌn",
+  "p": "pron",
+  "vi": "không cái nào, không lĩnh vực nào"
+ },
+ "norm": {
+  "ipa": "nɔːrm",
+  "p": "n",
+  "vi": "chuẩn mực, điều phổ biến thường thấy"
+ },
+ "norms": {
+  "ipa": "nɔːrmz",
+  "p": "n",
+  "vi": "chuẩn mực, quy tắc xã hội (norm)"
+ },
+ "northeastern": {
+  "ipa": "ˌnɔːrˈθiːstərn",
+  "p": "adj",
+  "vi": "thuộc vùng đông bắc"
+ },
+ "nudge": {
+  "ipa": "nʌdʒ",
+  "p": "n",
+  "vi": "cú hích tâm lý, sự thúc đẩy nhẹ"
+ },
+ "nudge-driven": {
+  "ipa": "nʌdʒ ˈdrɪvən",
+  "p": "adj",
+  "vi": "được thúc đẩy bằng cú hích tâm lý"
+ },
+ "nudges": {
+  "ipa": "ˈnʌdʒɪz",
+  "p": "n",
+  "vi": "cú huých hành vi, tác động nhẹ"
+ },
+ "nudging": {
+  "ipa": "ˈnʌdʒɪŋ",
+  "p": "n",
+  "vi": "việc tạo cú hích định hướng hành vi (nudge)"
+ },
+ "nutrient": {
+  "ipa": "ˈnuːtriənt",
+  "p": "n",
+  "vi": "chất dinh dưỡng"
+ },
+ "nutrients": {
+  "ipa": "ˈnuːtriːənts",
+  "p": "n",
+  "vi": "chất dinh dưỡng (nutrient)"
+ },
+ "nutritional": {
+  "ipa": "nuːˈtrɪʃənəl",
+  "p": "adj",
+  "vi": "thuộc dinh dưỡng"
+ },
+ "objection": {
+  "ipa": "əbˈdʒekʃən",
+  "p": "n",
+  "vi": "sự phản đối, ý kiến bác bỏ"
+ },
+ "objections": {
+  "ipa": "əbˈdʒekʃənz",
+  "p": "n",
+  "vi": "những ý kiến phản đối (objection)"
+ },
+ "occurrences": {
+  "ipa": "əˈkɜːrənsɪz",
+  "p": "n",
+  "vi": "sự việc, hiện tượng xảy ra (occurrence)"
+ },
+ "oceanographic": {
+  "ipa": "ˌoʊʃənəˈɡræfɪk",
+  "p": "adj",
+  "vi": "thuộc hải dương học"
+ },
+ "oceanography": {
+  "ipa": "ˌoʊʃəˈnɑːɡrəfiː",
+  "p": "n",
+  "vi": "hải dương học"
+ },
+ "omega": {
+  "ipa": "oʊˈmeɡə",
+  "p": "n",
+  "vi": "omega (chữ cái Hy Lạp; axit béo omega-3)"
+ },
+ "onward": {
+  "ipa": "ˈɑːnwɚd",
+  "p": "adv",
+  "vi": "trở đi, về sau"
+ },
+ "opioid": {
+  "ipa": "ˈoʊpiɔɪd",
+  "p": "n",
+  "vi": "chất giảm đau dạng thuốc phiện"
+ },
+ "opioids": {
+  "ipa": "ˈoʊpiɔɪdz",
+  "p": "n",
+  "vi": "các chất giảm đau dạng thuốc phiện (opioid)"
+ },
+ "optimal": {
+  "ipa": "ˈɑːptəməl",
+  "p": "adj",
+  "vi": "tối ưu, tốt nhất"
+ },
+ "ore": {
+  "ipa": "ɔːr",
+  "p": "n",
+  "vi": "quặng"
+ },
+ "oscillations": {
+  "ipa": "ˌɑːsəˈleɪʃənz",
+  "p": "n",
+  "vi": "dao động, sóng dao động (oscillation)"
+ },
+ "osmosis": {
+  "ipa": "ˌɔːzˈmoʊsɪs",
+  "p": "n",
+  "vi": "sự thẩm thấu (reverse osmosis: thẩm thấu ngược)"
+ },
+ "outgassing": {
+  "ipa": "ˈaʊtˌɡæsɪŋ",
+  "p": "n",
+  "vi": "sự thoát khí (từ đại dương, vật liệu)"
+ },
+ "outlook": {
+  "ipa": "ˈaʊtlʊk",
+  "p": "n",
+  "vi": "triển vọng, góc nhìn tương lai"
+ },
+ "outright": {
+  "ipa": "ˈaʊˈtraɪt",
+  "p": "adj",
+  "vi": "hoàn toàn, triệt để"
+ },
+ "overestimation": {
+  "ipa": "ˌoʊvərˌestəˈmeɪʃən",
+  "p": "n",
+  "vi": "sự đánh giá quá cao, ước tính vượt mức"
+ },
+ "overgrazed": {
+  "ipa": "ˌoʊvərˈɡreɪzd",
+  "p": "v",
+  "vi": "ăn cỏ quá mức, cạn kiệt thảm cỏ (overgraze)"
+ },
+ "overland": {
+  "ipa": "ˈoʊvərˌlænd",
+  "p": "adj",
+  "vi": "đường bộ, trên đất liền"
+ },
+ "overload": {
+  "ipa": "ˌoʊvɚˈloʊd",
+  "p": "n",
+  "vi": "tình trạng quá tải"
+ },
+ "oversimplification": {
+  "ipa": "ˌoʊvɚˌsɪmpləfəˈkeɪʃən",
+  "p": "n",
+  "vi": "sự đơn giản hóa quá mức"
+ },
+ "oversleeping": {
+  "ipa": "ˌoʊvərˈsliːpɪŋ",
+  "p": "n",
+  "vi": "việc ngủ quá nhiều"
+ },
+ "overwhelm": {
+  "ipa": "ˌoʊvɚˈwelm",
+  "p": "v",
+  "vi": "làm quá tải, áp đảo, choáng ngợp"
+ },
+ "overwhelms": {
+  "ipa": "ˌoʊvərˈwelmz",
+  "p": "v",
+  "vi": "làm quá tải, làm choáng ngợp (overwhelm)"
+ },
+ "oxide": {
+  "ipa": "ˈɑːkˌsaɪd",
+  "p": "n",
+  "vi": "oxit (hợp chất hóa học với oxy)"
+ },
+ "paddies": {
+  "ipa": "ˈpædiːz",
+  "p": "n",
+  "vi": "ruộng lúa nước (paddy)"
+ },
+ "pain-relieving": {
+  "ipa": "peɪn rɪˈliːvɪŋ",
+  "p": "adj",
+  "vi": "giảm đau"
+ },
+ "palliative": {
+  "ipa": "ˈpæliːətɪv",
+  "p": "adj",
+  "vi": "giảm nhẹ tạm thời, không trị tận gốc"
+ },
+ "panacea": {
+  "ipa": "ˌpænəˈsiːə",
+  "p": "n",
+  "vi": "thuốc chữa bách bệnh, giải pháp vạn năng"
+ },
+ "paradoxical": {
+  "ipa": "ˌperəˈdɑːksɪkəl",
+  "p": "adj",
+  "vi": "nghịch lý, có vẻ mâu thuẫn"
+ },
+ "paradoxically": {
+  "ipa": "ˌperəˈdɑːksəkliː",
+  "p": "adv",
+  "vi": "một cách nghịch lý, trớ trêu thay"
+ },
+ "paralysing": {
+  "ipa": "ˈperəˌlaɪzɪŋ",
+  "p": "adj",
+  "vi": "gây tê liệt, làm đình trệ (US: paralyzing)"
+ },
+ "paralysis": {
+  "ipa": "pərˈæləsəs",
+  "p": "n",
+  "vi": "sự tê liệt, bế tắc (không ra được quyết định)"
+ },
+ "participation": {
+  "ipa": "pɑːrˌtɪsəˈpeɪʃən",
+  "p": "n",
+  "vi": "sự tham gia"
+ },
+ "particulate": {
+  "ipa": "pərˈtɪkjələt",
+  "p": "adj",
+  "vi": "dạng hạt mịn (particulate matter: bụi mịn)"
+ },
+ "paste": {
+  "ipa": "peɪst",
+  "p": "n",
+  "vi": "hỗn hợp sệt, bột nhão"
+ },
+ "pastoral": {
+  "ipa": "ˈpæstərəl",
+  "p": "adj",
+  "vi": "thuộc chăn thả gia súc, mục đồng"
+ },
+ "patches": {
+  "ipa": "ˈpætʃəz",
+  "p": "n",
+  "vi": "mảng, vùng, đám lớn (patch)"
+ },
+ "paternalism": {
+  "ipa": "pəˈtɜːrnəˌlɪzəm",
+  "p": "n",
+  "vi": "chủ nghĩa gia trưởng, áp đặt bề trên"
+ },
+ "paternalistic": {
+  "ipa": "pəˌtɜːrnəˈlɪstɪk",
+  "p": "adj",
+  "vi": "mang tính gia trưởng, áp đặt bề trên"
+ },
+ "pathway": {
+  "ipa": "ˈpæθweɪ",
+  "p": "n",
+  "vi": "con đường, hướng đi, lộ trình"
+ },
+ "pathways": {
+  "ipa": "ˈpæˌθweɪz",
+  "p": "n",
+  "vi": "đường dẫn truyền (thần kinh), lộ trình (pathway)"
+ },
+ "patrons": {
+  "ipa": "ˈpeɪtrənz",
+  "p": "n",
+  "vi": "khách hàng bảo trợ, khách hàng giàu có (patron)"
+ },
+ "penetrate": {
+  "ipa": "ˈpenəˌtreɪt",
+  "p": "v",
+  "vi": "xuyên qua, đâm xuyên vào"
+ },
+ "penetrates": {
+  "ipa": "ˈpenəˌtreɪts",
+  "p": "v",
+  "vi": "xuyên qua, thâm nhập vào (penetrate)"
+ },
+ "peri-urban": {
+  "ipa": "ˌperiˈɜːrbən",
+  "p": "adj",
+  "vi": "ven đô, vùng giáp ranh đô thị"
+ },
+ "periodic": {
+  "ipa": "ˌpɪriˈɑːdɪk",
+  "p": "adj",
+  "vi": "định kỳ, theo chu kỳ"
+ },
+ "permeate": {
+  "ipa": "ˈpɜːrmiːˌeɪt",
+  "p": "n",
+  "vi": "nước thấm qua màng lọc, dịch lọc"
+ },
+ "permissible": {
+  "ipa": "pərˈmɪsəbəl",
+  "p": "adj",
+  "vi": "được phép, có thể chấp nhận được"
+ },
+ "perspiration": {
+  "ipa": "ˌpɜːrspərˈeɪʃən",
+  "p": "n",
+  "vi": "sự đổ mồ hôi, mồ hôi"
+ },
+ "pest": {
+  "ipa": "pest",
+  "p": "n",
+  "vi": "sâu bệnh, sinh vật gây hại"
+ },
+ "pests": {
+  "ipa": "pests",
+  "p": "n",
+  "vi": "sâu bệnh, sinh vật gây hại (pest)"
+ },
+ "pharmacological": {
+  "ipa": "ˌfɑːrməkəˈlɑːdʒɪkəl",
+  "p": "adj",
+  "vi": "thuộc dược lý, thuộc dược học"
+ },
+ "phenological": {
+  "ipa": "ˌfiːnəˈlɑːdʒɪkəl",
+  "p": "adj",
+  "vi": "thuộc vật hậu học (chu kỳ theo mùa)"
+ },
+ "philosophers": {
+  "ipa": "fəˈlɑːsəfərz",
+  "p": "n",
+  "vi": "nhà triết học, triết gia (philosopher)"
+ },
+ "philosophical": {
+  "ipa": "ˌfɪləˈsɑːfɪkəl",
+  "p": "adj",
+  "vi": "thuộc triết học, mang tính triết lý"
+ },
+ "photon": {
+  "ipa": "ˈfoʊˌtɑːn",
+  "p": "n",
+  "vi": "hạt photon, lượng tử ánh sáng"
+ },
+ "physicist": {
+  "ipa": "ˈfɪzɪsɪst",
+  "p": "n",
+  "vi": "nhà vật lý học"
+ },
+ "physiological": {
+  "ipa": "ˌfɪziːəˈlɑːdʒɪkəl",
+  "p": "adj",
+  "vi": "thuộc sinh lý, thể chất"
+ },
+ "pigments": {
+  "ipa": "ˈpɪɡmənts",
+  "p": "n",
+  "vi": "sắc tố, chất màu (pigment)"
+ },
+ "pinnacle": {
+  "ipa": "ˈpɪnəkəl",
+  "p": "n",
+  "vi": "đỉnh cao, tột đỉnh"
+ },
+ "pipe": {
+  "ipa": "paɪp",
+  "p": "n",
+  "vi": "đường ống, ống dẫn"
+ },
+ "pipes": {
+  "ipa": "paɪps",
+  "p": "n",
+  "vi": "đường ống dẫn (pipe)"
+ },
+ "pod": {
+  "ipa": "pɑːd",
+  "p": "n",
+  "vi": "quả có vỏ (như quả ca cao, đậu)"
+ },
+ "pods": {
+  "ipa": "pɑːdz",
+  "p": "n",
+  "vi": "các quả có vỏ (pod)"
+ },
+ "policymakers": {
+  "ipa": "ˈpɑːləsiːˌmeɪkərz",
+  "p": "n",
+  "vi": "nhà hoạch định chính sách (policymaker)"
+ },
+ "pollinator": {
+  "ipa": "ˈpɑːləˌneɪtər",
+  "p": "n",
+  "vi": "loài thụ phấn, sinh vật thụ phấn"
+ },
+ "pollinators": {
+  "ipa": "ˈpɑːləˌneɪtərz",
+  "p": "n",
+  "vi": "các loài thụ phấn, sinh vật thụ phấn"
+ },
+ "polyps": {
+  "ipa": "ˈpɑːlɪps",
+  "p": "n",
+  "vi": "polyp san hô (sinh vật tạo rạn san hô)"
+ },
+ "popularising": {
+  "ipa": "ˈpɑːpjələrˌaɪzɪŋ",
+  "p": "v",
+  "vi": "phổ biến rộng rãi (US: popularizing)"
+ },
+ "post-traumatic": {
+  "ipa": "poʊst trɔːˈmætɪk",
+  "p": "adj",
+  "vi": "sau sang chấn, hậu chấn thương"
+ },
+ "postnatal": {
+  "ipa": "ˈpoʊstˈneɪtəl",
+  "p": "adj",
+  "vi": "sau sinh"
+ },
+ "postponement": {
+  "ipa": "poʊstˈpoʊnmənt",
+  "p": "n",
+  "vi": "sự trì hoãn, sự hoãn lại"
+ },
+ "potency": {
+  "ipa": "ˈpoʊt̬əntsi",
+  "p": "n",
+  "vi": "hiệu lực, sức mạnh tác động"
+ },
+ "potters": {
+  "ipa": "ˈpɑːtərz",
+  "p": "n",
+  "vi": "thợ làm gốm (potter)"
+ },
+ "powdered": {
+  "ipa": "ˈpaʊdərd",
+  "p": "adj",
+  "vi": "dạng bột, nghiền thành bột"
+ },
+ "ppm": {
+  "ipa": "ˈpiːˈpiːˈem",
+  "p": "n",
+  "vi": "phần triệu (đơn vị nồng độ)"
+ },
+ "practitioners": {
+  "ipa": "prækˈtɪʃənərz",
+  "p": "n",
+  "vi": "người hành nghề, chuyên gia y tế (practitioner)"
+ },
+ "precautionary": {
+  "ipa": "prɪˈkɔːʃəneriː",
+  "p": "adj",
+  "vi": "phòng ngừa, thận trọng đề phòng"
+ },
+ "precipitous": {
+  "ipa": "priːˈsɪpət̬əs",
+  "p": "adj",
+  "vi": "đột ngột và nghiêm trọng, lao dốc"
+ },
+ "precision": {
+  "ipa": "prəˈsɪʒən",
+  "p": "n",
+  "vi": "độ chính xác"
+ },
+ "predation": {
+  "ipa": "prəˈdeɪʃən",
+  "p": "n",
+  "vi": "sự săn mồi, thú dữ tấn công vật nuôi"
+ },
+ "predecessors": {
+  "ipa": "ˈpredəˌsesərz",
+  "p": "n",
+  "vi": "thế hệ tiền nhiệm, sản phẩm đi trước (predecessor)"
+ },
+ "predictable": {
+  "ipa": "prɪˈdɪktəbəl",
+  "p": "adj",
+  "vi": "có thể dự đoán được"
+ },
+ "predominates": {
+  "ipa": "prɪˈdɑːməˌneɪts",
+  "p": "v",
+  "vi": "chiếm ưu thế (predominate)"
+ },
+ "preferential": {
+  "ipa": "ˌprefərˈenʃəl",
+  "p": "adj",
+  "vi": "ưu đãi, được ưu tiên"
+ },
+ "preferentially": {
+  "ipa": "ˌprefərˈentʃəliː",
+  "p": "adv",
+  "vi": "ưu tiên hơn, mang tính thiên vị"
+ },
+ "prefrontal": {
+  "ipa": "priːˈfrʌntəl",
+  "p": "adj",
+  "vi": "trước trán (vỏ não trước trán)"
+ },
+ "preponderance": {
+  "ipa": "priːˈpɑːndrəns",
+  "p": "n",
+  "vi": "sự áp đảo, phần lớn (bằng chứng)"
+ },
+ "preservationists": {
+  "ipa": "ˌprezərˈveɪʃənɪsts",
+  "p": "n",
+  "vi": "những nhà bảo tồn (di sản, kiến trúc)"
+ },
+ "pressurised": {
+  "ipa": "ˈpreʃərˌaɪzd",
+  "p": "v",
+  "vi": "nén áp suất cao (pressurise; Mỹ: pressurized)"
+ },
+ "prevailing": {
+  "ipa": "prɪˈveɪlɪŋ",
+  "p": "adj",
+  "vi": "phổ biến, thịnh hành, chiếm ưu thế"
+ },
+ "preventive": {
+  "ipa": "prɪˈvent̬ɪv",
+  "p": "adj",
+  "vi": "mang tính phòng ngừa, dự phòng"
+ },
+ "primitive": {
+  "ipa": "ˈprɪmətɪv",
+  "p": "adj",
+  "vi": "nguyên thủy, sơ khai, lạc hậu"
+ },
+ "pristine": {
+  "ipa": "ˈprɪstiːn",
+  "p": "adj",
+  "vi": "nguyên sơ, tinh khôi, chưa bị ô nhiễm"
+ },
+ "probability": {
+  "ipa": "ˌprɑːbəˈbɪlətiː",
+  "p": "n",
+  "vi": "xác suất"
+ },
+ "procedural": {
+  "ipa": "prəˈsiːdʒɚəl",
+  "p": "adj",
+  "vi": "thuộc quy trình, kỹ năng vận động (trí nhớ)"
+ },
+ "procrastinating": {
+  "ipa": "prəˈkræstəˌneɪtɪŋ",
+  "p": "v",
+  "vi": "trì hoãn, chần chừ (procrastinate)"
+ },
+ "professionalism": {
+  "ipa": "prəˈfeʃənəlɪzəm",
+  "p": "n",
+  "vi": "tính chuyên nghiệp"
+ },
+ "profitability": {
+  "ipa": "ˌprɑːfɪt̬əˈbɪlət̬i",
+  "p": "n",
+  "vi": "khả năng sinh lời"
+ },
+ "profitable": {
+  "ipa": "ˈprɑːfɪt̬əbəl",
+  "p": "adj",
+  "vi": "sinh lời, có lợi nhuận"
+ },
+ "progressively": {
+  "ipa": "prəˈɡresɪvli",
+  "p": "adv",
+  "vi": "dần dần, ngày càng tăng"
+ },
+ "prohibitively": {
+  "ipa": "proʊˈhɪbət̬ɪvli",
+  "p": "adv",
+  "vi": "(đắt đỏ/cao) đến mức không kham nổi"
+ },
+ "proliferation": {
+  "ipa": "prəˌlɪfəˈreɪʃən",
+  "p": "n",
+  "vi": "sự gia tăng nhanh chóng, phổ biến tràn lan"
+ },
+ "prosthetic": {
+  "ipa": "prɑːsˈθetɪk",
+  "p": "adj",
+  "vi": "(bộ phận) giả, chỉnh hình (prosthetic limb: chân tay giả)"
+ },
+ "prosthetics": {
+  "ipa": "prɑːsˈθetɪks",
+  "p": "n",
+  "vi": "chân tay giả / ngành chỉnh hình"
+ },
+ "protocols": {
+  "ipa": "ˈproʊtəˌkɔːlz",
+  "p": "n",
+  "vi": "quy trình chuẩn, phác đồ (protocol)"
+ },
+ "province": {
+  "ipa": "ˈprɑːvəns",
+  "p": "n",
+  "vi": "tỉnh"
+ },
+ "provocative": {
+  "ipa": "prəˈvɑːkət̬ɪv",
+  "p": "adj",
+  "vi": "gây tranh cãi, kích thích suy nghĩ"
+ },
+ "proximity": {
+  "ipa": "prɑːkˈsɪmətiː",
+  "p": "n",
+  "vi": "sự gần kề, khoảng cách gần"
+ },
+ "psychosocial": {
+  "ipa": "ˌsaɪkoʊˈsoʊʃəl",
+  "p": "adj",
+  "vi": "tâm lý xã hội"
+ },
+ "pteropod": {
+  "ipa": "ˈterəˌpɑːd",
+  "p": "n",
+  "vi": "ốc biển chân cánh (bướm biển)"
+ },
+ "purified": {
+  "ipa": "ˈpjʊrəˌfaɪd",
+  "p": "adj",
+  "vi": "đã được tinh lọc, làm tinh khiết (purify)"
+ },
+ "purity": {
+  "ipa": "ˈpjʊrət̬i",
+  "p": "n",
+  "vi": "sự thuần khiết, tinh khiết"
+ },
+ "pursuit": {
+  "ipa": "pɚˈsuːt",
+  "p": "n",
+  "vi": "sự theo đuổi, tìm kiếm"
+ },
+ "pursuits": {
+  "ipa": "pərˈsuːts",
+  "p": "n",
+  "vi": "hoạt động theo đuổi, sở thích (pursuit)"
+ },
+ "putative": {
+  "ipa": "ˈpjuːtətɪv",
+  "p": "adj",
+  "vi": "được cho là, được giả định là"
+ },
+ "quadruple": {
+  "ipa": "kwɑːˈdruːpəl",
+  "p": "v",
+  "vi": "tăng gấp bốn lần"
+ },
+ "qubit": {
+  "ipa": "ˈkjuːbɪt",
+  "p": "n",
+  "vi": "bit lượng tử (đơn vị thông tin lượng tử)"
+ },
+ "qubits": {
+  "ipa": "ˈkjuːbɪts",
+  "p": "n",
+  "vi": "bit lượng tử (số nhiều của qubit)"
+ },
+ "quintillion": {
+  "ipa": "kwɪnˈtɪljən",
+  "p": "n",
+  "vi": "một tỷ tỷ (10 mũ 18)"
+ },
+ "radiology": {
+  "ipa": "ˌreɪdiːˈɑːlədʒiː",
+  "p": "n",
+  "vi": "khoa X-quang, chẩn đoán hình ảnh"
+ },
+ "radius": {
+  "ipa": "ˈreɪdiːəs",
+  "p": "n",
+  "vi": "bán kính"
+ },
+ "rainwater": {
+  "ipa": "ˈreɪnˌwɔːtər",
+  "p": "n",
+  "vi": "nước mưa"
+ },
+ "randomised": {
+  "ipa": "ˈrændəˌmaɪzd",
+  "p": "adj",
+  "vi": "ngẫu nhiên hóa (Mỹ: randomized)"
+ },
+ "reactivation": {
+  "ipa": "ˌriːæktəˈveɪʃən",
+  "p": "n",
+  "vi": "sự tái kích hoạt"
+ },
+ "reanalysis": {
+  "ipa": "ˌriːəˈnæləsɪs",
+  "p": "n",
+  "vi": "sự phân tích lại, nghiên cứu tái phân tích"
+ },
+ "reassert": {
+  "ipa": "ˌriːəˈsɜːrt",
+  "p": "v",
+  "vi": "tái khẳng định, khôi phục lại vai trò"
+ },
+ "reassessment": {
+  "ipa": "ˌriːəˈsesmənt",
+  "p": "n",
+  "vi": "sự đánh giá lại"
+ },
+ "recall": {
+  "ipa": "ˈriːkɑːl",
+  "p": "v",
+  "vi": "nhớ lại, gợi nhớ"
+ },
+ "recalled": {
+  "ipa": "rɪˈkɔːld",
+  "p": "v",
+  "vi": "được nhớ lại, gợi nhớ (recall)"
+ },
+ "receptors": {
+  "ipa": "rəˈseptərz",
+  "p": "n",
+  "vi": "thụ thể sinh học (receptor)"
+ },
+ "rechargeable": {
+  "ipa": "riːˈtʃɑːrdʒəbəl",
+  "p": "adj",
+  "vi": "có thể sạc lại"
+ },
+ "recirculated": {
+  "ipa": "riːˈsɜːrkjəˌleɪtɪd",
+  "p": "v",
+  "vi": "tái tuần hoàn, luân chuyển lại (recirculate)"
+ },
+ "reclaimed": {
+  "ipa": "riːˈkleɪmd",
+  "p": "adj",
+  "vi": "được khai hoang, cải tạo (từ biển/đất hoang)"
+ },
+ "reclaiming": {
+  "ipa": "riːˈkleɪmɪŋ",
+  "p": "v",
+  "vi": "giành lại, lấy lại không gian (reclaim)"
+ },
+ "recolonise": {
+  "ipa": "riːˈkɑːləˌnaɪz",
+  "p": "v",
+  "vi": "tái cư trú, quay lại sinh sống (US: recolonize)"
+ },
+ "recolonised": {
+  "ipa": "riːˈkɑːləˌnaɪzd",
+  "p": "v",
+  "vi": "tái cư trú, quay lại sinh sống (US: recolonized)"
+ },
+ "reconsider": {
+  "ipa": "ˌriːkənˈsɪdər",
+  "p": "v",
+  "vi": "xem xét lại, cân nhắc lại"
+ },
+ "recreate": {
+  "ipa": "ˌriːkriˈeɪt",
+  "p": "v",
+  "vi": "tái tạo, tái hiện lại"
+ },
+ "recreating": {
+  "ipa": "ˈrekriːˌeɪtɪŋ",
+  "p": "v",
+  "vi": "tái tạo, tái hiện lại (recreate)"
+ },
+ "recurring": {
+  "ipa": "rɪˈkɜːrɪŋ",
+  "p": "adj",
+  "vi": "tái diễn, lặp đi lặp lại"
+ },
+ "redesign": {
+  "ipa": "ˌriːdɪˈzaɪn",
+  "p": "v",
+  "vi": "thiết kế lại"
+ },
+ "redistribution": {
+  "ipa": "ˌriːdɪstrəˈbjuːʃən",
+  "p": "n",
+  "vi": "sự phân phối lại, sự tái phân bổ"
+ },
+ "referred": {
+  "ipa": "rəˈfɜːrd",
+  "p": "v",
+  "vi": "được gọi là, được nhắc đến (refer)"
+ },
+ "refers": {
+  "ipa": "rəˈfɜːrz",
+  "p": "v",
+  "vi": "đề cập đến, chỉ (refer)"
+ },
+ "reflective": {
+  "ipa": "rɪˈflektɪv",
+  "p": "adj",
+  "vi": "có tính phản xạ (ánh sáng/nhiệt)"
+ },
+ "refraction": {
+  "ipa": "rɪˈfrækʃən",
+  "p": "n",
+  "vi": "sự khúc xạ (ánh sáng, sóng)"
+ },
+ "refrigeration": {
+  "ipa": "rɪˌfrɪdʒərˈeɪʃən",
+  "p": "n",
+  "vi": "hệ thống làm lạnh, sự làm lạnh"
+ },
+ "regenerate": {
+  "ipa": "rɪˈdʒenəreɪt",
+  "p": "v",
+  "vi": "tái sinh, phục hồi phát triển lại"
+ },
+ "regenerative": {
+  "ipa": "rɪˈdʒenərət̬ɪv",
+  "p": "adj",
+  "vi": "tái sinh"
+ },
+ "regression": {
+  "ipa": "rəˈɡreʃən",
+  "p": "n",
+  "vi": "sự hồi quy (thống kê), sự thoái lui"
+ },
+ "regulators": {
+  "ipa": "ˈreɡjəˌleɪtərz",
+  "p": "n",
+  "vi": "cơ quan quản lý, nhà quản lý (regulator)"
+ },
+ "reimagined": {
+  "ipa": "ˌriːɪˈmædʒɪnd",
+  "p": "v",
+  "vi": "tái định hình, hình dung lại (reimagine)"
+ },
+ "reinforcement": {
+  "ipa": "ˌriːɪnˈfɔːrsmənt",
+  "p": "n",
+  "vi": "sự gia cố, củng cố (kết cấu)"
+ },
+ "reintroduced": {
+  "ipa": "riːɪntrəˈduːst",
+  "p": "v",
+  "vi": "tái thả về tự nhiên, đưa trở lại (reintroduce)"
+ },
+ "reintroducing": {
+  "ipa": "riːɪntrəˈduːsɪŋ",
+  "p": "v",
+  "vi": "tái du nhập về tự nhiên (reintroduce)"
+ },
+ "reintroduction": {
+  "ipa": "riːɪntrəˈdʌkʃən",
+  "p": "n",
+  "vi": "sự tái du nhập loài về tự nhiên"
+ },
+ "reliability": {
+  "ipa": "rɪˌlaɪəˈbɪlət̬i",
+  "p": "n",
+  "vi": "độ tin cậy"
+ },
+ "reliance": {
+  "ipa": "rɪˈlaɪəns",
+  "p": "n",
+  "vi": "sự phụ thuộc, dựa dẫm"
+ },
+ "reliant": {
+  "ipa": "rɪˈlɑɪənt",
+  "p": "adj",
+  "vi": "phụ thuộc vào, dựa dẫm vào"
+ },
+ "remediated": {
+  "ipa": "rɪˈmiːdiˌeɪtɪd",
+  "p": "v",
+  "vi": "khắc phục, xử lý dứt điểm (remediate)"
+ },
+ "remediation": {
+  "ipa": "rɪˌmiːdiːˈeɪʃən",
+  "p": "n",
+  "vi": "sự khắc phục, biện pháp xử lý hậu quả"
+ },
+ "removal": {
+  "ipa": "rɪˈmuːvəl",
+  "p": "n",
+  "vi": "sự loại bỏ, biến mất"
+ },
+ "rendered": {
+  "ipa": "ˈrendərd",
+  "p": "v",
+  "vi": "khiến cho, làm cho trở nên (render)"
+ },
+ "rendering": {
+  "ipa": "ˈrendərɪŋ",
+  "p": "v",
+  "vi": "khiến cho, làm cho trở nên (render)"
+ },
+ "renewed": {
+  "ipa": "rɪˈnuːd",
+  "p": "adj",
+  "vi": "được khơi lại, hồi sinh, mới mẻ"
+ },
+ "repeatedly": {
+  "ipa": "rɪˈpiːt̬ɪdli",
+  "p": "adv",
+  "vi": "liên tục, lặp đi lặp lại"
+ },
+ "repetitive": {
+  "ipa": "rɪˈpet̬ət̬ɪv",
+  "p": "adj",
+  "vi": "lặp đi lặp lại, nhàm chán"
+ },
+ "replay": {
+  "ipa": "riːˈpleɪ",
+  "p": "n/v",
+  "vi": "sự tái hiện; phát lại (ký ức)"
+ },
+ "replays": {
+  "ipa": "riːˈpleɪz",
+  "p": "v",
+  "vi": "phát lại (replay)"
+ },
+ "replicable": {
+  "ipa": "ˈreplɪkəbəl",
+  "p": "adj",
+  "vi": "có thể nhân rộng, có thể lặp lại"
+ },
+ "replication": {
+  "ipa": "ˌrepləˈkeɪʃən",
+  "p": "n",
+  "vi": "sự tái lập, nghiên cứu lặp lại để kiểm chứng"
+ },
+ "representation": {
+  "ipa": "ˌreprɪzenˈteɪʃən",
+  "p": "n",
+  "vi": "sự đại diện (pháp lý), luật sư đại diện"
+ },
+ "resemblance": {
+  "ipa": "rɪˈzembləns",
+  "p": "n",
+  "vi": "sự giống nhau, nét tương đồng"
+ },
+ "reservoirs": {
+  "ipa": "ˈrezərvˌwɑːrz",
+  "p": "n",
+  "vi": "bể chứa, hồ chứa nước (reservoir)"
+ },
+ "residential": {
+  "ipa": "ˌrezəˈdenʃəl",
+  "p": "adj",
+  "vi": "thuộc khu dân cư, để ở"
+ },
+ "resilience": {
+  "ipa": "rɪˈzɪljəns",
+  "p": "n",
+  "vi": "khả năng phục hồi, sức chống chịu"
+ },
+ "resin": {
+  "ipa": "ˈrezən",
+  "p": "n",
+  "vi": "nhựa tổng hợp / nhựa cây (resin)"
+ },
+ "resonance": {
+  "ipa": "ˈrezənəns",
+  "p": "n",
+  "vi": "sự cộng hưởng (từ trường)"
+ },
+ "respiration": {
+  "ipa": "ˌrespəˈreɪʃən",
+  "p": "n",
+  "vi": "sự hô hấp"
+ },
+ "restorative": {
+  "ipa": "rɪˈstɔːrət̬ɪv",
+  "p": "adj",
+  "vi": "có tính phục hồi, hồi phục sức khỏe"
+ },
+ "retaliation": {
+  "ipa": "rɪˌtæliˈeɪʃən",
+  "p": "n",
+  "vi": "sự trả đũa, trù dập"
+ },
+ "rethinking": {
+  "ipa": "riːˈθɪŋkɪŋ",
+  "p": "n",
+  "vi": "sự tư duy lại, xem xét lại"
+ },
+ "retina": {
+  "ipa": "ˈretənə",
+  "p": "n",
+  "vi": "võng mạc (mắt)"
+ },
+ "retrieve": {
+  "ipa": "rɪˈtriːv",
+  "p": "v",
+  "vi": "thu hồi, vớt lại, lấy lại"
+ },
+ "revert": {
+  "ipa": "rɪˈvɜːrt",
+  "p": "v",
+  "vi": "quay trở lại (thói quen/trạng thái cũ)"
+ },
+ "revitalisation": {
+  "ipa": "riːˌvaɪtələˈzeɪʃən",
+  "p": "n",
+  "vi": "sự hồi sinh, sự tái thiết phát triển (Mỹ: revitalization)"
+ },
+ "revival": {
+  "ipa": "rɪˈvaɪvəl",
+  "p": "n",
+  "vi": "sự hồi sinh, phục hưng"
+ },
+ "revive": {
+  "ipa": "rɪˈvaɪv",
+  "p": "v",
+  "vi": "hồi sinh, khôi phục lại"
+ },
+ "rewilded": {
+  "ipa": "riːˈwaɪldɪd",
+  "p": "adj",
+  "vi": "được tái hoang dã hóa"
+ },
+ "rewilding": {
+  "ipa": "riːˈwaɪldɪŋ",
+  "p": "n",
+  "vi": "tái hoang dã hóa (phục hồi tự nhiên)"
+ },
+ "rhinovirus": {
+  "ipa": "ˌraɪnoʊˈvaɪrəs",
+  "p": "n",
+  "vi": "vi-rút gây cảm lạnh thông thường"
+ },
+ "rhizosphere": {
+  "ipa": "ˈraɪzoʊˌsfɪr",
+  "p": "n",
+  "vi": "vùng đất quanh rễ cây"
+ },
+ "rigged": {
+  "ipa": "rɪɡd",
+  "p": "v",
+  "vi": "gian lận, sắp đặt trước (rig)"
+ },
+ "rippled": {
+  "ipa": "ˈrɪpəld",
+  "p": "v",
+  "vi": "lan tỏa, tạo hiệu ứng gợn sóng (ripple)"
+ },
+ "ripples": {
+  "ipa": "ˈrɪpəlz",
+  "p": "n",
+  "vi": "gợn sóng, sóng dao động nhỏ (ripple)"
+ },
+ "riverbank": {
+  "ipa": "ˈrɪvərˌbæŋk",
+  "p": "n",
+  "vi": "bờ sông"
+ },
+ "riverbanks": {
+  "ipa": "ˈrɪvərˌbæŋks",
+  "p": "n",
+  "vi": "các bờ sông (số nhiều của riverbank)"
+ },
+ "riverside": {
+  "ipa": "ˈrɪvərˌsaɪd",
+  "p": "adj",
+  "vi": "ven sông, bờ sông"
+ },
+ "roadmaps": {
+  "ipa": "ˈroʊdmæps",
+  "p": "n",
+  "vi": "lộ trình phát triển, kế hoạch dài hạn (roadmap)"
+ },
+ "roadside": {
+  "ipa": "ˈroʊdsaɪd",
+  "p": "adj",
+  "vi": "ven đường, bên đường"
+ },
+ "roam": {
+  "ipa": "roʊm",
+  "p": "v",
+  "vi": "đi lang thang, di chuyển tự do"
+ },
+ "robotic": {
+  "ipa": "roʊˈbɑːt̬ɪk",
+  "p": "adj",
+  "vi": "bằng robot, tự động hóa"
+ },
+ "robustness": {
+  "ipa": "roʊˈbʌstnəs",
+  "p": "n",
+  "vi": "tính vững chắc, độ tin cậy"
+ },
+ "rough-hewn": {
+  "ipa": "rʌf hjuːn",
+  "p": "adj",
+  "vi": "đẽo gọt thô mộc, chưa mài nhẵn"
+ },
+ "runoff": {
+  "ipa": "ˈrʌˌnɔːf",
+  "p": "n",
+  "vi": "dòng nước chảy tràn (mang chất thải nông nghiệp)"
+ },
+ "salient": {
+  "ipa": "ˈseɪliːənt",
+  "p": "adj",
+  "vi": "nổi bật, rõ rệt, dễ nhận thấy"
+ },
+ "saline": {
+  "ipa": "səˈliːn",
+  "p": "adj",
+  "vi": "chứa muối, nước muối sinh lý"
+ },
+ "sandstone": {
+  "ipa": "ˈsændˌstoʊn",
+  "p": "n",
+  "vi": "đá sa thạch"
+ },
+ "sanitary": {
+  "ipa": "ˈsænəteri",
+  "p": "adj",
+  "vi": "thuộc vệ sinh (môi trường/y tế)"
+ },
+ "satisficers": {
+  "ipa": "ˈsætəsˌfaɪsərz",
+  "p": "n",
+  "vi": "người chọn phương án đủ tốt"
+ },
+ "scanning": {
+  "ipa": "ˈskænɪŋ",
+  "p": "n",
+  "vi": "kỹ thuật quét, sự quét (laser)"
+ },
+ "scans": {
+  "ipa": "skænz",
+  "p": "n",
+  "vi": "bản quét (scan)"
+ },
+ "scarcity": {
+  "ipa": "ˈskersət̬i",
+  "p": "n",
+  "vi": "sự khan hiếm"
+ },
+ "scepticism": {
+  "ipa": "ˈskeptɪsɪzəm",
+  "p": "n",
+  "vi": "sự hoài nghi (Anh; Mỹ: skepticism)"
+ },
+ "sceptics": {
+  "ipa": "ˈskeptɪks",
+  "p": "n",
+  "vi": "những người hoài nghi (US: skeptics)"
+ },
+ "scriptures": {
+  "ipa": "ˈskrɪptʃərz",
+  "p": "n",
+  "vi": "kinh điển, kinh sách tôn giáo (scripture)"
+ },
+ "scrubland": {
+  "ipa": "ˈskrʌbˌlænd",
+  "p": "n",
+  "vi": "vùng đất cây bụi"
+ },
+ "seamlessly": {
+  "ipa": "ˈsiːmləsliː",
+  "p": "adv",
+  "vi": "trơn tru, liền mạch, không gặp trở ngại"
+ },
+ "seawater": {
+  "ipa": "ˈsiːˌwɑːtər",
+  "p": "n",
+  "vi": "nước biển"
+ },
+ "segregated": {
+  "ipa": "ˈseɡrəˌɡeɪtɪd",
+  "p": "adj",
+  "vi": "tách biệt, phân làn riêng"
+ },
+ "selective": {
+  "ipa": "səˈlekt̬ɪv",
+  "p": "adj",
+  "vi": "có tính chọn lọc"
+ },
+ "selectively": {
+  "ipa": "səˈlekt̬ɪvli",
+  "p": "adv",
+  "vi": "một cách có chọn lọc"
+ },
+ "semi-permeable": {
+  "ipa": "ˈsemiː ˈpɜːrmiːəbəl",
+  "p": "adj",
+  "vi": "bán thấm (chỉ cho một số chất qua)"
+ },
+ "sequential": {
+  "ipa": "sɪˈkwenʃəl",
+  "p": "adj",
+  "vi": "tuần tự, theo trình tự liên tiếp"
+ },
+ "sequestering": {
+  "ipa": "sɪˈkwestərɪŋ",
+  "p": "v",
+  "vi": "cô lập, lưu giữ carbon (sequester)"
+ },
+ "serotonin": {
+  "ipa": "sərəˈtoʊnɪn",
+  "p": "n",
+  "vi": "chất dẫn truyền thần kinh serotonin"
+ },
+ "severity": {
+  "ipa": "səˈverət̬i",
+  "p": "n",
+  "vi": "mức độ nghiêm trọng"
+ },
+ "sharpness": {
+  "ipa": "ˈʃɑːrpnəs",
+  "p": "n",
+  "vi": "sự sắc bén, sự minh mẫn"
+ },
+ "shellfish": {
+  "ipa": "ˈʃelˌfɪʃ",
+  "p": "n",
+  "vi": "động vật có vỏ (tôm, cua, sò, ốc)"
+ },
+ "shortcut": {
+  "ipa": "ˈʃɔːrtˌkʌt",
+  "p": "n",
+  "vi": "đường tắt, lối tắt (tư duy)"
+ },
+ "shortcuts": {
+  "ipa": "ˈʃɔːrtˌkʌts",
+  "p": "n",
+  "vi": "lối tắt tư duy, đường tắt (shortcut)"
+ },
+ "shortening": {
+  "ipa": "ˈʃɔːrtənɪŋ",
+  "p": "v",
+  "vi": "rút ngắn (shorten)"
+ },
+ "sidestep": {
+  "ipa": "ˈsaɪdˌstep",
+  "p": "v",
+  "vi": "né tránh, tránh né (vấn đề, phản đối)"
+ },
+ "signifies": {
+  "ipa": "ˈsɪɡnəˌfaɪz",
+  "p": "v",
+  "vi": "biểu thị, có nghĩa là (signify)"
+ },
+ "sleep-deprived": {
+  "ipa": "sliːp dɪˈpraɪvd",
+  "p": "adj",
+  "vi": "thiếu ngủ"
+ },
+ "smallholder": {
+  "ipa": "ˈsmɔːlˌhoʊldər",
+  "p": "n",
+  "vi": "tiểu nông, nông hộ quy mô nhỏ"
+ },
+ "smallpox": {
+  "ipa": "ˈsmɔːlˌpɑːks",
+  "p": "n",
+  "vi": "bệnh đậu mùa"
+ },
+ "snap": {
+  "ipa": "snæp",
+  "p": "adj",
+  "vi": "chớp nhoáng, vội vàng (phán đoán)"
+ },
+ "sociologist": {
+  "ipa": "ˌsoʊsiːˈɑːlədʒɪst",
+  "p": "n",
+  "vi": "nhà xã hội học"
+ },
+ "sodium": {
+  "ipa": "ˈsoʊdiəm",
+  "p": "n",
+  "vi": "natri (Na)"
+ },
+ "soilless": {
+  "ipa": "ˈsɔɪlləs",
+  "p": "adj",
+  "vi": "không dùng đất (canh tác không đất)"
+ },
+ "somatic": {
+  "ipa": "soʊˈmætɪk",
+  "p": "adj",
+  "vi": "thuộc cơ thể, thuộc thể chất"
+ },
+ "songbirds": {
+  "ipa": "ˈsɔːŋˌbɜːrdz",
+  "p": "n",
+  "vi": "chim biết hót"
+ },
+ "sophistication": {
+  "ipa": "səˌfɪstəˈkeɪʃən",
+  "p": "n",
+  "vi": "mức độ tinh vi, trình độ phức tạp cao"
+ },
+ "sorbents": {
+  "ipa": "ˈsɔːrbənts",
+  "p": "n",
+  "vi": "chất hấp phụ"
+ },
+ "specificity": {
+  "ipa": "ˌspesəˈfɪsət̬i",
+  "p": "n",
+  "vi": "tính cụ thể, độ chi tiết rõ ràng"
+ },
+ "spindles": {
+  "ipa": "ˈspɪndəlz",
+  "p": "n",
+  "vi": "thoi giấc ngủ (sóng não khi ngủ sâu)"
+ },
+ "spodumene": {
+  "ipa": "ˈspɑːdʒəˌmiːn",
+  "p": "n",
+  "vi": "quặng spodumene (khoáng vật chứa lithium)"
+ },
+ "stabilised": {
+  "ipa": "ˈsteɪbəˌlaɪzd",
+  "p": "v",
+  "vi": "làm ổn định, giữ vững (stabilise; Mỹ: stabilized)"
+ },
+ "stabilising": {
+  "ipa": "ˈsteɪbəˌlaɪzɪŋ",
+  "p": "v",
+  "vi": "làm ổn định, giữ chặt (stabilise; Mỹ: stabilizing)"
+ },
+ "staggering": {
+  "ipa": "ˈstæɡərɪŋ",
+  "p": "adj",
+  "vi": "gây choáng váng, đáng kinh ngạc"
+ },
+ "standardised": {
+  "ipa": "ˈstændərˌdɑɪzd",
+  "p": "adj",
+  "vi": "được chuẩn hóa (Mỹ: standardized)"
+ },
+ "standpipe": {
+  "ipa": "ˈstændˌpaɪp",
+  "p": "n",
+  "vi": "vòi nước công cộng, trụ cấp nước"
+ },
+ "staple": {
+  "ipa": "ˈsteɪpəl",
+  "p": "adj",
+  "vi": "chủ yếu, thiết yếu (lương thực)"
+ },
+ "starch": {
+  "ipa": "stɑːrtʃ",
+  "p": "n",
+  "vi": "tinh bột"
+ },
+ "starvation": {
+  "ipa": "stɑːrˈveɪʃən",
+  "p": "n",
+  "vi": "sự chết đói, tình trạng đói lả"
+ },
+ "stench": {
+  "ipa": "stentʃ",
+  "p": "n",
+  "vi": "mùi hôi thối nồng nặc"
+ },
+ "stimulation": {
+  "ipa": "ˌstɪmjəˈleɪʃən",
+  "p": "n",
+  "vi": "sự kích thích (thần kinh/não bộ)"
+ },
+ "stonework": {
+  "ipa": "ˈstoʊnˌwɜːrk",
+  "p": "n",
+  "vi": "công trình bằng đá, cấu trúc đá xây"
+ },
+ "stormwater": {
+  "ipa": "ˈstɔːrmˌwɔːtər",
+  "p": "n",
+  "vi": "nước mưa chảy tràn (do mưa bão)"
+ },
+ "stranded": {
+  "ipa": "ˈstrændəd",
+  "p": "adj",
+  "vi": "bị mắc cạn, bị bỏ kẹt lại"
+ },
+ "stray": {
+  "ipa": "streɪ",
+  "p": "adj",
+  "vi": "lạc, rò rỉ, nhiễu ngoài ý muốn"
+ },
+ "striatum": {
+  "ipa": "straɪˈeɪtəm",
+  "p": "n",
+  "vi": "thể vân (vùng não xử lý phần thưởng)"
+ },
+ "strips": {
+  "ipa": "strɪps",
+  "p": "n",
+  "vi": "dải, mảnh dài hẹp (strip)"
+ },
+ "structural": {
+  "ipa": "ˈstrʌktʃɚəl",
+  "p": "adj",
+  "vi": "thuộc cấu trúc, mang tính hệ thống"
+ },
+ "suboptimal": {
+  "ipa": "ˌsʌbˈɑːptəməl",
+  "p": "adj",
+  "vi": "dưới mức tối ưu, chưa tối ưu"
+ },
+ "subsidence": {
+  "ipa": "səbˈsaɪdəns",
+  "p": "n",
+  "vi": "sự sụt lún (đất, nền móng)"
+ },
+ "successive": {
+  "ipa": "səkˈsesɪv",
+  "p": "adj",
+  "vi": "nối tiếp, liên tiếp"
+ },
+ "sugarcane": {
+  "ipa": "ˈʃʊɡərˌkeɪn",
+  "p": "n",
+  "vi": "cây mía"
+ },
+ "suite": {
+  "ipa": "swiːt",
+  "p": "n",
+  "vi": "tập hợp, chuỗi, bộ (chức năng)"
+ },
+ "superblocks": {
+  "ipa": "ˈsuːpərˌblɑːks",
+  "p": "n",
+  "vi": "siêu ô phố (khu hạn chế xe cơ giới)"
+ },
+ "supercomputer": {
+  "ipa": "ˌsuːpərkəmˈpjuːtər",
+  "p": "n",
+  "vi": "siêu máy tính"
+ },
+ "superposition": {
+  "ipa": "ˌsuːpərpəˈzɪʃən",
+  "p": "n",
+  "vi": "trạng thái chồng chập (lượng tử)"
+ },
+ "supplementary": {
+  "ipa": "ˌsʌpləˈment̬ɚi",
+  "p": "adj",
+  "vi": "bổ sung, phụ thêm"
+ },
+ "supplementation": {
+  "ipa": "ˌsʌpləmenˈteɪʃən",
+  "p": "n",
+  "vi": "việc bổ sung dưỡng chất"
+ },
+ "supplements": {
+  "ipa": "ˈsʌpləmənts",
+  "p": "n",
+  "vi": "thực phẩm bổ sung, chất bổ sung (supplement)"
+ },
+ "supportive": {
+  "ipa": "səˈpɔːrt̬ɪv",
+  "p": "adj",
+  "vi": "mang tính hỗ trợ, thuận lợi"
+ },
+ "susceptibility": {
+  "ipa": "səˌseptəˈbɪləi",
+  "p": "n",
+  "vi": "tính dễ bị tổn thương/dễ mắc bệnh"
+ },
+ "swirling": {
+  "ipa": "ˈswɜːrlɪŋ",
+  "p": "adj",
+  "vi": "xoáy tròn, cuộn xoáy (swirl)"
+ },
+ "symbiotic": {
+  "ipa": "ˌsɪmbiːˈɑːtɪk",
+  "p": "adj",
+  "vi": "cộng sinh"
+ },
+ "symbolise": {
+  "ipa": "ˈsɪmbəlaɪz",
+  "p": "v",
+  "vi": "tượng trưng cho (Mỹ: symbolize)"
+ },
+ "synchronisation": {
+  "ipa": "ˌsɪŋkrənəˈzeɪʃən",
+  "p": "n",
+  "vi": "sự đồng bộ hóa, nhịp đồng điệu (Mỹ: synchronization)"
+ },
+ "tarmac": {
+  "ipa": "ˈtɑːrˌmæk",
+  "p": "n",
+  "vi": "nhựa đường, mặt đường rải nhựa"
+ },
+ "task-initiation": {
+  "ipa": "tæsk ɪˌnɪʃiˈeɪʃən",
+  "p": "n",
+  "vi": "sự bắt đầu công việc"
+ },
+ "teaspoon": {
+  "ipa": "ˈtiːˌspuːn",
+  "p": "n",
+  "vi": "thìa cà phê"
+ },
+ "temptation": {
+  "ipa": "temˈteɪʃən",
+  "p": "n",
+  "vi": "sự cám dỗ, xu hướng dễ bị cuốn theo"
+ },
+ "tenable": {
+  "ipa": "ˈtenəbəl",
+  "p": "adj",
+  "vi": "có thể bảo vệ được, có cơ sở vững"
+ },
+ "tenements": {
+  "ipa": "ˈtenəmənts",
+  "p": "n",
+  "vi": "nhà tập thể chật chội, khu nhà trọ"
+ },
+ "tenfold": {
+  "ipa": "ˈtenˌfoʊld",
+  "p": "adj",
+  "vi": "gấp mười lần"
+ },
+ "therapeutic": {
+  "ipa": "ˌθerəˈpjuːt̬ɪk",
+  "p": "adj",
+  "vi": "mang tính trị liệu, điều trị"
+ },
+ "threefold": {
+  "ipa": "ˈθriːˌfoʊld",
+  "p": "adj",
+  "vi": "gấp ba lần"
+ },
+ "tillage": {
+  "ipa": "ˈtɪlɪdʒ",
+  "p": "n",
+  "vi": "việc cày xới đất"
+ },
+ "timeframe": {
+  "ipa": "ˈtaɪmˌfreɪm",
+  "p": "n",
+  "vi": "khung thời gian, khoảng thời gian dự kiến"
+ },
+ "timeline": {
+  "ipa": "ˈtaɪmlaɪn",
+  "p": "n",
+  "vi": "mốc thời gian, lộ trình"
+ },
+ "timelines": {
+  "ipa": "ˈtaɪmlaɪnz",
+  "p": "n",
+  "vi": "tiến độ, mốc thời gian (timeline)"
+ },
+ "tiredness": {
+  "ipa": "ˈtaɪrdnəs",
+  "p": "n",
+  "vi": "sự mệt mỏi"
+ },
+ "topsoil": {
+  "ipa": "ˈtɑːpˌsɔɪl",
+  "p": "n",
+  "vi": "tầng đất mặt"
+ },
+ "toxins": {
+  "ipa": "ˈtɑːksənz",
+  "p": "n",
+  "vi": "độc tố, chất độc (toxin)"
+ },
+ "tracts": {
+  "ipa": "trækts",
+  "p": "n",
+  "vi": "vùng đất rộng lớn, dải đất (tract)"
+ },
+ "tradeable": {
+  "ipa": "ˈtreɪdəbəl",
+  "p": "adj",
+  "vi": "có thể mua bán, trao đổi (US: tradable)"
+ },
+ "trafficked": {
+  "ipa": "ˈtræfɪkt",
+  "p": "adj",
+  "vi": "có xe cộ qua lại (heavily trafficked: đông xe cộ)"
+ },
+ "trajectories": {
+  "ipa": "trəˈdʒektəriz",
+  "p": "n",
+  "vi": "quỹ đạo, lộ trình phát triển (trajectory)"
+ },
+ "trajectory": {
+  "ipa": "trəˈdʒektəriː",
+  "p": "n",
+  "vi": "quỹ đạo, hướng phát triển"
+ },
+ "transcranial": {
+  "ipa": "trænsˈkreɪniəl",
+  "p": "adj",
+  "vi": "xuyên sọ (kích thích não không xâm lấn)"
+ },
+ "transformative": {
+  "ipa": "trænsˈfɔːrmət̬ɪv",
+  "p": "adj",
+  "vi": "mang tính chuyển đổi mạnh mẽ"
+ },
+ "transmission": {
+  "ipa": "trænˈsmɪʃən",
+  "p": "n",
+  "vi": "sự truyền đạt, truyền tải"
+ },
+ "transpiration": {
+  "ipa": "ˌtrænspəˈreɪʃən",
+  "p": "n",
+  "vi": "sự thoát hơi nước ở thực vật"
+ },
+ "traverse": {
+  "ipa": "ˈtrævərs",
+  "p": "v",
+  "vi": "đi qua, băng qua"
+ },
+ "traversed": {
+  "ipa": "ˈtrævərst",
+  "p": "v",
+  "vi": "vượt qua, băng qua (traverse)"
+ },
+ "trenches": {
+  "ipa": "ˈtrentʃɪz",
+  "p": "n",
+  "vi": "rãnh đại dương, hào sâu (trench)"
+ },
+ "trickery": {
+  "ipa": "ˈtrɪkəriː",
+  "p": "n",
+  "vi": "trò đánh lừa, thủ thuật đánh lừa"
+ },
+ "trimester": {
+  "ipa": "traɪˈmestər",
+  "p": "n",
+  "vi": "tam cá nguyệt, giai đoạn ba tháng thai kỳ"
+ },
+ "triumph": {
+  "ipa": "ˈtraɪəmf",
+  "p": "n",
+  "vi": "thành tựu lớn, thắng lợi vang dội"
+ },
+ "tuberculosis": {
+  "ipa": "təˌbɜːrkjəˈloʊsɪs",
+  "p": "n",
+  "vi": "bệnh lao"
+ },
+ "tumour": {
+  "ipa": "ˈtuːmər",
+  "p": "n",
+  "vi": "khối u (US: tumor)"
+ },
+ "turtleneck": {
+  "ipa": "ˈtɜːrtəlˌnek",
+  "p": "n",
+  "vi": "áo cổ lọ"
+ },
+ "typhus": {
+  "ipa": "ˈtaɪfəs",
+  "p": "n",
+  "vi": "bệnh sốt phát ban"
+ },
+ "unambiguous": {
+  "ipa": "ˌʌnæmˈbɪɡjuəs",
+  "p": "adj",
+  "vi": "rõ ràng, minh bạch, không mơ hồ"
+ },
+ "unbearable": {
+  "ipa": "ənˈberəbəl",
+  "p": "adj",
+  "vi": "không thể chịu đựng nổi"
+ },
+ "uncertainty": {
+  "ipa": "ʌnˈsɝːtənti",
+  "p": "n",
+  "vi": "sự không chắc chắn, bất định"
+ },
+ "unconfirmed": {
+  "ipa": "ˌʌnkənˈfɝːmd",
+  "p": "adj",
+  "vi": "chưa được xác nhận"
+ },
+ "unconscious": {
+  "ipa": "ˌʌnˈkɑːnʃəs",
+  "p": "adj",
+  "vi": "vô thức, ngủ say, bất tỉnh"
+ },
+ "unconsciousness": {
+  "ipa": "ˌʌnˈkɑːnʃəsnɪs",
+  "p": "n",
+  "vi": "trạng thái vô thức"
+ },
+ "uncontested": {
+  "ipa": "ˌʌnkənˈtestɪd",
+  "p": "adj",
+  "vi": "không bị tranh cãi, được thừa nhận"
+ },
+ "underway": {
+  "ipa": "ˌʌndərˈweɪ",
+  "p": "adj",
+  "vi": "đang được tiến hành, đang diễn ra"
+ },
+ "undisputed": {
+  "ipa": "ˌʌndɪˈspjuːtɪd",
+  "p": "adj",
+  "vi": "không thể tranh cãi, được công nhận rộng rãi"
+ },
+ "undisturbed": {
+  "ipa": "ˌʌndɪˈstɜːrbd",
+  "p": "adj",
+  "vi": "nguyên vẹn, không bị con người xáo trộn"
+ },
+ "unequal": {
+  "ipa": "ʌnˈiːkwəl",
+  "p": "adj",
+  "vi": "không đồng đều, bất bình đẳng"
+ },
+ "unequivocal": {
+  "ipa": "ˌʌnɪˈkwɪvəkəl",
+  "p": "adj",
+  "vi": "rõ ràng, dứt khoát, không thể nghi ngờ"
+ },
+ "uneven": {
+  "ipa": "ʌnˈiːvən",
+  "p": "adj",
+  "vi": "không đồng đều"
+ },
+ "uninhabitable": {
+  "ipa": "ˌʌnɪnˈhæbət̬əbəl",
+  "p": "adj",
+  "vi": "không thể sinh sống được"
+ },
+ "universalised": {
+  "ipa": "ˌjuːnəˈvɜːrsəˌlaɪzd",
+  "p": "v",
+  "vi": "phổ quát hóa, áp dụng chung (US: universalized)"
+ },
+ "unknowingly": {
+  "ipa": "ənˈnoʊɪŋliː",
+  "p": "adv",
+  "vi": "vô tình, không hề hay biết"
+ },
+ "unpleasant": {
+  "ipa": "ʌnˈplezənt",
+  "p": "adj",
+  "vi": "khó chịu, không dễ chịu"
+ },
+ "unpublished": {
+  "ipa": "ʌnˈpʌblɪʃt",
+  "p": "adj",
+  "vi": "chưa được công bố, chưa xuất bản"
+ },
+ "unregulated": {
+  "ipa": "ənˈreɡjəˌleɪtɪd",
+  "p": "adj",
+  "vi": "không bị kiểm soát, không được quản lý"
+ },
+ "unresolved": {
+  "ipa": "ˌʌnrɪˈzɑːlvd",
+  "p": "adj",
+  "vi": "chưa được giải quyết, còn bỏ ngỏ"
+ },
+ "unsanitary": {
+  "ipa": "ənˈsænəˌteriː",
+  "p": "adj",
+  "vi": "mất vệ sinh, không đảm bảo vệ sinh"
+ },
+ "unstable": {
+  "ipa": "ʌnˈsteɪbəl",
+  "p": "adj",
+  "vi": "không ổn định, mất ổn định"
+ },
+ "unsustainable": {
+  "ipa": "ˌʌnsəˈsteɪnəbəl",
+  "p": "adj",
+  "vi": "không bền vững, không thể duy trì lâu dài"
+ },
+ "unused": {
+  "ipa": "ənˈjuːzd",
+  "p": "adj",
+  "vi": "chưa được sử dụng, bỏ trống"
+ },
+ "unviable": {
+  "ipa": "ʌnˈvaɪəbəl",
+  "p": "adj",
+  "vi": "không khả thi (về kinh tế, thực tế)"
+ },
+ "unwanted": {
+  "ipa": "ʌnˈwɑːnt̬ɪd",
+  "p": "adj",
+  "vi": "không mong muốn"
+ },
+ "unwarranted": {
+  "ipa": "ʌnˈwɔːrənt̬ɪd",
+  "p": "adj",
+  "vi": "không có cơ sở, vô lý, không chính đáng"
+ },
+ "upstream": {
+  "ipa": "ˈʌpˈstriːm",
+  "p": "adj",
+  "vi": "gốc rễ, đầu nguồn (yếu tố nền tảng)"
+ },
+ "urchins": {
+  "ipa": "ˈɜːrtʃənz",
+  "p": "n",
+  "vi": "nhím biển, cầu gai (sea urchins)"
+ },
+ "variations": {
+  "ipa": "ˌveriːˈeɪʃənz",
+  "p": "n",
+  "vi": "sự biến đổi, khác biệt"
+ },
+ "vascular": {
+  "ipa": "ˈvæskjələr",
+  "p": "adj",
+  "vi": "thuộc mạch máu"
+ },
+ "ventral": {
+  "ipa": "ˈventrəl",
+  "p": "adj",
+  "vi": "thuộc phía bụng, phần dưới (giải phẫu)"
+ },
+ "ventromedial": {
+  "ipa": "ˌventroʊˈmiːdiəl",
+  "p": "adj",
+  "vi": "bụng giữa (vùng vỏ não trước trán)"
+ },
+ "versatility": {
+  "ipa": "ˌvɝːsəˈtɪlət̬i",
+  "p": "n",
+  "vi": "tính linh hoạt, tính đa dụng"
+ },
+ "vessel": {
+  "ipa": "ˈvesəl",
+  "p": "n",
+  "vi": "mạch (blood vessel: mạch máu); tàu thuyền"
+ },
+ "vessels": {
+  "ipa": "ˈvesəlz",
+  "p": "n",
+  "vi": "tàu thuyền, phương tiện đường thủy (vessel)"
+ },
+ "viability": {
+  "ipa": "ˌvaɪəˈbɪlət̬i",
+  "p": "n",
+  "vi": "tính khả thi (về kinh tế/thương mại)"
+ },
+ "vibrations": {
+  "ipa": "vaɪˈbreɪʃənz",
+  "p": "n",
+  "vi": "sự rung động, dao động (vibration)"
+ },
+ "vinyl": {
+  "ipa": "ˈvaɪnəl",
+  "p": "n",
+  "vi": "đĩa than, nhựa vinyl"
+ },
+ "virgin": {
+  "ipa": "ˈvɜːrdʒɪn",
+  "p": "adj",
+  "vi": "nguyên sinh, chưa qua khai thác/tái chế (virgin extraction)"
+ },
+ "visibility": {
+  "ipa": "ˌvɪzəˈbɪlət̬i",
+  "p": "n",
+  "vi": "tầm nhìn, khả năng quan sát thấy"
+ },
+ "von": {
+  "ipa": "vɔːn",
+  "p": "prep",
+  "vi": "tiểu từ họ quý tộc Đức (tương đương 'của')"
+ },
+ "wafer": {
+  "ipa": "ˈweɪfər",
+  "p": "n",
+  "vi": "tấm bán dẫn mỏng (silicon wafer)"
+ },
+ "waggle": {
+  "ipa": "ˈwæɡəl",
+  "p": "n/v",
+  "vi": "điệu múa lắc bụng (của ong), lắc lư"
+ },
+ "warmth": {
+  "ipa": "wɔːrmθ",
+  "p": "n",
+  "vi": "hơi ấm, sức nóng"
+ },
+ "wartime": {
+  "ipa": "ˈwɔːrtaɪm",
+  "p": "n",
+  "vi": "thời chiến"
+ },
+ "wasteland": {
+  "ipa": "ˈweɪstˌlænd",
+  "p": "n",
+  "vi": "vùng đất hoang cằn cỗi"
+ },
+ "water-intensive": {
+  "ipa": "ˈwɑːt̬ɚ ɪnˈtensɪv",
+  "p": "adj",
+  "vi": "tiêu tốn nhiều nước"
+ },
+ "waterborne": {
+  "ipa": "ˈwɔːtərˌbɔːrn",
+  "p": "adj",
+  "vi": "lây truyền qua đường nước"
+ },
+ "wayfinder": {
+  "ipa": "ˈweɪˌfaɪndər",
+  "p": "n",
+  "vi": "người định hướng, hoa tiêu truyền thống"
+ },
+ "wayfinders": {
+  "ipa": "ˈweɪˌfaɪndərz",
+  "p": "n",
+  "vi": "các hoa tiêu truyền thống (số nhiều của wayfinder)"
+ },
+ "wayfinding": {
+  "ipa": "ˈweɪˌfaɪndɪŋ",
+  "p": "n",
+  "vi": "nghệ thuật định hướng, tìm đường trên biển"
+ },
+ "weavers": {
+  "ipa": "ˈwiːvərz",
+  "p": "n",
+  "vi": "thợ dệt (weaver)"
+ },
+ "westward": {
+  "ipa": "ˈwestwərd",
+  "p": "adv",
+  "vi": "về phía tây"
+ },
+ "whatsoever": {
+  "ipa": "ˌwʌtsoʊˈevər",
+  "p": "adv",
+  "vi": "chút nào, gì cả (nhấn mạnh phủ định)"
+ },
+ "wildflower-rich": {
+  "ipa": "ˈwaɪldˌflaʊər rɪtʃ",
+  "p": "adj",
+  "vi": "giàu hoa dại"
+ },
+ "willingness": {
+  "ipa": "ˈwɪlɪŋnəs",
+  "p": "n",
+  "vi": "sự sẵn lòng, thiện chí"
+ },
+ "withholding": {
+  "ipa": "wɪθˈhoʊldɪŋ",
+  "p": "v",
+  "vi": "giấu kín, không tiết lộ (withhold)"
+ },
+ "woodworking": {
+  "ipa": "ˈwʊˌdwɜːrkɪŋ",
+  "p": "n",
+  "vi": "nghề mộc, chế tác đồ gỗ"
+ },
+ "yield": {
+  "ipa": "jiːld",
+  "p": "n/v",
+  "vi": "năng suất, sản lượng; mang lại"
+ },
+ "yielded": {
+  "ipa": "ˈjiːldəd",
+  "p": "v",
+  "vi": "mang lại, cho thấy, phát lộ (yield)"
+ },
+ "yields": {
+  "ipa": "jiːldz",
+  "p": "n",
+  "vi": "năng suất, sản lượng (yield)"
+ },
+ "zooxanthellae": {
+  "ipa": "ˌzoʊəzænˈθeliː",
+  "p": "n",
+  "vi": "tảo cộng sinh zooxanthellae (trong san hô)"
+ }
+}
