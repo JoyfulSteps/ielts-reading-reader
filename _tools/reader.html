@@ -172,6 +172,10 @@
   .ent .fam { font-size:13px; color:var(--muted); margin-top:2px; }
   .ent .more, .sen .more { display:flex; flex-wrap:wrap; gap:6px 12px; font-size:13px; margin-top:6px; color:var(--muted); align-items:center; }
   #sheet a { color:var(--hl); }
+  .poly-note { font-size:14.5px; margin:3px 0 4px; padding:4px 8px; background:#f0fdfa; border-left:3px solid var(--brand); border-radius:0 6px 6px 0; color:#134e4a; }
+  .poly-note b { color:var(--brand); }
+  .link-btn { border:none; background:none; padding:0; color:var(--muted); font-size:13px; text-decoration:underline dotted; cursor:pointer; }
+  .link-btn:hover { color:var(--brand); }
   .poly-box { margin-top:8px; padding:8px 10px; background:#f8fafc; border:1px solid var(--line); border-radius:8px; display:flex; gap:6px; flex-wrap:wrap; }
   .poly-box input { flex:1; min-width:180px; padding:5px 9px; border:1px solid #ccc; border-radius:6px; font:14px system-ui, sans-serif; }
   .seen { font-size:13px; color:var(--muted); margin-top:6px; }
@@ -425,13 +429,12 @@ const META = /*META*/null;
     return cc.length ? cc : [k];
   };
 
-  // ---------- Band labels ----------
-  const BAND_LABEL = { c: "Phổ biến", m: "Trung bình", r: "Hiếm" };
+  // ---------- Band labels (English, matching Word Stories) ----------
   const BAND_EN = { c: "common", m: "mid", r: "rare" };
   function zipfPillHtml(z, zf) {
-    if (!z) return "<span class='fz'>Chưa rõ</span>";
-    const lbl = (zf ? zf.toFixed(2) + " · " : "") + (BAND_LABEL[z] || z);
-    return "<span class='fz fz-" + z + "' title='Tần suất Zipf: Phổ biến ≥4.0 · Trung bình 3.0–3.99 · Hiếm <3.0'>" + esc(lbl) + "</span>";
+    if (!z) return "<span class='fz'>unknown</span>";
+    const lbl = (zf ? zf.toFixed(2) + " · " : "") + (BAND_EN[z] || z);
+    return "<span class='fz fz-" + z + "' title='How common the word is in English (common ≥4.0 · mid 3.0–3.99 · rare <3.0)'>" + esc(lbl) + "</span>";
   }
 
   // ---------- Passage rendering ----------
@@ -615,9 +618,9 @@ const META = /*META*/null;
       const list = filterMiss === "all" ? s.miss : s.miss.filter(x => x.z === filterMiss);
       let h = "<div class='fbar'>" +
         "<button data-fm='all' class='" + (filterMiss === "all" ? "on" : "") + "'>Tất cả (" + s.miss.length + ")</button>" +
-        "<button data-fm='c' class='" + (filterMiss === "c" ? "on" : "") + "'>Phổ biến (" + mb.c + ")</button>" +
-        "<button data-fm='m' class='" + (filterMiss === "m" ? "on" : "") + "'>Vừa (" + mb.m + ")</button>" +
-        "<button data-fm='r' class='" + (filterMiss === "r" ? "on" : "") + "'>Hiếm (" + mb.r + ")</button>" +
+        "<button data-fm='c' class='" + (filterMiss === "c" ? "on" : "") + "'>Common (" + mb.c + ")</button>" +
+        "<button data-fm='m' class='" + (filterMiss === "m" ? "on" : "") + "'>Mid (" + mb.m + ")</button>" +
+        "<button data-fm='r' class='" + (filterMiss === "r" ? "on" : "") + "'>Rare (" + mb.r + ")</button>" +
         "<span class='sp'></span>" +
         "<button id='pickCM' title='Tích chọn tất cả từ Phổ biến + Vừa (bỏ qua từ hiếm)'>✓ Chọn Common + Mid</button>" +
         "<button id='pickAllMiss'>✓ Chọn hết</button>" +
@@ -1140,17 +1143,22 @@ const META = /*META*/null;
     const ws = [...(e.f || []), ...(e.r || [])].map(j => all[j] && all[j].w).filter(Boolean).slice(0, 6);
     return ws.length ? "<div class='fam'>Family: " + ws.map(esc).join(" · ") + "</div>" : "";
   }
-  function entryHtml(e, i, tapped) {
+  function entryHtml(e, i, tapped, savedPoly) {
     const from = tapped && tapped !== e.w.toLowerCase() ? "<span class='from'>" + esc(tapped) + " → " + esc(e.w) + "</span>" : "";
-    const statusTag = UNK_HEADS.has(e.w.toLowerCase()) ? "<span class='fz fz-c'>new</span>" : "<span class='fz' title='Từ đã biết'>known</span>";
+    const polyLine = i === 0 && savedPoly
+      ? "<div class='poly-note'><b>Nghĩa khác:</b> " + esc(savedPoly.note || "(đã lưu)") + " <button id='polyToggle' class='link-btn' title='Sửa nghĩa học thuật khác'>Sửa</button></div>"
+      : "";
+    const polyMore = i === 0 && !savedPoly
+      ? "<button id='polyToggle' class='link-btn' title='Lưu nghĩa học thuật khác trong bài Reading này'>+ Nghĩa khác</button>"
+      : "";
     return "<div class='ent'><div class='hd'><span class='hw'>" + esc(e.w) + "</span>" +
       (e.i ? "<span class='ipa'>/" + esc(e.i) + "/</span>" : "") + (e.p ? "<span class='pos'>" + esc(e.p) + "</span>" : "") +
-      "<button class='play' data-e='" + i + "' title='Nghe'>🔊</button>" + zipfPillHtml(e.z, 0) + statusTag + from + "</div>" +
-      (e.vi ? "<div class='vi'>" + esc(e.vi) + "</div>" : "") + hookHtml(e) +
+      "<button class='play' data-e='" + i + "' title='Listen'>🔊</button>" + zipfPillHtml(e.z, 0) + from + "</div>" +
+      (e.vi ? "<div class='vi'>" + esc(e.vi) + "</div>" : "") + polyLine + hookHtml(e) +
       (e.def ? "<div class='def'>" + esc(e.def) + "</div>" : "") + partsHtml(e) +
       (e.x ? "<div class='ex'>" + esc(e.x) + "</div>" : "") + familyHtml(e) +
       "<div class='more'>" + (e.u ? "<span>" + esc(e.u) + (e.g ? " · p." + e.g : "") + "</span>" : "") +
-      ext(DICT_PAGE + "#q=" + encodeURIComponent(e.w), "Dictionary") + ext(camUrl(e.w), "Cambridge") + ext(imgUrl(e.w), "Clipart") + "</div></div>";
+      ext(DICT_PAGE + "#q=" + encodeURIComponent(e.w), "Dictionary") + ext(camUrl(e.w), "Cambridge") + ext(imgUrl(e.w), "Clipart") + polyMore + "</div></div>";
   }
 
   function showWord(text, el, autoplay) {
@@ -1178,14 +1186,11 @@ const META = /*META*/null;
 
     let h = "";
     if (sheetEntries.length) {
-      h += sheetEntries.map((e, i) => entryHtml(e, i, i === 0 ? k : "")).join("");
       const head0 = sheetEntries[0].w.toLowerCase();
-      const savedPoly = polyMap[head0];
-      h += "<div class='more' style='margin-bottom:6px'>" +
-        "<button id='polyToggle' class='" + (savedPoly ? "on" : "accent") + "'>" +
-        (savedPoly ? "✓ Nghĩa khác: " + esc(savedPoly.note || "(đã lưu)") : "📌 Lưu nghĩa học thuật khác") + "</button></div>" +
-        "<div class='poly-box' id='polyBox' hidden>" +
-        "<input id='polyInput' type='text' placeholder='Nghĩa trong bài Reading này (vd: lớp trầm tích, làm trầm trọng thêm)...' value='" + esc(savedPoly ? savedPoly.note : "") + "'>" +
+      const savedPoly = polyMap[head0] || null;
+      h += sheetEntries.map((e, i) => entryHtml(e, i, i === 0 ? k : "", i === 0 ? savedPoly : null)).join("");
+      h += "<div class='poly-box' id='polyBox' hidden>" +
+        "<input id='polyInput' type='text' placeholder='Nghĩa học thuật khác trong bài này...' value='" + esc(savedPoly ? savedPoly.note : "") + "'>" +
         "<button id='polySave' class='on'>Lưu</button>" + (savedPoly ? "<button id='polyDel'>Xóa</button>" : "") + "</div>";
     } else if (dictState === "loading") {
       h += "<div class='none'><b>" + esc(text) + "</b>: đang tải từ điển…</div>";
@@ -1195,8 +1200,8 @@ const META = /*META*/null;
       const inW61 = !!w61Map[k];
       h += "<div class='ent'><div class='hd'><span class='hw miss-hw'>" + esc(text) + "</span>" +
         (extra && extra.p ? "<span class='pos'>" + esc(extra.p) + "</span>" : "") +
-        "<button class='play' data-say='" + esc(text) + "' title='Nghe'>🔊</button>" +
-        zipfPillHtml(z, zf) + "<span class='fz'>Chưa có trong từ điển</span></div>" +
+        "<button class='play' data-say='" + esc(text) + "' title='Listen'>🔊</button>" +
+        zipfPillHtml(z, zf) + "<span class='fz'>not in dictionary</span></div>" +
         (extra && extra.vi ? "<div class='vi'>" + esc(extra.vi) + "</div>" : "<div style='color:var(--muted);font-size:13.5px;margin:3px 0'>Chưa có nghĩa Việt sẵn — tra nhanh bên dưới.</div>") +
         "<div class='more'>" +
           "<button id='w61Toggle' class='" + (inW61 ? "on" : "accent") + "'>" + (inW61 ? "✓ Đã chọn vào W61+" : "＋ Thêm vào W61+") + "</button>" +
@@ -1207,19 +1212,11 @@ const META = /*META*/null;
     const headKey = sheetEntries.length ? sheetEntries[0].w.toLowerCase() : k;
     const others = (SEEN[headKey] || []).filter(id => !s || id !== s.id);
     if (others.length) {
-      h += "<div class='seen'>Xuất hiện ở <b>" + others.length + "</b> bài khác: " +
+      h += "<div class='seen'>Also in <b>" + others.length + "</b> other " + (others.length > 1 ? "passages" : "passage") + ": " +
         others.slice(0, 12).map(id => {
           const pi = byId(id);
           return "<button data-go='" + esc(id) + "' data-head='" + esc(headKey) + "' title='" + esc(pi >= 0 ? PASSAGES[pi].title : id) + "'>" + esc(id) + "</button>";
         }).join("") + (others.length > 12 ? " …" : "") + "</div>";
-    }
-
-    if (senEl && s) {
-      const pEl = senEl.closest("[data-p]"), para = pEl ? s.p[+pEl.dataset.p] : null;
-      h += "<div class='sen'><q>" + esc(senText) + "</q><div class='more'>" +
-        (para && para[2] ? "<button id='paraVi'>Dịch đoạn (VI)</button>" : "") +
-        ext(gtUrl(senText), "Google Translate (câu)") + ext(aiUrl(senText), "Ask AI") + "</div>" +
-        (para && para[2] ? "<div class='vi-para' id='paraViText' hidden>" + esc(para[2]) + "</div>" : "") + "</div>";
     }
 
     openSheet(h);
@@ -1239,12 +1236,15 @@ const META = /*META*/null;
     if (pt && sheetEntries.length) {
       const e0 = sheetEntries[0], hk = e0.w.toLowerCase();
       pt.onclick = () => { const bx = $("polyBox"); bx.hidden = !bx.hidden; if (!bx.hidden) $("polyInput").focus(); };
-      $("polySave").onclick = () => {
+      const doSavePoly = () => {
         const note = $("polyInput").value.trim();
-        polyMap[hk] = { w: e0.w, dictVi: e0.vi || "", note: note || "(xem câu ngữ cảnh)", passage: (s && s.id) || "PASTE", sentence: senText, at: new Date().toISOString().slice(0, 10) };
+        if (!note) { delete polyMap[hk]; savePoly(); showWord(text, el, false); return; }
+        polyMap[hk] = { w: e0.w, dictVi: e0.vi || "", note, passage: (s && s.id) || "PASTE", sentence: senText, at: new Date().toISOString().slice(0, 10) };
         savePoly();
         showWord(text, el, false);
       };
+      $("polySave").onclick = doSavePoly;
+      $("polyInput").onkeydown = ev => { if (ev.key === "Enter") { ev.preventDefault(); doSavePoly(); } };
       const pd = $("polyDel");
       if (pd) pd.onclick = () => { delete polyMap[hk]; savePoly(); showWord(text, el, false); };
     }
@@ -1264,7 +1264,7 @@ const META = /*META*/null;
       const i = byId(b.dataset.go), head = b.dataset.head;
       if (i < 0) return;
       pasteActive = false; cur = i; render(); focusWord(head);
-    } else if (b.id === "paraVi") { const t = $("paraViText"); t.hidden = !t.hidden; }
+    }
   });
 
   // ---------- Pointer / Keyboard interactions ----------
