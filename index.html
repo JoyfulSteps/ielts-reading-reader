@@ -287,10 +287,7 @@
   <input id="libQ" type="search" placeholder="Tìm theo tiêu đề, mã bài (R01, C16T1), hoặc một từ…" autocomplete="off">
   <div class="info">
     <span id="libInfo"></span>
-    <span>
-      <button id="libViOnly" title="Chỉ hiện bài đã có dịch tiếng Việt">Chỉ bài có VI</button>
-      <button id="libCur">Đang đọc</button>
-    </span>
+    <button id="libCur">Đang đọc</button>
   </div>
   <div class="list" id="libList"></div>
 </div></div>
@@ -538,7 +535,6 @@ const META = {"isLocal":false};
     let h = "<h1>" + esc(s.title) + "</h1><div class='meta'>" +
       "<span>" + esc(seriesName(s.series)) + " · " + esc(s.group) + " · " + (list.indexOf(s) + 1) + "/" + list.length + "</span>" +
       "<span>" + esc(s.id) + (s.level ? " · " + esc(s.level) : "") + " · " + s.words + " từ</span>" +
-      (s.hasVi ? "<span class='pill vi'>Có dịch VI</span>" : "") +
       (s.warn ? "<span class='pill warn'>⚠️ Đề thi thử</span>" : "") + "</div>";
 
     if (s.warn && !unlockedWarn.has(s.id)) {
@@ -949,7 +945,7 @@ const META = {"isLocal":false};
   $("next").onclick = () => go(1);
 
   const lib = $("lib"), libList = $("libList"), libQ = $("libQ");
-  let libSeries = null, libViOnly = false;
+  let libSeries = null;
   const fold = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").toLowerCase();
 
   function drawLib(scrollToCur) {
@@ -957,12 +953,10 @@ const META = {"isLocal":false};
       const n = PASSAGES.filter(p => p.series === se.id).length;
       return n ? "<button data-se='" + se.id + "'" + (se.id === libSeries ? " class='on'" : "") + ">" + esc(se.name) + " (" + n + ")</button>" : "";
     }).join("");
-    $("libViOnly").classList.toggle("on", libViOnly);
     const q = fold(libQ.value.trim());
     const all = PASSAGES.map((p, i) => [p, i]).filter(([p]) => p.series === libSeries);
     let h = "", group = "", shown = 0;
     all.forEach(([p, i], j) => {
-      if (libViOnly && !p.hasVi) return;
       let hit = "";
       if (q) {
         const num = String(j + 1);
@@ -978,15 +972,14 @@ const META = {"isLocal":false};
       shown++;
       h += "<button class='it" + (i === cur && !pasteActive ? " cur" : "") + "' data-i='" + i + "'>" +
         "<span class='n'>" + (j + 1) + "</span>" +
-        "<span class='tt'><b>" + esc(p.title) + " " + (p.hasVi ? "<span class='pill vi'>VI</span>" : "") + (p.warn ? " <span class='pill warn'>⚠️</span>" : "") + "</b>" +
+        "<span class='tt'><b>" + esc(p.title) + (p.warn ? " <span class='pill warn'>⚠️</span>" : "") + "</b>" +
         "<small>" + esc(p.id) + (p.level ? " · " + esc(p.level) : "") + " · " + p.words + "w · " + p.new.length + " new · " + p.miss.length + " ngoài từ điển" + esc(hit) + "</small></span>" +
         "<span class='ck'>" + (seen.has(p.id) ? "✓" : "") + "</span></button>";
     });
     libList.innerHTML = h || "<div class='empty'>Không tìm thấy bài đọc phù hợp.</div>";
     const here = all.findIndex(([, i]) => i === cur);
     const done = all.filter(([p]) => seen.has(p.id)).length;
-    const viCnt = all.filter(([p]) => p.hasVi).length;
-    $("libInfo").textContent = all.length + " bài · đã mở " + done + (viCnt ? " · " + viCnt + " có VI" : "") + (q || libViOnly ? " · lọc còn " + shown : "");
+    $("libInfo").textContent = all.length + " bài · đã mở " + done + (q ? " · lọc còn " + shown : "");
     $("libCur").hidden = here < 0 || !!q;
     if (scrollToCur && here >= 0) { const c = libList.querySelector(".it.cur"); if (c) c.scrollIntoView({ block: "center" }); }
     else libList.scrollTop = 0;
@@ -1006,10 +999,9 @@ const META = {"isLocal":false};
   $("libX").onclick = closeLib;
   lib.addEventListener("click", ev => { if (ev.target === lib) closeLib(); });
   $("libTabs").onclick = ev => { const b = ev.target.closest("button"); if (!b) return; libSeries = b.dataset.se; drawLib(true); };
-  $("libViOnly").onclick = () => { libViOnly = !libViOnly; drawLib(false); };
   libQ.oninput = () => drawLib(false);
   libQ.onkeydown = ev => { if (ev.key === "Enter") { const f = libList.querySelector(".it"); if (f) f.click(); } };
-  $("libCur").onclick = () => { libQ.value = ""; libViOnly = false; libSeries = PASSAGES[cur].series; drawLib(true); };
+  $("libCur").onclick = () => { libQ.value = ""; libSeries = PASSAGES[cur].series; drawLib(true); };
   libList.onclick = ev => {
     const it = ev.target.closest(".it");
     if (!it) return;
